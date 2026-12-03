@@ -217,6 +217,21 @@
   .section.white { background: var(--white); }
   .section.line-top { border-top: 1px solid var(--line); }
 
+
+  /* Websites (compact, bottom of page) */
+  .sites-sec { padding-top: clamp(2.8rem, 6vw, 4.5rem); padding-bottom: clamp(2.8rem, 6vw, 4.5rem); }
+  .sites-sec h2 { font-size: clamp(1.4rem, 2.4vw, 1.9rem); }
+  .sites-lede { max-width: 62ch; color: var(--muted); font-size: 1rem; margin-top: .7rem; }
+  .sites-list { list-style: none; margin: 1.8rem 0 0; padding: 0; border-bottom: 1px solid var(--line); }
+  .site { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 2fr) 6.5rem; gap: .4rem 1.6rem; align-items: baseline; padding: .95rem 0; border-top: 1px solid var(--line); }
+  .site h3 { font-size: 1.02rem; font-weight: 650; letter-spacing: -0.01em; }
+  .site h3 a { text-decoration: none; color: var(--ink); }
+  .site h3 a:hover { color: var(--teal); text-decoration: underline; text-underline-offset: 3px; }
+  .site p { color: var(--muted); font-size: .93rem; line-height: 1.55; }
+  .site p a { color: var(--teal); text-underline-offset: 3px; }
+  .site .status { font-size: .85rem; }
+  .more-link.sm { font-size: .95rem; margin-top: 1.2rem; }
+  @media (max-width: 760px) { .site { grid-template-columns: 1fr; gap: .2rem; } .site .status { text-align: left; } }
   /* Work */
   .work-list { margin-top: 3rem; border-bottom: 1px solid var(--line); }
   .work-row {
@@ -407,43 +422,6 @@
   </div>
 </section>
 
-<!-- WORK -->
-<section class="section line-top" id="work" aria-labelledby="work-h">
-  <div class="wrap">
-    <h2 id="work-h">Sites and tools we have built</h2>
-    <p class="lede">Every project is scoped to the person using it. Here is a look at recent work for clinicians and small businesses in Nebraska.</p>
-
-    <div class="work-list">
-      <article class="work-row">
-        <h3><a href="https://www.rektherapy.com" target="_blank" rel="noopener">rektherapy.com</a></h3>
-        <p>A private-practice website for a Nebraska therapist: HIPAA-aware SimplePractice booking, structured data, Google Business Profile, and a live site in under a week.</p>
-        <span class="status live">Live</span>
-      </article>
-      <article class="work-row">
-        <h3><a href="https://www.sagetherapyne.com" target="_blank" rel="noopener">sagetherapyne.com</a></h3>
-        <p>A therapy and clinical consulting site for a perinatal mental health specialist in Blair, Nebraska. <a href="https://www.rekanalytics.com/blog/sage-therapy-consulting-expansion">Read the story</a>.</p>
-        <span class="status live">Live</span>
-      </article>
-      <article class="work-row">
-        <h3><a href="https://www.restyledbybrandi.com/" target="_blank" rel="noopener">restyledbybrandi.com</a></h3>
-        <p>A website we set up with Restyled Hair Suite, a hair extension and color studio in Gretna, Nebraska: hosting, services and prices, Call and Book buttons, and Google-ready business data, then handed over so the owner could design it herself. <a href="https://www.rekanalytics.com/blog/restyled-hair-suite-gretna-hairstylist">Read the story</a>.</p>
-        <span class="status live">Live</span>
-      </article>
-      <article class="work-row">
-        <h3><a href="https://www.pocketmet.com" target="_blank" rel="noopener">pocketmet.com</a></h3>
-        <p>An AI-powered weather app with live radar, NOAA outlook maps, and a Claude-powered assistant. Built to show the range of what we can ship beyond websites.</p>
-        <span class="status live">Live</span>
-      </article>
-      <article class="work-row">
-        <h3><a href="https://www.pathstohealingservices.com" target="_blank" rel="noopener">pathstohealingservices.com</a></h3>
-        <p>A warm, telehealth-first website for a Nebraska therapist supporting women through midlife transitions, with SimplePractice booking built in.</p>
-        <span class="status">Launching soon</span>
-      </article>
-    </div>
-    <a class="more-link" href="https://www.rekanalytics.com/blog">How we build websites for practices and small businesses: read the blog</a>
-  </div>
-</section>
-
 <!-- SERVICES -->
 <section class="section white" id="services" aria-labelledby="services-h">
   <div class="wrap">
@@ -608,6 +586,42 @@
       <button type="submit" class="btn sbtn">Send message</button>
       <div id="fsuccess" role="status">Message received. We'll be in touch within one business day.</div>
     </form>
+  </div>
+</section>
+
+<!-- WEBSITES -->
+<section class="section sites-sec line-top" id="work" aria-labelledby="work-h">
+  <div class="wrap">
+    <h2 id="work-h">We also build websites</h2>
+    <p class="sites-lede">Alongside data and automation, we build fast, search-ready websites for private practices and small businesses, set up so owners can update them on their own. Here is everything we have launched.</p>
+    <ul class="sites-list">
+      <li class="site">
+        <h3><a href="https://www.rektherapy.com" target="_blank" rel="noopener">rektherapy.com</a></h3>
+        <p>A private-practice website for a Nebraska therapist: HIPAA-aware SimplePractice booking, structured data, Google Business Profile, and a live site in under a week.</p>
+        <span class="status live">Live</span>
+      </li>
+      <li class="site">
+        <h3><a href="https://www.sagetherapyne.com" target="_blank" rel="noopener">sagetherapyne.com</a></h3>
+        <p>A therapy and clinical consulting site for a perinatal mental health specialist in Blair, Nebraska. <a href="https://www.rekanalytics.com/blog/sage-therapy-consulting-expansion">Read the story</a>.</p>
+        <span class="status live">Live</span>
+      </li>
+      <li class="site">
+        <h3><a href="https://www.restyledbybrandi.com/" target="_blank" rel="noopener">restyledbybrandi.com</a></h3>
+        <p>A website we set up with Restyled Hair Suite, a hair extension and color studio in Gretna, Nebraska: hosting, services and prices, Call and Book buttons, and Google-ready business data, then handed over so the owner could design it herself. <a href="https://www.rekanalytics.com/blog/restyled-hair-suite-gretna-hairstylist">Read the story</a>.</p>
+        <span class="status live">Live</span>
+      </li>
+      <li class="site">
+        <h3><a href="https://www.pocketmet.com" target="_blank" rel="noopener">pocketmet.com</a></h3>
+        <p>An AI-powered weather app with live radar, NOAA outlook maps, and a Claude-powered assistant. Built to show the range of what we can ship beyond websites.</p>
+        <span class="status live">Live</span>
+      </li>
+      <li class="site">
+        <h3><a href="https://www.pathstohealingservices.com" target="_blank" rel="noopener">pathstohealingservices.com</a></h3>
+        <p>A warm, telehealth-first website for a Nebraska therapist supporting women through midlife transitions, with SimplePractice booking built in.</p>
+        <span class="status">Launching soon</span>
+      </li>
+    </ul>
+    <a class="more-link sm" href="https://www.rekanalytics.com/blog">Read the stories behind these sites on the blog</a>
   </div>
 </section>
 
