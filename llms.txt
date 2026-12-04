@@ -1,0 +1,21 @@
+# REK Analytics
+
+> REK Analytics (REK Analytics LLC) is a small data, automation, and web team based in Omaha, Nebraska, working remotely with clients nationwide. We help therapists, clinics, behavioral health agencies, and small businesses use the data they already have.
+
+## Services
+- Healthcare analytics: revenue cycle, no-shows, denials, payer mix, and clinical performance reporting
+- Clinician compensation automation: pay statements built from EHR payment exports (TherapyNotes, SimplePractice), with rates, adjustments, recoupments, and an audit trail; a person approves before anything is paid
+- Dashboards and reporting in Power BI, Looker Studio, or Tableau
+- Websites for practices and small businesses, with structured data, Google Business Profile, and Search Console setup
+- Workflow automation, AI tool setup and training, and tech stack reviews
+
+## Key pages
+- [Home](https://www.rekanalytics.com/): services, who we work with, how we work, FAQ, and contact form
+- [Blog](https://www.rekanalytics.com/blog): client features and practical notes
+- [Nebraska therapist websites](https://www.rekanalytics.com/blog/nebraska-therapist-professional-website)
+- [Sage Therapy & Consulting client feature](https://www.rekanalytics.com/blog/sage-therapy-consulting-expansion)
+- [Restyled Hair Suite client feature](https://www.rekanalytics.com/blog/restyled-hair-suite-gretna-hairstylist)
+
+## Contact
+- Email: hello@rekanalytics.com
+- Start with a free 30-minute discovery call through the form at https://www.rekanalytics.com/#contact
