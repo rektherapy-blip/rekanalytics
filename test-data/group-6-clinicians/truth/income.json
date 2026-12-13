@@ -1,0 +1,106 @@
+[
+{
+"month": "2025-12",
+"clientPayments": 30990.0,
+"insurancePayments": 283.0,
+"gross": 31273.0,
+"cardFees": 976.19,
+"net": 30296.81
+},
+{
+"month": "2026-01",
+"clientPayments": 53610.0,
+"insurancePayments": 13002.0,
+"gross": 66612.0,
+"cardFees": 1688.71,
+"net": 64923.29
+},
+{
+"month": "2026-02",
+"clientPayments": 47970.0,
+"insurancePayments": 15136.0,
+"gross": 63106.0,
+"cardFees": 1511.06,
+"net": 61594.94
+},
+{
+"month": "2026-03",
+"clientPayments": 53745.0,
+"insurancePayments": 18536.0,
+"gross": 72281.0,
+"cardFees": 1692.97,
+"net": 70588.03
+},
+{
+"month": "2026-04",
+"clientPayments": 52290.0,
+"insurancePayments": 19732.0,
+"gross": 72022.0,
+"cardFees": 1647.13,
+"net": 70374.87
+},
+{
+"month": "2026-05",
+"clientPayments": 46115.0,
+"insurancePayments": 18440.0,
+"gross": 64555.0,
+"cardFees": 1452.62,
+"net": 63102.38
+},
+{
+"month": "2026-06",
+"clientPayments": 52195.0,
+"insurancePayments": 17356.0,
+"gross": 69551.0,
+"cardFees": 1644.14,
+"net": 67906.86
+},
+{
+"month": "2026-07",
+"clientPayments": 51880.0,
+"insurancePayments": 20054.0,
+"gross": 71934.0,
+"cardFees": 1634.22,
+"net": 70299.78
+},
+{
+"month": "2026-08",
+"clientPayments": 43365.0,
+"insurancePayments": 22436.0,
+"gross": 65801.0,
+"cardFees": 1366.0,
+"net": 64435.0
+},
+{
+"month": "2026-09",
+"clientPayments": 48150.0,
+"insurancePayments": 21151.0,
+"gross": 69301.0,
+"cardFees": 1516.72,
+"net": 67784.28
+},
+{
+"month": "2026-10",
+"clientPayments": 48570.0,
+"insurancePayments": 18436.0,
+"gross": 67006.0,
+"cardFees": 1529.95,
+"net": 65476.05
+},
+{
+"month": "2026-11",
+"clientPayments": 42425.0,
+"insurancePayments": 18983.0,
+"gross": 61408.0,
+"cardFees": 1336.39,
+"net": 60071.61
+},
+{
+"month": "2026-12",
+"clientPayments": 11540.0,
+"insurancePayments": 7315.0,
+"gross": 18855.0,
+"cardFees": 363.51,
+"net": 18491.49
+}
+]

@@ -1,0 +1,7 @@
+# Keep developer files out of the deployed site
+/tools
+/test-data
+/research
+/DECISIONS.md
+/NEXT-STEPS.md
+.gitignore

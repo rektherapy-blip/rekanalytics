@@ -1,0 +1,832 @@
+[
+{
+"client": "Test Client A001",
+"clinician": null,
+"services": 2470.0,
+"uninvoiced": 0.0,
+"invoiced": 2470.0,
+"clientPaid": 2470.0,
+"clientBalance": -75.0,
+"insuranceBalance": 0
+},
+{
+"client": "Test Client A002",
+"clinician": null,
+"services": 2550.0,
+"uninvoiced": 0.0,
+"invoiced": 2550.0,
+"clientPaid": 2550.0,
+"clientBalance": 0,
+"insuranceBalance": 0
+},
+{
+"client": "Test Client A003",
+"clinician": null,
+"services": 6825.0,
+"uninvoiced": 150.0,
+"invoiced": 6675.0,
+"clientPaid": 5475.0,
+"clientBalance": 1200,
+"insuranceBalance": 0
+},
+{
+"client": "Test Client A004",
+"clinician": null,
+"services": 900.0,
+"uninvoiced": 0.0,
+"invoiced": 900.0,
+"clientPaid": 900.0,
+"clientBalance": 0,
+"insuranceBalance": 0
+},
+{
+"client": "Test Client A005",
+"clinician": null,
+"services": 390.0,
+"uninvoiced": 0.0,
+"invoiced": 390.0,
+"clientPaid": 390.0,
+"clientBalance": 0,
+"insuranceBalance": 0
+},
+{
+"client": "Test Client A006",
+"clinician": null,
+"services": 3030.0,
+"uninvoiced": 0.0,
+"invoiced": 3030.0,
+"clientPaid": 3030.0,
+"clientBalance": 0,
+"insuranceBalance": 0
+},
+{
+"client": "Test Client A007",
+"clinician": null,
+"services": 3075.0,
+"uninvoiced": 0.0,
+"invoiced": 3075.0,
+"clientPaid": 3075.0,
+"clientBalance": 0,
+"insuranceBalance": 0
+},
+{
+"client": "Test Client A008",
+"clinician": null,
+"services": 390.0,
+"uninvoiced": 0.0,
+"invoiced": 390.0,
+"clientPaid": 390.0,
+"clientBalance": 0,
+"insuranceBalance": 0
+},
+{
+"client": "Test Client A009",
+"clinician": null,
+"services": 375.0,
+"uninvoiced": 0.0,
+"invoiced": 375.0,
+"clientPaid": 375.0,
+"clientBalance": 0,
+"insuranceBalance": 0
+},
+{
+"client": "Test Client A010",
+"clinician": null,
+"services": 3375.0,
+"uninvoiced": 0.0,
+"invoiced": 3375.0,
+"clientPaid": 3300.0,
+"clientBalance": 75,
+"insuranceBalance": 0
+},
+{
+"client": "Test Client A011",
+"clinician": null,
+"services": 2230.0,
+"uninvoiced": 0.0,
+"invoiced": 2230.0,
+"clientPaid": 2230.0,
+"clientBalance": 0,
+"insuranceBalance": 0
+},
+{
+"client": "Test Client A012",
+"clinician": null,
+"services": 900.0,
+"uninvoiced": 0.0,
+"invoiced": 900.0,
+"clientPaid": 900.0,
+"clientBalance": 0,
+"insuranceBalance": 0
+},
+{
+"client": "Test Client A013",
+"clinician": null,
+"services": 1725.0,
+"uninvoiced": 30.0,
+"invoiced": 1695.0,
+"clientPaid": 1440.0,
+"clientBalance": 255,
+"insuranceBalance": 0
+},
+{
+"client": "Test Client A014",
+"clinician": null,
+"services": 930.0,
+"uninvoiced": 0.0,
+"invoiced": 930.0,
+"clientPaid": 930.0,
+"clientBalance": 0,
+"insuranceBalance": 0
+},
+{
+"client": "Test Client A015",
+"clinician": null,
+"services": 3010.0,
+"uninvoiced": 0.0,
+"invoiced": 3010.0,
+"clientPaid": 3010.0,
+"clientBalance": 0,
+"insuranceBalance": 0
+},
+{
+"client": "Test Client A016",
+"clinician": null,
+"services": 4760.0,
+"uninvoiced": 0.0,
+"invoiced": 4760.0,
+"clientPaid": 4500.0,
+"clientBalance": 260,
+"insuranceBalance": 0
+},
+{
+"client": "Test Client A017",
+"clinician": null,
+"services": 90.0,
+"uninvoiced": 0.0,
+"invoiced": 90.0,
+"clientPaid": 90.0,
+"clientBalance": 0,
+"insuranceBalance": 0
+},
+{
+"client": "Test Client A018",
+"clinician": null,
+"services": 1680.0,
+"uninvoiced": 30.0,
+"invoiced": 1650.0,
+"clientPaid": 1620.0,
+"clientBalance": 30,
+"insuranceBalance": 118
+},
+{
+"client": "Test Client A019",
+"clinician": null,
+"services": 1350.0,
+"uninvoiced": 0.0,
+"invoiced": 1350.0,
+"clientPaid": 1350.0,
+"clientBalance": 0,
+"insuranceBalance": 0
+},
+{
+"client": "Test Client A020",
+"clinician": null,
+"services": 1845.0,
+"uninvoiced": 0.0,
+"invoiced": 1845.0,
+"clientPaid": 1815.0,
+"clientBalance": 30,
+"insuranceBalance": 0
+},
+{
+"client": "Test Client A021",
+"clinician": null,
+"services": 600.0,
+"uninvoiced": 0.0,
+"invoiced": 600.0,
+"clientPaid": 600.0,
+"clientBalance": -75.0,
+"insuranceBalance": 0
+},
+{
+"client": "Test Client A022",
+"clinician": null,
+"services": 2900.0,
+"uninvoiced": 0.0,
+"invoiced": 2900.0,
+"clientPaid": 2900.0,
+"clientBalance": 0,
+"insuranceBalance": 0
+},
+{
+"client": "Test Client A023",
+"clinician": null,
+"services": 2850.0,
+"uninvoiced": 0.0,
+"invoiced": 2850.0,
+"clientPaid": 2475.0,
+"clientBalance": 375,
+"insuranceBalance": 0
+},
+{
+"client": "Test Client A024",
+"clinician": null,
+"services": 1125.0,
+"uninvoiced": 0.0,
+"invoiced": 1125.0,
+"clientPaid": 1125.0,
+"clientBalance": 0,
+"insuranceBalance": 0
+},
+{
+"client": "Test Client A025",
+"clinician": null,
+"services": 1170.0,
+"uninvoiced": 0.0,
+"invoiced": 1170.0,
+"clientPaid": 1170.0,
+"clientBalance": 0,
+"insuranceBalance": 0
+},
+{
+"client": "Test Client A026",
+"clinician": null,
+"services": 1560.0,
+"uninvoiced": 0.0,
+"invoiced": 1560.0,
+"clientPaid": 1560.0,
+"clientBalance": 0,
+"insuranceBalance": 0
+},
+{
+"client": "Test Client A027",
+"clinician": null,
+"services": 7500.0,
+"uninvoiced": 0.0,
+"invoiced": 7500.0,
+"clientPaid": 6000.0,
+"clientBalance": 1500,
+"insuranceBalance": 0
+},
+{
+"client": "Test Client A028",
+"clinician": null,
+"services": 1215.0,
+"uninvoiced": 0.0,
+"invoiced": 1215.0,
+"clientPaid": 1215.0,
+"clientBalance": 0,
+"insuranceBalance": 0
+},
+{
+"client": "Test Client A029",
+"clinician": null,
+"services": 4690.0,
+"uninvoiced": 0.0,
+"invoiced": 4690.0,
+"clientPaid": 4690.0,
+"clientBalance": 0,
+"insuranceBalance": 0
+},
+{
+"client": "Test Client A030",
+"clinician": null,
+"services": 325.0,
+"uninvoiced": 0.0,
+"invoiced": 325.0,
+"clientPaid": 325.0,
+"clientBalance": 0,
+"insuranceBalance": 0
+},
+{
+"client": "Test Client A031",
+"clinician": null,
+"services": 120.0,
+"uninvoiced": 0.0,
+"invoiced": 120.0,
+"clientPaid": 120.0,
+"clientBalance": 0,
+"insuranceBalance": 0
+},
+{
+"client": "Test Client A032",
+"clinician": null,
+"services": 625.0,
+"uninvoiced": 0.0,
+"invoiced": 625.0,
+"clientPaid": 625.0,
+"clientBalance": 0,
+"insuranceBalance": 0
+},
+{
+"client": "Test Client A033",
+"clinician": null,
+"services": 2950.0,
+"uninvoiced": 0.0,
+"invoiced": 2950.0,
+"clientPaid": 2800.0,
+"clientBalance": 150,
+"insuranceBalance": 0
+},
+{
+"client": "Test Client A034",
+"clinician": null,
+"services": 975.0,
+"uninvoiced": 0.0,
+"invoiced": 975.0,
+"clientPaid": 975.0,
+"clientBalance": 0,
+"insuranceBalance": 0
+},
+{
+"client": "Test Client A035",
+"clinician": null,
+"services": 1975.0,
+"uninvoiced": 0.0,
+"invoiced": 1975.0,
+"clientPaid": 1975.0,
+"clientBalance": 0,
+"insuranceBalance": 0
+},
+{
+"client": "Test Client A036",
+"clinician": null,
+"services": 640.0,
+"uninvoiced": 0.0,
+"invoiced": 640.0,
+"clientPaid": 640.0,
+"clientBalance": 0,
+"insuranceBalance": 0
+},
+{
+"client": "Test Client A037",
+"clinician": null,
+"services": 325.0,
+"uninvoiced": 0.0,
+"invoiced": 325.0,
+"clientPaid": 325.0,
+"clientBalance": 0,
+"insuranceBalance": 0
+},
+{
+"client": "Test Client A038",
+"clinician": null,
+"services": 400.0,
+"uninvoiced": 0.0,
+"invoiced": 400.0,
+"clientPaid": 400.0,
+"clientBalance": 0,
+"insuranceBalance": 0
+},
+{
+"client": "Test Client A039",
+"clinician": null,
+"services": 30.0,
+"uninvoiced": 0.0,
+"invoiced": 30.0,
+"clientPaid": 30.0,
+"clientBalance": 0,
+"insuranceBalance": 236
+},
+{
+"client": "Test Client A040",
+"clinician": null,
+"services": 5005.0,
+"uninvoiced": 0.0,
+"invoiced": 5005.0,
+"clientPaid": 4875.0,
+"clientBalance": 130,
+"insuranceBalance": 0
+},
+{
+"client": "Test Client A041",
+"clinician": null,
+"services": 250.0,
+"uninvoiced": 0.0,
+"invoiced": 250.0,
+"clientPaid": 250.0,
+"clientBalance": -75.0,
+"insuranceBalance": 0
+},
+{
+"client": "Test Client A042",
+"clinician": null,
+"services": 4675.0,
+"uninvoiced": 0.0,
+"invoiced": 4675.0,
+"clientPaid": 4525.0,
+"clientBalance": 150,
+"insuranceBalance": 0
+},
+{
+"client": "Test Client A043",
+"clinician": null,
+"services": 540.0,
+"uninvoiced": 0.0,
+"invoiced": 540.0,
+"clientPaid": 480.0,
+"clientBalance": 60,
+"insuranceBalance": 118
+},
+{
+"client": "Test Client A044",
+"clinician": null,
+"services": 1300.0,
+"uninvoiced": 0.0,
+"invoiced": 1300.0,
+"clientPaid": 1300.0,
+"clientBalance": 0,
+"insuranceBalance": 0
+},
+{
+"client": "Test Client A045",
+"clinician": null,
+"services": 700.0,
+"uninvoiced": 0.0,
+"invoiced": 700.0,
+"clientPaid": 700.0,
+"clientBalance": 0,
+"insuranceBalance": 0
+},
+{
+"client": "Test Client A046",
+"clinician": null,
+"services": 2275.0,
+"uninvoiced": 0.0,
+"invoiced": 2275.0,
+"clientPaid": 2125.0,
+"clientBalance": 150,
+"insuranceBalance": 0
+},
+{
+"client": "Test Client A047",
+"clinician": null,
+"services": 735.0,
+"uninvoiced": 0.0,
+"invoiced": 735.0,
+"clientPaid": 585.0,
+"clientBalance": 150,
+"insuranceBalance": 236
+},
+{
+"client": "Test Client A048",
+"clinician": null,
+"services": 3150.0,
+"uninvoiced": 130.0,
+"invoiced": 3020.0,
+"clientPaid": 3020.0,
+"clientBalance": 0,
+"insuranceBalance": 0
+},
+{
+"client": "Test Client A049",
+"clinician": null,
+"services": 175.0,
+"uninvoiced": 0.0,
+"invoiced": 175.0,
+"clientPaid": 175.0,
+"clientBalance": 0,
+"insuranceBalance": 0
+},
+{
+"client": "Test Client A050",
+"clinician": null,
+"services": 210.0,
+"uninvoiced": 0.0,
+"invoiced": 210.0,
+"clientPaid": 180.0,
+"clientBalance": 30,
+"insuranceBalance": 0
+},
+{
+"client": "Test Client A051",
+"clinician": null,
+"services": 2705.0,
+"uninvoiced": 0.0,
+"invoiced": 2705.0,
+"clientPaid": 2705.0,
+"clientBalance": 0,
+"insuranceBalance": 0
+},
+{
+"client": "Test Client A052",
+"clinician": null,
+"services": 1200.0,
+"uninvoiced": 0.0,
+"invoiced": 1200.0,
+"clientPaid": 1200.0,
+"clientBalance": 0,
+"insuranceBalance": 0
+},
+{
+"client": "Test Client A053",
+"clinician": null,
+"services": 1225.0,
+"uninvoiced": 0.0,
+"invoiced": 1225.0,
+"clientPaid": 1150.0,
+"clientBalance": 75,
+"insuranceBalance": 0
+},
+{
+"client": "Test Client A054",
+"clinician": null,
+"services": 1810.0,
+"uninvoiced": 130.0,
+"invoiced": 1680.0,
+"clientPaid": 1680.0,
+"clientBalance": 0,
+"insuranceBalance": 0
+},
+{
+"client": "Test Client A055",
+"clinician": null,
+"services": 1365.0,
+"uninvoiced": 130.0,
+"invoiced": 1235.0,
+"clientPaid": 1235.0,
+"clientBalance": 0,
+"insuranceBalance": 0
+},
+{
+"client": "Test Client A056",
+"clinician": null,
+"services": 475.0,
+"uninvoiced": 0.0,
+"invoiced": 475.0,
+"clientPaid": 475.0,
+"clientBalance": 0,
+"insuranceBalance": 0
+},
+{
+"client": "Test Client A057",
+"clinician": null,
+"services": 2720.0,
+"uninvoiced": 0.0,
+"invoiced": 2720.0,
+"clientPaid": 2460.0,
+"clientBalance": 260,
+"insuranceBalance": 0
+},
+{
+"client": "Test Client A058",
+"clinician": null,
+"services": 550.0,
+"uninvoiced": 0.0,
+"invoiced": 550.0,
+"clientPaid": 550.0,
+"clientBalance": 0,
+"insuranceBalance": 0
+},
+{
+"client": "Test Client A059",
+"clinician": null,
+"services": 600.0,
+"uninvoiced": 30.0,
+"invoiced": 570.0,
+"clientPaid": 540.0,
+"clientBalance": 30,
+"insuranceBalance": 0
+},
+{
+"client": "Test Client A060",
+"clinician": null,
+"services": 420.0,
+"uninvoiced": 0.0,
+"invoiced": 420.0,
+"clientPaid": 420.0,
+"clientBalance": 0,
+"insuranceBalance": 0
+},
+{
+"client": "Test Client A061",
+"clinician": null,
+"services": 325.0,
+"uninvoiced": 0.0,
+"invoiced": 325.0,
+"clientPaid": 325.0,
+"clientBalance": 0,
+"insuranceBalance": 0
+},
+{
+"client": "Test Client A062",
+"clinician": null,
+"services": 1160.0,
+"uninvoiced": 0.0,
+"invoiced": 1160.0,
+"clientPaid": 1160.0,
+"clientBalance": 0,
+"insuranceBalance": 0
+},
+{
+"client": "Test Client A063",
+"clinician": null,
+"services": 315.0,
+"uninvoiced": 30.0,
+"invoiced": 285.0,
+"clientPaid": 225.0,
+"clientBalance": 60,
+"insuranceBalance": 0
+},
+{
+"client": "Test Client A064",
+"clinician": null,
+"services": 2200.0,
+"uninvoiced": 75.0,
+"invoiced": 2125.0,
+"clientPaid": 2125.0,
+"clientBalance": 0,
+"insuranceBalance": 0
+},
+{
+"client": "Test Client A065",
+"clinician": null,
+"services": 775.0,
+"uninvoiced": 0.0,
+"invoiced": 775.0,
+"clientPaid": 775.0,
+"clientBalance": 0,
+"insuranceBalance": 0
+},
+{
+"client": "Test Client A066",
+"clinician": null,
+"services": 195.0,
+"uninvoiced": 0.0,
+"invoiced": 195.0,
+"clientPaid": 195.0,
+"clientBalance": 0,
+"insuranceBalance": 0
+},
+{
+"client": "Test Client A067",
+"clinician": null,
+"services": 175.0,
+"uninvoiced": 0.0,
+"invoiced": 175.0,
+"clientPaid": 175.0,
+"clientBalance": 0,
+"insuranceBalance": 0
+},
+{
+"client": "Test Client A068",
+"clinician": null,
+"services": 1675.0,
+"uninvoiced": 0.0,
+"invoiced": 1675.0,
+"clientPaid": 1675.0,
+"clientBalance": 0,
+"insuranceBalance": 0
+},
+{
+"client": "Test Client A069",
+"clinician": null,
+"services": 775.0,
+"uninvoiced": 0.0,
+"invoiced": 775.0,
+"clientPaid": 775.0,
+"clientBalance": 0,
+"insuranceBalance": 0
+},
+{
+"client": "Test Client A070",
+"clinician": null,
+"services": 285.0,
+"uninvoiced": 0.0,
+"invoiced": 285.0,
+"clientPaid": 285.0,
+"clientBalance": 0,
+"insuranceBalance": 0
+},
+{
+"client": "Test Client A071",
+"clinician": null,
+"services": 270.0,
+"uninvoiced": 0.0,
+"invoiced": 270.0,
+"clientPaid": 270.0,
+"clientBalance": 0,
+"insuranceBalance": 0
+},
+{
+"client": "Test Client A072",
+"clinician": null,
+"services": 1225.0,
+"uninvoiced": 0.0,
+"invoiced": 1225.0,
+"clientPaid": 1225.0,
+"clientBalance": 0,
+"insuranceBalance": 0
+},
+{
+"client": "Test Client A073",
+"clinician": null,
+"services": 1290.0,
+"uninvoiced": 130.0,
+"invoiced": 1160.0,
+"clientPaid": 900.0,
+"clientBalance": 260,
+"insuranceBalance": 0
+},
+{
+"client": "Test Client A074",
+"clinician": null,
+"services": 30.0,
+"uninvoiced": 0.0,
+"invoiced": 30.0,
+"clientPaid": 30.0,
+"clientBalance": 0,
+"insuranceBalance": 0
+},
+{
+"client": "Test Client A075",
+"clinician": null,
+"services": 1450.0,
+"uninvoiced": 150.0,
+"invoiced": 1300.0,
+"clientPaid": 1150.0,
+"clientBalance": 150,
+"insuranceBalance": 0
+},
+{
+"client": "Test Client A076",
+"clinician": null,
+"services": 1180.0,
+"uninvoiced": 0.0,
+"invoiced": 1180.0,
+"clientPaid": 1180.0,
+"clientBalance": 0,
+"insuranceBalance": 0
+},
+{
+"client": "Test Client A077",
+"clinician": null,
+"services": 695.0,
+"uninvoiced": 0.0,
+"invoiced": 695.0,
+"clientPaid": 305.0,
+"clientBalance": 390,
+"insuranceBalance": 0
+},
+{
+"client": "Test Client A078",
+"clinician": null,
+"services": 775.0,
+"uninvoiced": 0.0,
+"invoiced": 775.0,
+"clientPaid": 775.0,
+"clientBalance": 0,
+"insuranceBalance": 0
+},
+{
+"client": "Test Client A079",
+"clinician": null,
+"services": 330.0,
+"uninvoiced": 0.0,
+"invoiced": 330.0,
+"clientPaid": 300.0,
+"clientBalance": 30,
+"insuranceBalance": 0
+},
+{
+"client": "Test Client A080",
+"clinician": null,
+"services": 565.0,
+"uninvoiced": 0.0,
+"invoiced": 565.0,
+"clientPaid": 435.0,
+"clientBalance": 130,
+"insuranceBalance": 0
+},
+{
+"client": "Test Client A081",
+"clinician": null,
+"services": 925.0,
+"uninvoiced": 0.0,
+"invoiced": 925.0,
+"clientPaid": 925.0,
+"clientBalance": 0,
+"insuranceBalance": 0
+},
+{
+"client": "Test Client A082",
+"clinician": null,
+"services": 400.0,
+"uninvoiced": 150.0,
+"invoiced": 250.0,
+"clientPaid": 250.0,
+"clientBalance": 0,
+"insuranceBalance": 0
+},
+{
+"client": "Test Client A083",
+"clinician": null,
+"services": 435.0,
+"uninvoiced": 130.0,
+"invoiced": 305.0,
+"clientPaid": 130.0,
+"clientBalance": 175,
+"insuranceBalance": 0
+}
+]

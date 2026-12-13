@@ -1,0 +1,11992 @@
+[
+{
+"date": "2025-12-12",
+"client": "Test Client A009",
+"clinician": null,
+"code": "90837",
+"fee": 150,
+"insured": false,
+"insPaid": 0,
+"insUnpaid": 0
+},
+{
+"date": "2025-12-12",
+"client": "Test Client A013",
+"clinician": null,
+"code": "90837",
+"fee": 150,
+"insured": true,
+"insPaid": 99,
+"insUnpaid": 0
+},
+{
+"date": "2025-12-12",
+"client": "Test Client A014",
+"clinician": null,
+"code": "90837",
+"fee": 150,
+"insured": false,
+"insPaid": 0,
+"insUnpaid": 0
+},
+{
+"date": "2025-12-15",
+"client": "Test Client A001",
+"clinician": null,
+"code": "90837",
+"fee": 150,
+"insured": true,
+"insPaid": 99,
+"insUnpaid": 0
+},
+{
+"date": "2025-12-15",
+"client": "Test Client A008",
+"clinician": null,
+"code": "90837",
+"fee": 150,
+"insured": false,
+"insPaid": 0,
+"insUnpaid": 0
+},
+{
+"date": "2025-12-15",
+"client": "Test Client A012",
+"clinician": null,
+"code": "90837",
+"fee": 150,
+"insured": false,
+"insPaid": 0,
+"insUnpaid": 0
+},
+{
+"date": "2025-12-15",
+"client": "Test Client A019",
+"clinician": null,
+"code": "90837",
+"fee": 150,
+"insured": true,
+"insPaid": 127,
+"insUnpaid": 0
+},
+{
+"date": "2025-12-16",
+"client": "Test Client A003",
+"clinician": null,
+"code": "90837",
+"fee": 150,
+"insured": true,
+"insPaid": 127,
+"insUnpaid": 0
+},
+{
+"date": "2025-12-16",
+"client": "Test Client A010",
+"clinician": null,
+"code": "90837",
+"fee": 150,
+"insured": false,
+"insPaid": 0,
+"insUnpaid": 0
+},
+{
+"date": "2025-12-16",
+"client": "Test Client A011",
+"clinician": null,
+"code": "90837",
+"fee": 150,
+"insured": true,
+"insPaid": 127,
+"insUnpaid": 0
+},
+{
+"date": "2025-12-17",
+"client": "Test Client A020",
+"clinician": null,
+"code": "90837",
+"fee": 150,
+"insured": false,
+"insPaid": 0,
+"insUnpaid": 0
+},
+{
+"date": "2025-12-17",
+"client": "Test Client A023",
+"clinician": null,
+"code": "90837",
+"fee": 150,
+"insured": false,
+"insPaid": 0,
+"insUnpaid": 0
+},
+{
+"date": "2025-12-17",
+"client": "Test Client A024",
+"clinician": null,
+"code": "90834",
+"fee": 130,
+"insured": false,
+"insPaid": 0,
+"insUnpaid": 0
+},
+{
+"date": "2025-12-17",
+"client": "Test Client A028",
+"clinician": null,
+"code": "90837",
+"fee": 150,
+"insured": true,
+"insPaid": 118,
+"insUnpaid": 0
+},
+{
+"date": "2025-12-18",
+"client": "Test Client A002",
+"clinician": null,
+"code": "90837",
+"fee": 150,
+"insured": false,
+"insPaid": 0,
+"insUnpaid": 0
+},
+{
+"date": "2025-12-18",
+"client": "Test Client A007",
+"clinician": null,
+"code": "90834",
+"fee": 130,
+"insured": false,
+"insPaid": 0,
+"insUnpaid": 0
+},
+{
+"date": "2025-12-18",
+"client": "Test Client A016",
+"clinician": null,
+"code": "90837",
+"fee": 150,
+"insured": false,
+"insPaid": 0,
+"insUnpaid": 0
+},
+{
+"date": "2025-12-18",
+"client": "Test Client A022",
+"clinician": null,
+"code": "90837",
+"fee": 150,
+"insured": true,
+"insPaid": 110,
+"insUnpaid": 0
+},
+{
+"date": "2025-12-18",
+"client": "Test Client A025",
+"clinician": null,
+"code": "90837",
+"fee": 150,
+"insured": true,
+"insPaid": 99,
+"insUnpaid": 0
+},
+{
+"date": "2025-12-18",
+"client": "Test Client A027",
+"clinician": null,
+"code": "90837",
+"fee": 150,
+"insured": false,
+"insPaid": 0,
+"insUnpaid": 0
+},
+{
+"date": "2025-12-19",
+"client": "Test Client A009",
+"clinician": null,
+"code": "90837",
+"fee": 150,
+"insured": false,
+"insPaid": 0,
+"insUnpaid": 0
+},
+{
+"date": "2025-12-19",
+"client": "Test Client A014",
+"clinician": null,
+"code": "90837",
+"fee": 150,
+"insured": false,
+"insPaid": 0,
+"insUnpaid": 0
+},
+{
+"date": "2025-12-22",
+"client": "Test Client A001",
+"clinician": null,
+"code": "90837",
+"fee": 150,
+"insured": true,
+"insPaid": 99,
+"insUnpaid": 0
+},
+{
+"date": "2025-12-22",
+"client": "Test Client A008",
+"clinician": null,
+"code": "90837",
+"fee": 150,
+"insured": false,
+"insPaid": 0,
+"insUnpaid": 0
+},
+{
+"date": "2025-12-22",
+"client": "Test Client A012",
+"clinician": null,
+"code": "90837",
+"fee": 150,
+"insured": false,
+"insPaid": 0,
+"insUnpaid": 0
+},
+{
+"date": "2025-12-22",
+"client": "Test Client A019",
+"clinician": null,
+"code": "90837",
+"fee": 150,
+"insured": true,
+"insPaid": 127,
+"insUnpaid": 0
+},
+{
+"date": "2025-12-22",
+"client": "Test Client A021",
+"clinician": null,
+"code": "90834",
+"fee": 130,
+"insured": true,
+"insPaid": 82,
+"insUnpaid": 0
+},
+{
+"date": "2025-12-23",
+"client": "Test Client A003",
+"clinician": null,
+"code": "90837",
+"fee": 150,
+"insured": true,
+"insPaid": 127,
+"insUnpaid": 0
+},
+{
+"date": "2025-12-23",
+"client": "Test Client A005",
+"clinician": null,
+"code": "90834",
+"fee": 130,
+"insured": false,
+"insPaid": 0,
+"insUnpaid": 0
+},
+{
+"date": "2025-12-23",
+"client": "Test Client A006",
+"clinician": null,
+"code": "90834",
+"fee": 130,
+"insured": true,
+"insPaid": 91,
+"insUnpaid": 0
+},
+{
+"date": "2025-12-23",
+"client": "Test Client A010",
+"clinician": null,
+"code": "90837",
+"fee": 150,
+"insured": false,
+"insPaid": 0,
+"insUnpaid": 0
+},
+{
+"date": "2025-12-23",
+"client": "Test Client A011",
+"clinician": null,
+"code": "90837",
+"fee": 150,
+"insured": true,
+"insPaid": 127,
+"insUnpaid": 0
+},
+{
+"date": "2025-12-23",
+"client": "Test Client A018",
+"clinician": null,
+"code": "90834",
+"fee": 130,
+"insured": false,
+"insPaid": 0,
+"insUnpaid": 0
+},
+{
+"date": "2025-12-24",
+"client": "Test Client A020",
+"clinician": null,
+"code": "90837",
+"fee": 150,
+"insured": false,
+"insPaid": 0,
+"insUnpaid": 0
+},
+{
+"date": "2025-12-24",
+"client": "Test Client A023",
+"clinician": null,
+"code": "90837",
+"fee": 150,
+"insured": false,
+"insPaid": 0,
+"insUnpaid": 0
+},
+{
+"date": "2025-12-24",
+"client": "Test Client A024",
+"clinician": null,
+"code": "90834",
+"fee": 130,
+"insured": false,
+"insPaid": 0,
+"insUnpaid": 0
+},
+{
+"date": "2025-12-25",
+"client": "Test Client A002",
+"clinician": null,
+"code": "90837",
+"fee": 150,
+"insured": false,
+"insPaid": 0,
+"insUnpaid": 0
+},
+{
+"date": "2025-12-25",
+"client": "Test Client A007",
+"clinician": null,
+"code": "90834",
+"fee": 130,
+"insured": false,
+"insPaid": 0,
+"insUnpaid": 0
+},
+{
+"date": "2025-12-25",
+"client": "Test Client A016",
+"clinician": null,
+"code": "90837",
+"fee": 150,
+"insured": false,
+"insPaid": 0,
+"insUnpaid": 0
+},
+{
+"date": "2025-12-25",
+"client": "Test Client A022",
+"clinician": null,
+"code": "90837",
+"fee": 150,
+"insured": true,
+"insPaid": 110,
+"insUnpaid": 0
+},
+{
+"date": "2025-12-25",
+"client": "Test Client A025",
+"clinician": null,
+"code": "90837",
+"fee": 150,
+"insured": true,
+"insPaid": 99,
+"insUnpaid": 0
+},
+{
+"date": "2025-12-25",
+"client": "Test Client A027",
+"clinician": null,
+"code": "90837",
+"fee": 150,
+"insured": false,
+"insPaid": 0,
+"insUnpaid": 0
+},
+{
+"date": "2025-12-26",
+"client": "Test Client A009",
+"clinician": null,
+"code": "90837",
+"fee": 150,
+"insured": false,
+"insPaid": 0,
+"insUnpaid": 0
+},
+{
+"date": "2025-12-26",
+"client": "Test Client A014",
+"clinician": null,
+"code": "90837",
+"fee": 150,
+"insured": false,
+"insPaid": 0,
+"insUnpaid": 0
+},
+{
+"date": "2025-12-29",
+"client": "Test Client A001",
+"clinician": null,
+"code": "90837",
+"fee": 150,
+"insured": true,
+"insPaid": 99,
+"insUnpaid": 0
+},
+{
+"date": "2025-12-29",
+"client": "Test Client A008",
+"clinician": null,
+"code": "90837",
+"fee": 150,
+"insured": false,
+"insPaid": 0,
+"insUnpaid": 0
+},
+{
+"date": "2025-12-29",
+"client": "Test Client A012",
+"clinician": null,
+"code": "90837",
+"fee": 150,
+"insured": false,
+"insPaid": 0,
+"insUnpaid": 0
+},
+{
+"date": "2025-12-29",
+"client": "Test Client A019",
+"clinician": null,
+"code": "90837",
+"fee": 150,
+"insured": true,
+"insPaid": 127,
+"insUnpaid": 0
+},
+{
+"date": "2025-12-30",
+"client": "Test Client A003",
+"clinician": null,
+"code": "90837",
+"fee": 150,
+"insured": true,
+"insPaid": 127,
+"insUnpaid": 0
+},
+{
+"date": "2025-12-30",
+"client": "Test Client A004",
+"clinician": null,
+"code": "90834",
+"fee": 130,
+"insured": true,
+"insPaid": 98,
+"insUnpaid": 0
+},
+{
+"date": "2025-12-30",
+"client": "Test Client A005",
+"clinician": null,
+"code": "90834",
+"fee": 130,
+"insured": false,
+"insPaid": 0,
+"insUnpaid": 0
+},
+{
+"date": "2025-12-30",
+"client": "Test Client A006",
+"clinician": null,
+"code": "90834",
+"fee": 130,
+"insured": true,
+"insPaid": 91,
+"insUnpaid": 0
+},
+{
+"date": "2025-12-30",
+"client": "Test Client A010",
+"clinician": null,
+"code": "90837",
+"fee": 150,
+"insured": false,
+"insPaid": 0,
+"insUnpaid": 0
+},
+{
+"date": "2025-12-30",
+"client": "Test Client A011",
+"clinician": null,
+"code": "90837",
+"fee": 150,
+"insured": true,
+"insPaid": 127,
+"insUnpaid": 0
+},
+{
+"date": "2025-12-30",
+"client": "Test Client A026",
+"clinician": null,
+"code": "90837",
+"fee": 150,
+"insured": true,
+"insPaid": 110,
+"insUnpaid": 0
+},
+{
+"date": "2025-12-30",
+"client": "Test Client A029",
+"clinician": null,
+"code": "90791",
+"fee": 175,
+"insured": true,
+"insPaid": 118,
+"insUnpaid": 0
+},
+{
+"date": "2025-12-31",
+"client": "Test Client A020",
+"clinician": null,
+"code": "90837",
+"fee": 150,
+"insured": false,
+"insPaid": 0,
+"insUnpaid": 0
+},
+{
+"date": "2025-12-31",
+"client": "Test Client A024",
+"clinician": null,
+"code": "90834",
+"fee": 130,
+"insured": false,
+"insPaid": 0,
+"insUnpaid": 0
+},
+{
+"date": "2025-12-31",
+"client": "Test Client A028",
+"clinician": null,
+"code": "90837",
+"fee": 150,
+"insured": true,
+"insPaid": 118,
+"insUnpaid": 0
+},
+{
+"date": "2026-01-01",
+"client": "Test Client A002",
+"clinician": null,
+"code": "90837",
+"fee": 150,
+"insured": false,
+"insPaid": 0,
+"insUnpaid": 0
+},
+{
+"date": "2026-01-01",
+"client": "Test Client A007",
+"clinician": null,
+"code": "90834",
+"fee": 130,
+"insured": false,
+"insPaid": 0,
+"insUnpaid": 0
+},
+{
+"date": "2026-01-01",
+"client": "Test Client A016",
+"clinician": null,
+"code": "90837",
+"fee": 150,
+"insured": false,
+"insPaid": 0,
+"insUnpaid": 0
+},
+{
+"date": "2026-01-01",
+"client": "Test Client A027",
+"clinician": null,
+"code": "90837",
+"fee": 150,
+"insured": false,
+"insPaid": 0,
+"insUnpaid": 0
+},
+{
+"date": "2026-01-02",
+"client": "Test Client A009",
+"clinician": null,
+"code": "90837",
+"fee": 150,
+"insured": false,
+"insPaid": 0,
+"insUnpaid": 0
+},
+{
+"date": "2026-01-02",
+"client": "Test Client A013",
+"clinician": null,
+"code": "90837",
+"fee": 150,
+"insured": true,
+"insPaid": 99,
+"insUnpaid": 0
+},
+{
+"date": "2026-01-02",
+"client": "Test Client A014",
+"clinician": null,
+"code": "90837",
+"fee": 150,
+"insured": false,
+"insPaid": 0,
+"insUnpaid": 0
+},
+{
+"date": "2026-01-05",
+"client": "Test Client A001",
+"clinician": null,
+"code": "90837",
+"fee": 150,
+"insured": true,
+"insPaid": 99,
+"insUnpaid": 0
+},
+{
+"date": "2026-01-05",
+"client": "Test Client A008",
+"clinician": null,
+"code": "90837",
+"fee": 150,
+"insured": false,
+"insPaid": 0,
+"insUnpaid": 0
+},
+{
+"date": "2026-01-05",
+"client": "Test Client A012",
+"clinician": null,
+"code": "90837",
+"fee": 150,
+"insured": false,
+"insPaid": 0,
+"insUnpaid": 0
+},
+{
+"date": "2026-01-05",
+"client": "Test Client A019",
+"clinician": null,
+"code": "90837",
+"fee": 150,
+"insured": true,
+"insPaid": 127,
+"insUnpaid": 0
+},
+{
+"date": "2026-01-05",
+"client": "Test Client A021",
+"clinician": null,
+"code": "90834",
+"fee": 130,
+"insured": true,
+"insPaid": 82,
+"insUnpaid": 0
+},
+{
+"date": "2026-01-06",
+"client": "Test Client A004",
+"clinician": null,
+"code": "90834",
+"fee": 130,
+"insured": true,
+"insPaid": 98,
+"insUnpaid": 0
+},
+{
+"date": "2026-01-06",
+"client": "Test Client A005",
+"clinician": null,
+"code": "90834",
+"fee": 130,
+"insured": false,
+"insPaid": 0,
+"insUnpaid": 0
+},
+{
+"date": "2026-01-06",
+"client": "Test Client A006",
+"clinician": null,
+"code": "90834",
+"fee": 130,
+"insured": true,
+"insPaid": 91,
+"insUnpaid": 0
+},
+{
+"date": "2026-01-06",
+"client": "Test Client A011",
+"clinician": null,
+"code": "90837",
+"fee": 150,
+"insured": true,
+"insPaid": 127,
+"insUnpaid": 0
+},
+{
+"date": "2026-01-06",
+"client": "Test Client A018",
+"clinician": null,
+"code": "90834",
+"fee": 130,
+"insured": false,
+"insPaid": 0,
+"insUnpaid": 0
+},
+{
+"date": "2026-01-06",
+"client": "Test Client A029",
+"clinician": null,
+"code": "90837",
+"fee": 150,
+"insured": true,
+"insPaid": 99,
+"insUnpaid": 0
+},
+{
+"date": "2026-01-06",
+"client": "Test Client A032",
+"clinician": null,
+"code": "90791",
+"fee": 175,
+"insured": false,
+"insPaid": 0,
+"insUnpaid": 0
+},
+{
+"date": "2026-01-07",
+"client": "Test Client A015",
+"clinician": null,
+"code": "90837",
+"fee": 150,
+"insured": false,
+"insPaid": 0,
+"insUnpaid": 0
+},
+{
+"date": "2026-01-07",
+"client": "Test Client A017",
+"clinician": null,
+"code": "90837",
+"fee": 150,
+"insured": true,
+"insPaid": 99,
+"insUnpaid": 0
+},
+{
+"date": "2026-01-07",
+"client": "Test Client A023",
+"clinician": null,
+"code": "90837",
+"fee": 150,
+"insured": false,
+"insPaid": 0,
+"insUnpaid": 0
+},
+{
+"date": "2026-01-07",
+"client": "Test Client A024",
+"clinician": null,
+"code": "90834",
+"fee": 130,
+"insured": false,
+"insPaid": 0,
+"insUnpaid": 0
+},
+{
+"date": "2026-01-08",
+"client": "Test Client A002",
+"clinician": null,
+"code": "90837",
+"fee": 150,
+"insured": false,
+"insPaid": 0,
+"insUnpaid": 0
+},
+{
+"date": "2026-01-08",
+"client": "Test Client A007",
+"clinician": null,
+"code": "90834",
+"fee": 130,
+"insured": false,
+"insPaid": 0,
+"insUnpaid": 0
+},
+{
+"date": "2026-01-08",
+"client": "Test Client A022",
+"clinician": null,
+"code": "90837",
+"fee": 150,
+"insured": true,
+"insPaid": 110,
+"insUnpaid": 0
+},
+{
+"date": "2026-01-08",
+"client": "Test Client A025",
+"clinician": null,
+"code": "90837",
+"fee": 150,
+"insured": true,
+"insPaid": 99,
+"insUnpaid": 0
+},
+{
+"date": "2026-01-08",
+"client": "Test Client A027",
+"clinician": null,
+"code": "90837",
+"fee": 150,
+"insured": false,
+"insPaid": 0,
+"insUnpaid": 0
+},
+{
+"date": "2026-01-08",
+"client": "Test Client A030",
+"clinician": null,
+"code": "90791",
+"fee": 175,
+"insured": true,
+"insPaid": 130,
+"insUnpaid": 0
+},
+{
+"date": "2026-01-09",
+"client": "Test Client A009",
+"clinician": null,
+"code": "90837",
+"fee": 150,
+"insured": false,
+"insPaid": 0,
+"insUnpaid": 0
+},
+{
+"date": "2026-01-09",
+"client": "Test Client A013",
+"clinician": null,
+"code": "90837",
+"fee": 150,
+"insured": true,
+"insPaid": 99,
+"insUnpaid": 0
+},
+{
+"date": "2026-01-12",
+"client": "Test Client A001",
+"clinician": null,
+"code": "90837",
+"fee": 150,
+"insured": true,
+"insPaid": 99,
+"insUnpaid": 0
+},
+{
+"date": "2026-01-12",
+"client": "Test Client A008",
+"clinician": null,
+"code": "90837",
+"fee": 150,
+"insured": false,
+"insPaid": 0,
+"insUnpaid": 0
+},
+{
+"date": "2026-01-12",
+"client": "Test Client A012",
+"clinician": null,
+"code": "90837",
+"fee": 150,
+"insured": false,
+"insPaid": 0,
+"insUnpaid": 0
+},
+{
+"date": "2026-01-12",
+"client": "Test Client A019",
+"clinician": null,
+"code": "90837",
+"fee": 150,
+"insured": true,
+"insPaid": 127,
+"insUnpaid": 0
+},
+{
+"date": "2026-01-13",
+"client": "Test Client A003",
+"clinician": null,
+"code": "90837",
+"fee": 150,
+"insured": true,
+"insPaid": 127,
+"insUnpaid": 0
+},
+{
+"date": "2026-01-13",
+"client": "Test Client A004",
+"clinician": null,
+"code": "90834",
+"fee": 130,
+"insured": true,
+"insPaid": 98,
+"insUnpaid": 0
+},
+{
+"date": "2026-01-13",
+"client": "Test Client A005",
+"clinician": null,
+"code": "90834",
+"fee": 130,
+"insured": false,
+"insPaid": 0,
+"insUnpaid": 0
+},
+{
+"date": "2026-01-13",
+"client": "Test Client A006",
+"clinician": null,
+"code": "90834",
+"fee": 130,
+"insured": true,
+"insPaid": 91,
+"insUnpaid": 0
+},
+{
+"date": "2026-01-13",
+"client": "Test Client A010",
+"clinician": null,
+"code": "90837",
+"fee": 150,
+"insured": false,
+"insPaid": 0,
+"insUnpaid": 0
+},
+{
+"date": "2026-01-13",
+"client": "Test Client A011",
+"clinician": null,
+"code": "90837",
+"fee": 150,
+"insured": true,
+"insPaid": 127,
+"insUnpaid": 0
+},
+{
+"date": "2026-01-13",
+"client": "Test Client A026",
+"clinician": null,
+"code": "90837",
+"fee": 150,
+"insured": true,
+"insPaid": 110,
+"insUnpaid": 0
+},
+{
+"date": "2026-01-13",
+"client": "Test Client A029",
+"clinician": null,
+"code": "90837",
+"fee": 150,
+"insured": true,
+"insPaid": 99,
+"insUnpaid": 0
+},
+{
+"date": "2026-01-13",
+"client": "Test Client A032",
+"clinician": null,
+"code": "90834",
+"fee": 130,
+"insured": false,
+"insPaid": 0,
+"insUnpaid": 0
+},
+{
+"date": "2026-01-13",
+"client": "Test Client A034",
+"clinician": null,
+"code": "90791",
+"fee": 175,
+"insured": true,
+"insPaid": 130,
+"insUnpaid": 0
+},
+{
+"date": "2026-01-14",
+"client": "Test Client A020",
+"clinician": null,
+"code": "90837",
+"fee": 150,
+"insured": false,
+"insPaid": 0,
+"insUnpaid": 0
+},
+{
+"date": "2026-01-14",
+"client": "Test Client A023",
+"clinician": null,
+"code": "90837",
+"fee": 150,
+"insured": false,
+"insPaid": 0,
+"insUnpaid": 0
+},
+{
+"date": "2026-01-14",
+"client": "Test Client A024",
+"clinician": null,
+"code": "90834",
+"fee": 130,
+"insured": false,
+"insPaid": 0,
+"insUnpaid": 0
+},
+{
+"date": "2026-01-14",
+"client": "Test Client A028",
+"clinician": null,
+"code": "90837",
+"fee": 150,
+"insured": true,
+"insPaid": 118,
+"insUnpaid": 0
+},
+{
+"date": "2026-01-15",
+"client": "Test Client A002",
+"clinician": null,
+"code": "90837",
+"fee": 150,
+"insured": false,
+"insPaid": 0,
+"insUnpaid": 0
+},
+{
+"date": "2026-01-15",
+"client": "Test Client A007",
+"clinician": null,
+"code": "90834",
+"fee": 130,
+"insured": false,
+"insPaid": 0,
+"insUnpaid": 0
+},
+{
+"date": "2026-01-15",
+"client": "Test Client A016",
+"clinician": null,
+"code": "90837",
+"fee": 150,
+"insured": false,
+"insPaid": 0,
+"insUnpaid": 0
+},
+{
+"date": "2026-01-15",
+"client": "Test Client A025",
+"clinician": null,
+"code": "90837",
+"fee": 150,
+"insured": true,
+"insPaid": 99,
+"insUnpaid": 0
+},
+{
+"date": "2026-01-15",
+"client": "Test Client A027",
+"clinician": null,
+"code": "90837",
+"fee": 150,
+"insured": false,
+"insPaid": 0,
+"insUnpaid": 0
+},
+{
+"date": "2026-01-15",
+"client": "Test Client A030",
+"clinician": null,
+"code": "90837",
+"fee": 150,
+"insured": true,
+"insPaid": 110,
+"insUnpaid": 0
+},
+{
+"date": "2026-01-16",
+"client": "Test Client A009",
+"clinician": null,
+"code": "90837",
+"fee": 150,
+"insured": false,
+"insPaid": 0,
+"insUnpaid": 0
+},
+{
+"date": "2026-01-16",
+"client": "Test Client A013",
+"clinician": null,
+"code": "90837",
+"fee": 150,
+"insured": true,
+"insPaid": 99,
+"insUnpaid": 0
+},
+{
+"date": "2026-01-19",
+"client": "Test Client A001",
+"clinician": null,
+"code": "90837",
+"fee": 150,
+"insured": true,
+"insPaid": 99,
+"insUnpaid": 0
+},
+{
+"date": "2026-01-19",
+"client": "Test Client A008",
+"clinician": null,
+"code": "90837",
+"fee": 150,
+"insured": false,
+"insPaid": 0,
+"insUnpaid": 0
+},
+{
+"date": "2026-01-19",
+"client": "Test Client A012",
+"clinician": null,
+"code": "90837",
+"fee": 150,
+"insured": false,
+"insPaid": 0,
+"insUnpaid": 0
+},
+{
+"date": "2026-01-19",
+"client": "Test Client A019",
+"clinician": null,
+"code": "90837",
+"fee": 150,
+"insured": true,
+"insPaid": 127,
+"insUnpaid": 0
+},
+{
+"date": "2026-01-19",
+"client": "Test Client A021",
+"clinician": null,
+"code": "90834",
+"fee": 130,
+"insured": true,
+"insPaid": 82,
+"insUnpaid": 0
+},
+{
+"date": "2026-01-20",
+"client": "Test Client A003",
+"clinician": null,
+"code": "90837",
+"fee": 150,
+"insured": true,
+"insPaid": 127,
+"insUnpaid": 0
+},
+{
+"date": "2026-01-20",
+"client": "Test Client A006",
+"clinician": null,
+"code": "90834",
+"fee": 130,
+"insured": true,
+"insPaid": 91,
+"insUnpaid": 0
+},
+{
+"date": "2026-01-20",
+"client": "Test Client A010",
+"clinician": null,
+"code": "90837",
+"fee": 150,
+"insured": false,
+"insPaid": 0,
+"insUnpaid": 0
+},
+{
+"date": "2026-01-20",
+"client": "Test Client A011",
+"clinician": null,
+"code": "90837",
+"fee": 150,
+"insured": true,
+"insPaid": 127,
+"insUnpaid": 0
+},
+{
+"date": "2026-01-20",
+"client": "Test Client A018",
+"clinician": null,
+"code": "90834",
+"fee": 130,
+"insured": false,
+"insPaid": 0,
+"insUnpaid": 0
+},
+{
+"date": "2026-01-20",
+"client": "Test Client A029",
+"clinician": null,
+"code": "90837",
+"fee": 150,
+"insured": true,
+"insPaid": 99,
+"insUnpaid": 0
+},
+{
+"date": "2026-01-21",
+"client": "Test Client A015",
+"clinician": null,
+"code": "90837",
+"fee": 150,
+"insured": false,
+"insPaid": 0,
+"insUnpaid": 0
+},
+{
+"date": "2026-01-21",
+"client": "Test Client A017",
+"clinician": null,
+"code": "90837",
+"fee": 150,
+"insured": true,
+"insPaid": 99,
+"insUnpaid": 0
+},
+{
+"date": "2026-01-21",
+"client": "Test Client A020",
+"clinician": null,
+"code": "90837",
+"fee": 150,
+"insured": false,
+"insPaid": 0,
+"insUnpaid": 0
+},
+{
+"date": "2026-01-21",
+"client": "Test Client A023",
+"clinician": null,
+"code": "90837",
+"fee": 150,
+"insured": false,
+"insPaid": 0,
+"insUnpaid": 0
+},
+{
+"date": "2026-01-21",
+"client": "Test Client A024",
+"clinician": null,
+"code": "90834",
+"fee": 130,
+"insured": false,
+"insPaid": 0,
+"insUnpaid": 0
+},
+{
+"date": "2026-01-22",
+"client": "Test Client A002",
+"clinician": null,
+"code": "90837",
+"fee": 150,
+"insured": false,
+"insPaid": 0,
+"insUnpaid": 0
+},
+{
+"date": "2026-01-22",
+"client": "Test Client A007",
+"clinician": null,
+"code": "90834",
+"fee": 130,
+"insured": false,
+"insPaid": 0,
+"insUnpaid": 0
+},
+{
+"date": "2026-01-22",
+"client": "Test Client A016",
+"clinician": null,
+"code": "90837",
+"fee": 150,
+"insured": false,
+"insPaid": 0,
+"insUnpaid": 0
+},
+{
+"date": "2026-01-22",
+"client": "Test Client A022",
+"clinician": null,
+"code": "90837",
+"fee": 150,
+"insured": true,
+"insPaid": 110,
+"insUnpaid": 0
+},
+{
+"date": "2026-01-22",
+"client": "Test Client A025",
+"clinician": null,
+"code": "90837",
+"fee": 150,
+"insured": true,
+"insPaid": 99,
+"insUnpaid": 0
+},
+{
+"date": "2026-01-22",
+"client": "Test Client A027",
+"clinician": null,
+"code": "90837",
+"fee": 150,
+"insured": false,
+"insPaid": 0,
+"insUnpaid": 0
+},
+{
+"date": "2026-01-22",
+"client": "Test Client A030",
+"clinician": null,
+"code": "90837",
+"fee": 150,
+"insured": true,
+"insPaid": 110,
+"insUnpaid": 0
+},
+{
+"date": "2026-01-22",
+"client": "Test Client A031",
+"clinician": null,
+"code": "90791",
+"fee": 175,
+"insured": false,
+"insPaid": 0,
+"insUnpaid": 0
+},
+{
+"date": "2026-01-22",
+"client": "Test Client A035",
+"clinician": null,
+"code": "90791",
+"fee": 175,
+"insured": false,
+"insPaid": 0,
+"insUnpaid": 0
+},
+{
+"date": "2026-01-23",
+"client": "Test Client A009",
+"clinician": null,
+"code": "90837",
+"fee": 150,
+"insured": false,
+"insPaid": 0,
+"insUnpaid": 0
+},
+{
+"date": "2026-01-23",
+"client": "Test Client A013",
+"clinician": null,
+"code": "90837",
+"fee": 150,
+"insured": true,
+"insPaid": 99,
+"insUnpaid": 0
+},
+{
+"date": "2026-01-23",
+"client": "Test Client A014",
+"clinician": null,
+"code": "90837",
+"fee": 150,
+"insured": false,
+"insPaid": 0,
+"insUnpaid": 0
+},
+{
+"date": "2026-01-26",
+"client": "Test Client A001",
+"clinician": null,
+"code": "90837",
+"fee": 150,
+"insured": true,
+"insPaid": 99,
+"insUnpaid": 0
+},
+{
+"date": "2026-01-26",
+"client": "Test Client A008",
+"clinician": null,
+"code": "90837",
+"fee": 150,
+"insured": false,
+"insPaid": 0,
+"insUnpaid": 0
+},
+{
+"date": "2026-01-26",
+"client": "Test Client A012",
+"clinician": null,
+"code": "90837",
+"fee": 150,
+"insured": false,
+"insPaid": 0,
+"insUnpaid": 0
+},
+{
+"date": "2026-01-27",
+"client": "Test Client A003",
+"clinician": null,
+"code": "90837",
+"fee": 150,
+"insured": true,
+"insPaid": 127,
+"insUnpaid": 0
+},
+{
+"date": "2026-01-27",
+"client": "Test Client A005",
+"clinician": null,
+"code": "90834",
+"fee": 130,
+"insured": false,
+"insPaid": 0,
+"insUnpaid": 0
+},
+{
+"date": "2026-01-27",
+"client": "Test Client A006",
+"clinician": null,
+"code": "90834",
+"fee": 130,
+"insured": true,
+"insPaid": 91,
+"insUnpaid": 0
+},
+{
+"date": "2026-01-27",
+"client": "Test Client A011",
+"clinician": null,
+"code": "90837",
+"fee": 150,
+"insured": true,
+"insPaid": 127,
+"insUnpaid": 0
+},
+{
+"date": "2026-01-27",
+"client": "Test Client A026",
+"clinician": null,
+"code": "90837",
+"fee": 150,
+"insured": true,
+"insPaid": 110,
+"insUnpaid": 0
+},
+{
+"date": "2026-01-27",
+"client": "Test Client A029",
+"clinician": null,
+"code": "90837",
+"fee": 150,
+"insured": true,
+"insPaid": 99,
+"insUnpaid": 0
+},
+{
+"date": "2026-01-27",
+"client": "Test Client A034",
+"clinician": null,
+"code": "90837",
+"fee": 150,
+"insured": true,
+"insPaid": 110,
+"insUnpaid": 0
+},
+{
+"date": "2026-01-27",
+"client": "Test Client A038",
+"clinician": null,
+"code": "90791",
+"fee": 175,
+"insured": false,
+"insPaid": 0,
+"insUnpaid": 0
+},
+{
+"date": "2026-01-28",
+"client": "Test Client A023",
+"clinician": null,
+"code": "90837",
+"fee": 150,
+"insured": false,
+"insPaid": 0,
+"insUnpaid": 0
+},
+{
+"date": "2026-01-28",
+"client": "Test Client A024",
+"clinician": null,
+"code": "90834",
+"fee": 130,
+"insured": false,
+"insPaid": 0,
+"insUnpaid": 0
+},
+{
+"date": "2026-01-28",
+"client": "Test Client A028",
+"clinician": null,
+"code": "90837",
+"fee": 150,
+"insured": true,
+"insPaid": 118,
+"insUnpaid": 0
+},
+{
+"date": "2026-01-29",
+"client": "Test Client A002",
+"clinician": null,
+"code": "90837",
+"fee": 150,
+"insured": false,
+"insPaid": 0,
+"insUnpaid": 0
+},
+{
+"date": "2026-01-29",
+"client": "Test Client A007",
+"clinician": null,
+"code": "90834",
+"fee": 130,
+"insured": false,
+"insPaid": 0,
+"insUnpaid": 0
+},
+{
+"date": "2026-01-29",
+"client": "Test Client A016",
+"clinician": null,
+"code": "90837",
+"fee": 150,
+"insured": false,
+"insPaid": 0,
+"insUnpaid": 0
+},
+{
+"date": "2026-01-29",
+"client": "Test Client A022",
+"clinician": null,
+"code": "90837",
+"fee": 150,
+"insured": true,
+"insPaid": 110,
+"insUnpaid": 0
+},
+{
+"date": "2026-01-29",
+"client": "Test Client A025",
+"clinician": null,
+"code": "90837",
+"fee": 150,
+"insured": true,
+"insPaid": 99,
+"insUnpaid": 0
+},
+{
+"date": "2026-01-29",
+"client": "Test Client A027",
+"clinician": null,
+"code": "90837",
+"fee": 150,
+"insured": false,
+"insPaid": 0,
+"insUnpaid": 0
+},
+{
+"date": "2026-01-29",
+"client": "Test Client A031",
+"clinician": null,
+"code": "90834",
+"fee": 130,
+"insured": false,
+"insPaid": 0,
+"insUnpaid": 0
+},
+{
+"date": "2026-01-30",
+"client": "Test Client A009",
+"clinician": null,
+"code": "90837",
+"fee": 150,
+"insured": false,
+"insPaid": 0,
+"insUnpaid": 0
+},
+{
+"date": "2026-01-30",
+"client": "Test Client A013",
+"clinician": null,
+"code": "90837",
+"fee": 150,
+"insured": true,
+"insPaid": 99,
+"insUnpaid": 0
+},
+{
+"date": "2026-02-02",
+"client": "Test Client A001",
+"clinician": null,
+"code": "90837",
+"fee": 150,
+"insured": true,
+"insPaid": 99,
+"insUnpaid": 0
+},
+{
+"date": "2026-02-02",
+"client": "Test Client A008",
+"clinician": null,
+"code": "90837",
+"fee": 150,
+"insured": false,
+"insPaid": 0,
+"insUnpaid": 0
+},
+{
+"date": "2026-02-02",
+"client": "Test Client A012",
+"clinician": null,
+"code": "90837",
+"fee": 150,
+"insured": false,
+"insPaid": 0,
+"insUnpaid": 0
+},
+{
+"date": "2026-02-02",
+"client": "Test Client A021",
+"clinician": null,
+"code": "90834",
+"fee": 130,
+"insured": true,
+"insPaid": 82,
+"insUnpaid": 0
+},
+{
+"date": "2026-02-02",
+"client": "Test Client A037",
+"clinician": null,
+"code": "90791",
+"fee": 175,
+"insured": false,
+"insPaid": 0,
+"insUnpaid": 0
+},
+{
+"date": "2026-02-03",
+"client": "Test Client A005",
+"clinician": null,
+"code": "90834",
+"fee": 130,
+"insured": false,
+"insPaid": 0,
+"insUnpaid": 0
+},
+{
+"date": "2026-02-03",
+"client": "Test Client A006",
+"clinician": null,
+"code": "90834",
+"fee": 130,
+"insured": true,
+"insPaid": 91,
+"insUnpaid": 0
+},
+{
+"date": "2026-02-03",
+"client": "Test Client A011",
+"clinician": null,
+"code": "90837",
+"fee": 150,
+"insured": true,
+"insPaid": 127,
+"insUnpaid": 0
+},
+{
+"date": "2026-02-03",
+"client": "Test Client A018",
+"clinician": null,
+"code": "90834",
+"fee": 130,
+"insured": false,
+"insPaid": 0,
+"insUnpaid": 0
+},
+{
+"date": "2026-02-03",
+"client": "Test Client A029",
+"clinician": null,
+"code": "90837",
+"fee": 150,
+"insured": true,
+"insPaid": 99,
+"insUnpaid": 0
+},
+{
+"date": "2026-02-03",
+"client": "Test Client A032",
+"clinician": null,
+"code": "90834",
+"fee": 130,
+"insured": false,
+"insPaid": 0,
+"insUnpaid": 0
+},
+{
+"date": "2026-02-03",
+"client": "Test Client A033",
+"clinician": null,
+"code": "90791",
+"fee": 175,
+"insured": false,
+"insPaid": 0,
+"insUnpaid": 0
+},
+{
+"date": "2026-02-03",
+"client": "Test Client A036",
+"clinician": null,
+"code": "90791",
+"fee": 175,
+"insured": true,
+"insPaid": 140,
+"insUnpaid": 0
+},
+{
+"date": "2026-02-03",
+"client": "Test Client A038",
+"clinician": null,
+"code": "90834",
+"fee": 130,
+"insured": false,
+"insPaid": 0,
+"insUnpaid": 0
+},
+{
+"date": "2026-02-04",
+"client": "Test Client A015",
+"clinician": null,
+"code": "90837",
+"fee": 150,
+"insured": false,
+"insPaid": 0,
+"insUnpaid": 0
+},
+{
+"date": "2026-02-04",
+"client": "Test Client A017",
+"clinician": null,
+"code": "90837",
+"fee": 150,
+"insured": true,
+"insPaid": 99,
+"insUnpaid": 0
+},
+{
+"date": "2026-02-04",
+"client": "Test Client A020",
+"clinician": null,
+"code": "90837",
+"fee": 150,
+"insured": false,
+"insPaid": 0,
+"insUnpaid": 0
+},
+{
+"date": "2026-02-04",
+"client": "Test Client A024",
+"clinician": null,
+"code": "90834",
+"fee": 130,
+"insured": false,
+"insPaid": 0,
+"insUnpaid": 0
+},
+{
+"date": "2026-02-05",
+"client": "Test Client A002",
+"clinician": null,
+"code": "90837",
+"fee": 150,
+"insured": false,
+"insPaid": 0,
+"insUnpaid": 0
+},
+{
+"date": "2026-02-05",
+"client": "Test Client A007",
+"clinician": null,
+"code": "90834",
+"fee": 130,
+"insured": false,
+"insPaid": 0,
+"insUnpaid": 0
+},
+{
+"date": "2026-02-05",
+"client": "Test Client A016",
+"clinician": null,
+"code": "90837",
+"fee": 150,
+"insured": false,
+"insPaid": 0,
+"insUnpaid": 0
+},
+{
+"date": "2026-02-05",
+"client": "Test Client A025",
+"clinician": null,
+"code": "90837",
+"fee": 150,
+"insured": true,
+"insPaid": 99,
+"insUnpaid": 0
+},
+{
+"date": "2026-02-05",
+"client": "Test Client A027",
+"clinician": null,
+"code": "90837",
+"fee": 150,
+"insured": false,
+"insPaid": 0,
+"insUnpaid": 0
+},
+{
+"date": "2026-02-05",
+"client": "Test Client A031",
+"clinician": null,
+"code": "90834",
+"fee": 130,
+"insured": false,
+"insPaid": 0,
+"insUnpaid": 0
+},
+{
+"date": "2026-02-06",
+"client": "Test Client A014",
+"clinician": null,
+"code": "90837",
+"fee": 150,
+"insured": false,
+"insPaid": 0,
+"insUnpaid": 0
+},
+{
+"date": "2026-02-09",
+"client": "Test Client A008",
+"clinician": null,
+"code": "90837",
+"fee": 150,
+"insured": false,
+"insPaid": 0,
+"insUnpaid": 0
+},
+{
+"date": "2026-02-09",
+"client": "Test Client A012",
+"clinician": null,
+"code": "90837",
+"fee": 150,
+"insured": false,
+"insPaid": 0,
+"insUnpaid": 0
+},
+{
+"date": "2026-02-09",
+"client": "Test Client A037",
+"clinician": null,
+"code": "90837",
+"fee": 150,
+"insured": false,
+"insPaid": 0,
+"insUnpaid": 0
+},
+{
+"date": "2026-02-10",
+"client": "Test Client A003",
+"clinician": null,
+"code": "90837",
+"fee": 150,
+"insured": true,
+"insPaid": 127,
+"insUnpaid": 0
+},
+{
+"date": "2026-02-10",
+"client": "Test Client A005",
+"clinician": null,
+"code": "90834",
+"fee": 130,
+"insured": false,
+"insPaid": 0,
+"insUnpaid": 0
+},
+{
+"date": "2026-02-10",
+"client": "Test Client A006",
+"clinician": null,
+"code": "90834",
+"fee": 130,
+"insured": true,
+"insPaid": 91,
+"insUnpaid": 0
+},
+{
+"date": "2026-02-10",
+"client": "Test Client A010",
+"clinician": null,
+"code": "90837",
+"fee": 150,
+"insured": false,
+"insPaid": 0,
+"insUnpaid": 0
+},
+{
+"date": "2026-02-10",
+"client": "Test Client A011",
+"clinician": null,
+"code": "90837",
+"fee": 150,
+"insured": true,
+"insPaid": 127,
+"insUnpaid": 0
+},
+{
+"date": "2026-02-10",
+"client": "Test Client A029",
+"clinician": null,
+"code": "90837",
+"fee": 150,
+"insured": true,
+"insPaid": 99,
+"insUnpaid": 0
+},
+{
+"date": "2026-02-10",
+"client": "Test Client A034",
+"clinician": null,
+"code": "90837",
+"fee": 150,
+"insured": true,
+"insPaid": 110,
+"insUnpaid": 0
+},
+{
+"date": "2026-02-10",
+"client": "Test Client A038",
+"clinician": null,
+"code": "90834",
+"fee": 130,
+"insured": false,
+"insPaid": 0,
+"insUnpaid": 0
+},
+{
+"date": "2026-02-11",
+"client": "Test Client A020",
+"clinician": null,
+"code": "90837",
+"fee": 150,
+"insured": false,
+"insPaid": 0,
+"insUnpaid": 0
+},
+{
+"date": "2026-02-11",
+"client": "Test Client A023",
+"clinician": null,
+"code": "90837",
+"fee": 150,
+"insured": false,
+"insPaid": 0,
+"insUnpaid": 0
+},
+{
+"date": "2026-02-11",
+"client": "Test Client A028",
+"clinician": null,
+"code": "90837",
+"fee": 150,
+"insured": true,
+"insPaid": 118,
+"insUnpaid": 0
+},
+{
+"date": "2026-02-12",
+"client": "Test Client A002",
+"clinician": null,
+"code": "90837",
+"fee": 150,
+"insured": false,
+"insPaid": 0,
+"insUnpaid": 0
+},
+{
+"date": "2026-02-12",
+"client": "Test Client A007",
+"clinician": null,
+"code": "90834",
+"fee": 130,
+"insured": false,
+"insPaid": 0,
+"insUnpaid": 0
+},
+{
+"date": "2026-02-12",
+"client": "Test Client A016",
+"clinician": null,
+"code": "90837",
+"fee": 150,
+"insured": false,
+"insPaid": 0,
+"insUnpaid": 0
+},
+{
+"date": "2026-02-12",
+"client": "Test Client A022",
+"clinician": null,
+"code": "90837",
+"fee": 150,
+"insured": true,
+"insPaid": 110,
+"insUnpaid": 0
+},
+{
+"date": "2026-02-12",
+"client": "Test Client A025",
+"clinician": null,
+"code": "90837",
+"fee": 150,
+"insured": true,
+"insPaid": 99,
+"insUnpaid": 0
+},
+{
+"date": "2026-02-12",
+"client": "Test Client A027",
+"clinician": null,
+"code": "90837",
+"fee": 150,
+"insured": false,
+"insPaid": 0,
+"insUnpaid": 0
+},
+{
+"date": "2026-02-12",
+"client": "Test Client A039",
+"clinician": null,
+"code": "90791",
+"fee": 175,
+"insured": false,
+"insPaid": 0,
+"insUnpaid": 0
+},
+{
+"date": "2026-02-13",
+"client": "Test Client A009",
+"clinician": null,
+"code": "90837",
+"fee": 150,
+"insured": false,
+"insPaid": 0,
+"insUnpaid": 0
+},
+{
+"date": "2026-02-13",
+"client": "Test Client A013",
+"clinician": null,
+"code": "90837",
+"fee": 150,
+"insured": true,
+"insPaid": 99,
+"insUnpaid": 0
+},
+{
+"date": "2026-02-16",
+"client": "Test Client A001",
+"clinician": null,
+"code": "90837",
+"fee": 150,
+"insured": true,
+"insPaid": 99,
+"insUnpaid": 0
+},
+{
+"date": "2026-02-16",
+"client": "Test Client A008",
+"clinician": null,
+"code": "90837",
+"fee": 150,
+"insured": false,
+"insPaid": 0,
+"insUnpaid": 0
+},
+{
+"date": "2026-02-16",
+"client": "Test Client A012",
+"clinician": null,
+"code": "90837",
+"fee": 150,
+"insured": false,
+"insPaid": 0,
+"insUnpaid": 0
+},
+{
+"date": "2026-02-16",
+"client": "Test Client A021",
+"clinician": null,
+"code": "90834",
+"fee": 130,
+"insured": true,
+"insPaid": 82,
+"insUnpaid": 0
+},
+{
+"date": "2026-02-16",
+"client": "Test Client A037",
+"clinician": null,
+"code": "90837",
+"fee": 150,
+"insured": false,
+"insPaid": 0,
+"insUnpaid": 0
+},
+{
+"date": "2026-02-16",
+"client": "Test Client A040",
+"clinician": null,
+"code": "90791",
+"fee": 175,
+"insured": false,
+"insPaid": 0,
+"insUnpaid": 0
+},
+{
+"date": "2026-02-16",
+"client": "Test Client A041",
+"clinician": null,
+"code": "90791",
+"fee": 175,
+"insured": true,
+"insPaid": 118,
+"insUnpaid": 0
+},
+{
+"date": "2026-02-17",
+"client": "Test Client A003",
+"clinician": null,
+"code": "90837",
+"fee": 150,
+"insured": true,
+"insPaid": 127,
+"insUnpaid": 0
+},
+{
+"date": "2026-02-17",
+"client": "Test Client A006",
+"clinician": null,
+"code": "90834",
+"fee": 130,
+"insured": true,
+"insPaid": 91,
+"insUnpaid": 0
+},
+{
+"date": "2026-02-17",
+"client": "Test Client A029",
+"clinician": null,
+"code": "90837",
+"fee": 150,
+"insured": true,
+"insPaid": 99,
+"insUnpaid": 0
+},
+{
+"date": "2026-02-17",
+"client": "Test Client A032",
+"clinician": null,
+"code": "90834",
+"fee": 130,
+"insured": false,
+"insPaid": 0,
+"insUnpaid": 0
+},
+{
+"date": "2026-02-17",
+"client": "Test Client A036",
+"clinician": null,
+"code": "90834",
+"fee": 130,
+"insured": true,
+"insPaid": 98,
+"insUnpaid": 0
+},
+{
+"date": "2026-02-18",
+"client": "Test Client A015",
+"clinician": null,
+"code": "90837",
+"fee": 150,
+"insured": false,
+"insPaid": 0,
+"insUnpaid": 0
+},
+{
+"date": "2026-02-18",
+"client": "Test Client A020",
+"clinician": null,
+"code": "90837",
+"fee": 150,
+"insured": false,
+"insPaid": 0,
+"insUnpaid": 0
+},
+{
+"date": "2026-02-18",
+"client": "Test Client A023",
+"clinician": null,
+"code": "90837",
+"fee": 150,
+"insured": false,
+"insPaid": 0,
+"insUnpaid": 0
+},
+{
+"date": "2026-02-18",
+"client": "Test Client A042",
+"clinician": null,
+"code": "90791",
+"fee": 175,
+"insured": true,
+"insPaid": 130,
+"insUnpaid": 0
+},
+{
+"date": "2026-02-19",
+"client": "Test Client A007",
+"clinician": null,
+"code": "90834",
+"fee": 130,
+"insured": false,
+"insPaid": 0,
+"insUnpaid": 0
+},
+{
+"date": "2026-02-19",
+"client": "Test Client A025",
+"clinician": null,
+"code": "90837",
+"fee": 150,
+"insured": true,
+"insPaid": 99,
+"insUnpaid": 0
+},
+{
+"date": "2026-02-19",
+"client": "Test Client A027",
+"clinician": null,
+"code": "90837",
+"fee": 150,
+"insured": false,
+"insPaid": 0,
+"insUnpaid": 0
+},
+{
+"date": "2026-02-19",
+"client": "Test Client A031",
+"clinician": null,
+"code": "90834",
+"fee": 130,
+"insured": false,
+"insPaid": 0,
+"insUnpaid": 0
+},
+{
+"date": "2026-02-19",
+"client": "Test Client A035",
+"clinician": null,
+"code": "90837",
+"fee": 150,
+"insured": false,
+"insPaid": 0,
+"insUnpaid": 0
+},
+{
+"date": "2026-02-19",
+"client": "Test Client A039",
+"clinician": null,
+"code": "90837",
+"fee": 150,
+"insured": false,
+"insPaid": 0,
+"insUnpaid": 0
+},
+{
+"date": "2026-02-20",
+"client": "Test Client A009",
+"clinician": null,
+"code": "90837",
+"fee": 150,
+"insured": false,
+"insPaid": 0,
+"insUnpaid": 0
+},
+{
+"date": "2026-02-20",
+"client": "Test Client A013",
+"clinician": null,
+"code": "90837",
+"fee": 150,
+"insured": true,
+"insPaid": 99,
+"insUnpaid": 0
+},
+{
+"date": "2026-02-20",
+"client": "Test Client A014",
+"clinician": null,
+"code": "90837",
+"fee": 150,
+"insured": false,
+"insPaid": 0,
+"insUnpaid": 0
+},
+{
+"date": "2026-02-23",
+"client": "Test Client A001",
+"clinician": null,
+"code": "90837",
+"fee": 150,
+"insured": true,
+"insPaid": 99,
+"insUnpaid": 0
+},
+{
+"date": "2026-02-23",
+"client": "Test Client A012",
+"clinician": null,
+"code": "90837",
+"fee": 150,
+"insured": false,
+"insPaid": 0,
+"insUnpaid": 0
+},
+{
+"date": "2026-02-23",
+"client": "Test Client A037",
+"clinician": null,
+"code": "90837",
+"fee": 150,
+"insured": false,
+"insPaid": 0,
+"insUnpaid": 0
+},
+{
+"date": "2026-02-23",
+"client": "Test Client A041",
+"clinician": null,
+"code": "90837",
+"fee": 150,
+"insured": true,
+"insPaid": 99,
+"insUnpaid": 0
+},
+{
+"date": "2026-02-23",
+"client": "Test Client A043",
+"clinician": null,
+"code": "90791",
+"fee": 175,
+"insured": true,
+"insPaid": 151,
+"insUnpaid": 0
+},
+{
+"date": "2026-02-24",
+"client": "Test Client A005",
+"clinician": null,
+"code": "90834",
+"fee": 130,
+"insured": false,
+"insPaid": 0,
+"insUnpaid": 0
+},
+{
+"date": "2026-02-24",
+"client": "Test Client A029",
+"clinician": null,
+"code": "90837",
+"fee": 150,
+"insured": true,
+"insPaid": 99,
+"insUnpaid": 0
+},
+{
+"date": "2026-02-24",
+"client": "Test Client A032",
+"clinician": null,
+"code": "90834",
+"fee": 130,
+"insured": false,
+"insPaid": 0,
+"insUnpaid": 0
+},
+{
+"date": "2026-02-24",
+"client": "Test Client A034",
+"clinician": null,
+"code": "90837",
+"fee": 150,
+"insured": true,
+"insPaid": 110,
+"insUnpaid": 0
+},
+{
+"date": "2026-02-24",
+"client": "Test Client A036",
+"clinician": null,
+"code": "90834",
+"fee": 130,
+"insured": true,
+"insPaid": 98,
+"insUnpaid": 0
+},
+{
+"date": "2026-02-24",
+"client": "Test Client A038",
+"clinician": null,
+"code": "90834",
+"fee": 130,
+"insured": false,
+"insPaid": 0,
+"insUnpaid": 0
+},
+{
+"date": "2026-02-25",
+"client": "Test Client A020",
+"clinician": null,
+"code": "90837",
+"fee": 150,
+"insured": false,
+"insPaid": 0,
+"insUnpaid": 0
+},
+{
+"date": "2026-02-25",
+"client": "Test Client A023",
+"clinician": null,
+"code": "90837",
+"fee": 150,
+"insured": false,
+"insPaid": 0,
+"insUnpaid": 0
+},
+{
+"date": "2026-02-25",
+"client": "Test Client A024",
+"clinician": null,
+"code": "90834",
+"fee": 130,
+"insured": false,
+"insPaid": 0,
+"insUnpaid": 0
+},
+{
+"date": "2026-02-25",
+"client": "Test Client A028",
+"clinician": null,
+"code": "90837",
+"fee": 150,
+"insured": true,
+"insPaid": 118,
+"insUnpaid": 0
+},
+{
+"date": "2026-02-26",
+"client": "Test Client A007",
+"clinician": null,
+"code": "90834",
+"fee": 130,
+"insured": false,
+"insPaid": 0,
+"insUnpaid": 0
+},
+{
+"date": "2026-02-26",
+"client": "Test Client A016",
+"clinician": null,
+"code": "90837",
+"fee": 150,
+"insured": false,
+"insPaid": 0,
+"insUnpaid": 0
+},
+{
+"date": "2026-02-26",
+"client": "Test Client A025",
+"clinician": null,
+"code": "90837",
+"fee": 150,
+"insured": true,
+"insPaid": 99,
+"insUnpaid": 0
+},
+{
+"date": "2026-02-26",
+"client": "Test Client A027",
+"clinician": null,
+"code": "90837",
+"fee": 150,
+"insured": false,
+"insPaid": 0,
+"insUnpaid": 0
+},
+{
+"date": "2026-02-26",
+"client": "Test Client A031",
+"clinician": null,
+"code": "90834",
+"fee": 130,
+"insured": false,
+"insPaid": 0,
+"insUnpaid": 0
+},
+{
+"date": "2026-02-27",
+"client": "Test Client A009",
+"clinician": null,
+"code": "90837",
+"fee": 150,
+"insured": false,
+"insPaid": 0,
+"insUnpaid": 0
+},
+{
+"date": "2026-02-27",
+"client": "Test Client A013",
+"clinician": null,
+"code": "90837",
+"fee": 150,
+"insured": true,
+"insPaid": 99,
+"insUnpaid": 0
+},
+{
+"date": "2026-02-27",
+"client": "Test Client A014",
+"clinician": null,
+"code": "90837",
+"fee": 150,
+"insured": false,
+"insPaid": 0,
+"insUnpaid": 0
+},
+{
+"date": "2026-03-02",
+"client": "Test Client A001",
+"clinician": null,
+"code": "90837",
+"fee": 150,
+"insured": true,
+"insPaid": 99,
+"insUnpaid": 0
+},
+{
+"date": "2026-03-02",
+"client": "Test Client A012",
+"clinician": null,
+"code": "90837",
+"fee": 150,
+"insured": false,
+"insPaid": 0,
+"insUnpaid": 0
+},
+{
+"date": "2026-03-02",
+"client": "Test Client A037",
+"clinician": null,
+"code": "90837",
+"fee": 150,
+"insured": false,
+"insPaid": 0,
+"insUnpaid": 0
+},
+{
+"date": "2026-03-02",
+"client": "Test Client A040",
+"clinician": null,
+"code": "90837",
+"fee": 150,
+"insured": false,
+"insPaid": 0,
+"insUnpaid": 0
+},
+{
+"date": "2026-03-02",
+"client": "Test Client A041",
+"clinician": null,
+"code": "90837",
+"fee": 150,
+"insured": true,
+"insPaid": 99,
+"insUnpaid": 0
+},
+{
+"date": "2026-03-03",
+"client": "Test Client A003",
+"clinician": null,
+"code": "90837",
+"fee": 150,
+"insured": true,
+"insPaid": 127,
+"insUnpaid": 0
+},
+{
+"date": "2026-03-03",
+"client": "Test Client A006",
+"clinician": null,
+"code": "90834",
+"fee": 130,
+"insured": true,
+"insPaid": 91,
+"insUnpaid": 0
+},
+{
+"date": "2026-03-03",
+"client": "Test Client A011",
+"clinician": null,
+"code": "90837",
+"fee": 150,
+"insured": true,
+"insPaid": 127,
+"insUnpaid": 0
+},
+{
+"date": "2026-03-03",
+"client": "Test Client A018",
+"clinician": null,
+"code": "90834",
+"fee": 130,
+"insured": false,
+"insPaid": 0,
+"insUnpaid": 0
+},
+{
+"date": "2026-03-03",
+"client": "Test Client A029",
+"clinician": null,
+"code": "90837",
+"fee": 150,
+"insured": true,
+"insPaid": 99,
+"insUnpaid": 0
+},
+{
+"date": "2026-03-03",
+"client": "Test Client A033",
+"clinician": null,
+"code": "90834",
+"fee": 130,
+"insured": false,
+"insPaid": 0,
+"insUnpaid": 0
+},
+{
+"date": "2026-03-03",
+"client": "Test Client A036",
+"clinician": null,
+"code": "90834",
+"fee": 130,
+"insured": true,
+"insPaid": 98,
+"insUnpaid": 0
+},
+{
+"date": "2026-03-03",
+"client": "Test Client A038",
+"clinician": null,
+"code": "90834",
+"fee": 130,
+"insured": false,
+"insPaid": 0,
+"insUnpaid": 0
+},
+{
+"date": "2026-03-04",
+"client": "Test Client A015",
+"clinician": null,
+"code": "90837",
+"fee": 150,
+"insured": false,
+"insPaid": 0,
+"insUnpaid": 0
+},
+{
+"date": "2026-03-04",
+"client": "Test Client A017",
+"clinician": null,
+"code": "90837",
+"fee": 150,
+"insured": true,
+"insPaid": 99,
+"insUnpaid": 0
+},
+{
+"date": "2026-03-04",
+"client": "Test Client A020",
+"clinician": null,
+"code": "90837",
+"fee": 150,
+"insured": false,
+"insPaid": 0,
+"insUnpaid": 0
+},
+{
+"date": "2026-03-04",
+"client": "Test Client A023",
+"clinician": null,
+"code": "90837",
+"fee": 150,
+"insured": false,
+"insPaid": 0,
+"insUnpaid": 0
+},
+{
+"date": "2026-03-04",
+"client": "Test Client A024",
+"clinician": null,
+"code": "90834",
+"fee": 130,
+"insured": false,
+"insPaid": 0,
+"insUnpaid": 0
+},
+{
+"date": "2026-03-05",
+"client": "Test Client A002",
+"clinician": null,
+"code": "90837",
+"fee": 150,
+"insured": false,
+"insPaid": 0,
+"insUnpaid": 0
+},
+{
+"date": "2026-03-05",
+"client": "Test Client A007",
+"clinician": null,
+"code": "90834",
+"fee": 130,
+"insured": false,
+"insPaid": 0,
+"insUnpaid": 0
+},
+{
+"date": "2026-03-05",
+"client": "Test Client A016",
+"clinician": null,
+"code": "90837",
+"fee": 150,
+"insured": false,
+"insPaid": 0,
+"insUnpaid": 0
+},
+{
+"date": "2026-03-05",
+"client": "Test Client A025",
+"clinician": null,
+"code": "90837",
+"fee": 150,
+"insured": true,
+"insPaid": 99,
+"insUnpaid": 0
+},
+{
+"date": "2026-03-05",
+"client": "Test Client A027",
+"clinician": null,
+"code": "90837",
+"fee": 150,
+"insured": false,
+"insPaid": 0,
+"insUnpaid": 0
+},
+{
+"date": "2026-03-05",
+"client": "Test Client A035",
+"clinician": null,
+"code": "90837",
+"fee": 150,
+"insured": false,
+"insPaid": 0,
+"insUnpaid": 0
+},
+{
+"date": "2026-03-05",
+"client": "Test Client A039",
+"clinician": null,
+"code": "90837",
+"fee": 150,
+"insured": false,
+"insPaid": 0,
+"insUnpaid": 0
+},
+{
+"date": "2026-03-05",
+"client": "Test Client A045",
+"clinician": null,
+"code": "90791",
+"fee": 175,
+"insured": true,
+"insPaid": 118,
+"insUnpaid": 0
+},
+{
+"date": "2026-03-06",
+"client": "Test Client A009",
+"clinician": null,
+"code": "90837",
+"fee": 150,
+"insured": false,
+"insPaid": 0,
+"insUnpaid": 0
+},
+{
+"date": "2026-03-06",
+"client": "Test Client A013",
+"clinician": null,
+"code": "90837",
+"fee": 150,
+"insured": true,
+"insPaid": 99,
+"insUnpaid": 0
+},
+{
+"date": "2026-03-06",
+"client": "Test Client A014",
+"clinician": null,
+"code": "90837",
+"fee": 150,
+"insured": false,
+"insPaid": 0,
+"insUnpaid": 0
+},
+{
+"date": "2026-03-09",
+"client": "Test Client A001",
+"clinician": null,
+"code": "90837",
+"fee": 150,
+"insured": true,
+"insPaid": 99,
+"insUnpaid": 0
+},
+{
+"date": "2026-03-09",
+"client": "Test Client A037",
+"clinician": null,
+"code": "90837",
+"fee": 150,
+"insured": false,
+"insPaid": 0,
+"insUnpaid": 0
+},
+{
+"date": "2026-03-10",
+"client": "Test Client A003",
+"clinician": null,
+"code": "90837",
+"fee": 150,
+"insured": true,
+"insPaid": 127,
+"insUnpaid": 0
+},
+{
+"date": "2026-03-10",
+"client": "Test Client A005",
+"clinician": null,
+"code": "90834",
+"fee": 130,
+"insured": false,
+"insPaid": 0,
+"insUnpaid": 0
+},
+{
+"date": "2026-03-10",
+"client": "Test Client A006",
+"clinician": null,
+"code": "90834",
+"fee": 130,
+"insured": true,
+"insPaid": 91,
+"insUnpaid": 0
+},
+{
+"date": "2026-03-10",
+"client": "Test Client A011",
+"clinician": null,
+"code": "90837",
+"fee": 150,
+"insured": true,
+"insPaid": 127,
+"insUnpaid": 0
+},
+{
+"date": "2026-03-10",
+"client": "Test Client A026",
+"clinician": null,
+"code": "90837",
+"fee": 150,
+"insured": true,
+"insPaid": 110,
+"insUnpaid": 0
+},
+{
+"date": "2026-03-10",
+"client": "Test Client A029",
+"clinician": null,
+"code": "90837",
+"fee": 150,
+"insured": true,
+"insPaid": 99,
+"insUnpaid": 0
+},
+{
+"date": "2026-03-10",
+"client": "Test Client A036",
+"clinician": null,
+"code": "90834",
+"fee": 130,
+"insured": true,
+"insPaid": 98,
+"insUnpaid": 0
+},
+{
+"date": "2026-03-10",
+"client": "Test Client A038",
+"clinician": null,
+"code": "90834",
+"fee": 130,
+"insured": false,
+"insPaid": 0,
+"insUnpaid": 0
+},
+{
+"date": "2026-03-10",
+"client": "Test Client A044",
+"clinician": null,
+"code": "90791",
+"fee": 175,
+"insured": false,
+"insPaid": 0,
+"insUnpaid": 0
+},
+{
+"date": "2026-03-11",
+"client": "Test Client A020",
+"clinician": null,
+"code": "90837",
+"fee": 150,
+"insured": false,
+"insPaid": 0,
+"insUnpaid": 0
+},
+{
+"date": "2026-03-11",
+"client": "Test Client A023",
+"clinician": null,
+"code": "90837",
+"fee": 150,
+"insured": false,
+"insPaid": 0,
+"insUnpaid": 0
+},
+{
+"date": "2026-03-11",
+"client": "Test Client A024",
+"clinician": null,
+"code": "90834",
+"fee": 130,
+"insured": false,
+"insPaid": 0,
+"insUnpaid": 0
+},
+{
+"date": "2026-03-11",
+"client": "Test Client A028",
+"clinician": null,
+"code": "90837",
+"fee": 150,
+"insured": true,
+"insPaid": 118,
+"insUnpaid": 0
+},
+{
+"date": "2026-03-11",
+"client": "Test Client A046",
+"clinician": null,
+"code": "90791",
+"fee": 175,
+"insured": true,
+"insPaid": 130,
+"insUnpaid": 0
+},
+{
+"date": "2026-03-12",
+"client": "Test Client A002",
+"clinician": null,
+"code": "90837",
+"fee": 150,
+"insured": false,
+"insPaid": 0,
+"insUnpaid": 0
+},
+{
+"date": "2026-03-12",
+"client": "Test Client A007",
+"clinician": null,
+"code": "90834",
+"fee": 130,
+"insured": false,
+"insPaid": 0,
+"insUnpaid": 0
+},
+{
+"date": "2026-03-12",
+"client": "Test Client A016",
+"clinician": null,
+"code": "90837",
+"fee": 150,
+"insured": false,
+"insPaid": 0,
+"insUnpaid": 0
+},
+{
+"date": "2026-03-12",
+"client": "Test Client A025",
+"clinician": null,
+"code": "90837",
+"fee": 150,
+"insured": true,
+"insPaid": 99,
+"insUnpaid": 0
+},
+{
+"date": "2026-03-12",
+"client": "Test Client A027",
+"clinician": null,
+"code": "90837",
+"fee": 150,
+"insured": false,
+"insPaid": 0,
+"insUnpaid": 0
+},
+{
+"date": "2026-03-12",
+"client": "Test Client A039",
+"clinician": null,
+"code": "90837",
+"fee": 150,
+"insured": false,
+"insPaid": 0,
+"insUnpaid": 0
+},
+{
+"date": "2026-03-13",
+"client": "Test Client A009",
+"clinician": null,
+"code": "90837",
+"fee": 150,
+"insured": false,
+"insPaid": 0,
+"insUnpaid": 0
+},
+{
+"date": "2026-03-13",
+"client": "Test Client A013",
+"clinician": null,
+"code": "90837",
+"fee": 150,
+"insured": true,
+"insPaid": 99,
+"insUnpaid": 0
+},
+{
+"date": "2026-03-16",
+"client": "Test Client A001",
+"clinician": null,
+"code": "90837",
+"fee": 150,
+"insured": true,
+"insPaid": 99,
+"insUnpaid": 0
+},
+{
+"date": "2026-03-16",
+"client": "Test Client A021",
+"clinician": null,
+"code": "90834",
+"fee": 130,
+"insured": true,
+"insPaid": 82,
+"insUnpaid": 0
+},
+{
+"date": "2026-03-16",
+"client": "Test Client A040",
+"clinician": null,
+"code": "90837",
+"fee": 150,
+"insured": false,
+"insPaid": 0,
+"insUnpaid": 0
+},
+{
+"date": "2026-03-16",
+"client": "Test Client A041",
+"clinician": null,
+"code": "90837",
+"fee": 150,
+"insured": true,
+"insPaid": 99,
+"insUnpaid": 0
+},
+{
+"date": "2026-03-17",
+"client": "Test Client A003",
+"clinician": null,
+"code": "90837",
+"fee": 150,
+"insured": true,
+"insPaid": 127,
+"insUnpaid": 0
+},
+{
+"date": "2026-03-17",
+"client": "Test Client A011",
+"clinician": null,
+"code": "90837",
+"fee": 150,
+"insured": true,
+"insPaid": 127,
+"insUnpaid": 0
+},
+{
+"date": "2026-03-17",
+"client": "Test Client A018",
+"clinician": null,
+"code": "90834",
+"fee": 130,
+"insured": false,
+"insPaid": 0,
+"insUnpaid": 0
+},
+{
+"date": "2026-03-17",
+"client": "Test Client A029",
+"clinician": null,
+"code": "90837",
+"fee": 150,
+"insured": true,
+"insPaid": 99,
+"insUnpaid": 0
+},
+{
+"date": "2026-03-17",
+"client": "Test Client A032",
+"clinician": null,
+"code": "90834",
+"fee": 130,
+"insured": false,
+"insPaid": 0,
+"insUnpaid": 0
+},
+{
+"date": "2026-03-17",
+"client": "Test Client A033",
+"clinician": null,
+"code": "90834",
+"fee": 130,
+"insured": false,
+"insPaid": 0,
+"insUnpaid": 0
+},
+{
+"date": "2026-03-17",
+"client": "Test Client A036",
+"clinician": null,
+"code": "90834",
+"fee": 130,
+"insured": true,
+"insPaid": 98,
+"insUnpaid": 0
+},
+{
+"date": "2026-03-17",
+"client": "Test Client A038",
+"clinician": null,
+"code": "90834",
+"fee": 130,
+"insured": false,
+"insPaid": 0,
+"insUnpaid": 0
+},
+{
+"date": "2026-03-17",
+"client": "Test Client A044",
+"clinician": null,
+"code": "90834",
+"fee": 130,
+"insured": false,
+"insPaid": 0,
+"insUnpaid": 0
+},
+{
+"date": "2026-03-18",
+"client": "Test Client A015",
+"clinician": null,
+"code": "90837",
+"fee": 150,
+"insured": false,
+"insPaid": 0,
+"insUnpaid": 0
+},
+{
+"date": "2026-03-18",
+"client": "Test Client A017",
+"clinician": null,
+"code": "90837",
+"fee": 150,
+"insured": true,
+"insPaid": 99,
+"insUnpaid": 0
+},
+{
+"date": "2026-03-18",
+"client": "Test Client A020",
+"clinician": null,
+"code": "90837",
+"fee": 150,
+"insured": false,
+"insPaid": 0,
+"insUnpaid": 0
+},
+{
+"date": "2026-03-18",
+"client": "Test Client A023",
+"clinician": null,
+"code": "90837",
+"fee": 150,
+"insured": false,
+"insPaid": 0,
+"insUnpaid": 0
+},
+{
+"date": "2026-03-18",
+"client": "Test Client A024",
+"clinician": null,
+"code": "90834",
+"fee": 130,
+"insured": false,
+"insPaid": 0,
+"insUnpaid": 0
+},
+{
+"date": "2026-03-18",
+"client": "Test Client A046",
+"clinician": null,
+"code": "90837",
+"fee": 150,
+"insured": true,
+"insPaid": 110,
+"insUnpaid": 0
+},
+{
+"date": "2026-03-19",
+"client": "Test Client A002",
+"clinician": null,
+"code": "90837",
+"fee": 150,
+"insured": false,
+"insPaid": 0,
+"insUnpaid": 0
+},
+{
+"date": "2026-03-19",
+"client": "Test Client A007",
+"clinician": null,
+"code": "90834",
+"fee": 130,
+"insured": false,
+"insPaid": 0,
+"insUnpaid": 0
+},
+{
+"date": "2026-03-19",
+"client": "Test Client A025",
+"clinician": null,
+"code": "90837",
+"fee": 150,
+"insured": true,
+"insPaid": 99,
+"insUnpaid": 0
+},
+{
+"date": "2026-03-19",
+"client": "Test Client A027",
+"clinician": null,
+"code": "90837",
+"fee": 150,
+"insured": false,
+"insPaid": 0,
+"insUnpaid": 0
+},
+{
+"date": "2026-03-19",
+"client": "Test Client A039",
+"clinician": null,
+"code": "90837",
+"fee": 150,
+"insured": false,
+"insPaid": 0,
+"insUnpaid": 0
+},
+{
+"date": "2026-03-19",
+"client": "Test Client A045",
+"clinician": null,
+"code": "90837",
+"fee": 150,
+"insured": true,
+"insPaid": 99,
+"insUnpaid": 0
+},
+{
+"date": "2026-03-20",
+"client": "Test Client A009",
+"clinician": null,
+"code": "90837",
+"fee": 150,
+"insured": false,
+"insPaid": 0,
+"insUnpaid": 0
+},
+{
+"date": "2026-03-20",
+"client": "Test Client A013",
+"clinician": null,
+"code": "90837",
+"fee": 150,
+"insured": true,
+"insPaid": 99,
+"insUnpaid": 0
+},
+{
+"date": "2026-03-20",
+"client": "Test Client A047",
+"clinician": null,
+"code": "90791",
+"fee": 175,
+"insured": false,
+"insPaid": 0,
+"insUnpaid": 0
+},
+{
+"date": "2026-03-23",
+"client": "Test Client A001",
+"clinician": null,
+"code": "90837",
+"fee": 150,
+"insured": true,
+"insPaid": 99,
+"insUnpaid": 0
+},
+{
+"date": "2026-03-23",
+"client": "Test Client A037",
+"clinician": null,
+"code": "90837",
+"fee": 150,
+"insured": false,
+"insPaid": 0,
+"insUnpaid": 0
+},
+{
+"date": "2026-03-23",
+"client": "Test Client A041",
+"clinician": null,
+"code": "90837",
+"fee": 150,
+"insured": true,
+"insPaid": 99,
+"insUnpaid": 0
+},
+{
+"date": "2026-03-24",
+"client": "Test Client A003",
+"clinician": null,
+"code": "90837",
+"fee": 150,
+"insured": true,
+"insPaid": 127,
+"insUnpaid": 0
+},
+{
+"date": "2026-03-24",
+"client": "Test Client A005",
+"clinician": null,
+"code": "90834",
+"fee": 130,
+"insured": false,
+"insPaid": 0,
+"insUnpaid": 0
+},
+{
+"date": "2026-03-24",
+"client": "Test Client A006",
+"clinician": null,
+"code": "90834",
+"fee": 130,
+"insured": true,
+"insPaid": 91,
+"insUnpaid": 0
+},
+{
+"date": "2026-03-24",
+"client": "Test Client A011",
+"clinician": null,
+"code": "90837",
+"fee": 150,
+"insured": true,
+"insPaid": 127,
+"insUnpaid": 0
+},
+{
+"date": "2026-03-24",
+"client": "Test Client A026",
+"clinician": null,
+"code": "90837",
+"fee": 150,
+"insured": true,
+"insPaid": 110,
+"insUnpaid": 0
+},
+{
+"date": "2026-03-24",
+"client": "Test Client A029",
+"clinician": null,
+"code": "90837",
+"fee": 150,
+"insured": true,
+"insPaid": 99,
+"insUnpaid": 0
+},
+{
+"date": "2026-03-24",
+"client": "Test Client A032",
+"clinician": null,
+"code": "90834",
+"fee": 130,
+"insured": false,
+"insPaid": 0,
+"insUnpaid": 0
+},
+{
+"date": "2026-03-24",
+"client": "Test Client A034",
+"clinician": null,
+"code": "90837",
+"fee": 150,
+"insured": true,
+"insPaid": 110,
+"insUnpaid": 0
+},
+{
+"date": "2026-03-24",
+"client": "Test Client A036",
+"clinician": null,
+"code": "90834",
+"fee": 130,
+"insured": true,
+"insPaid": 98,
+"insUnpaid": 0
+},
+{
+"date": "2026-03-24",
+"client": "Test Client A044",
+"clinician": null,
+"code": "90834",
+"fee": 130,
+"insured": false,
+"insPaid": 0,
+"insUnpaid": 0
+},
+{
+"date": "2026-03-25",
+"client": "Test Client A020",
+"clinician": null,
+"code": "90837",
+"fee": 150,
+"insured": false,
+"insPaid": 0,
+"insUnpaid": 0
+},
+{
+"date": "2026-03-25",
+"client": "Test Client A023",
+"clinician": null,
+"code": "90837",
+"fee": 150,
+"insured": false,
+"insPaid": 0,
+"insUnpaid": 0
+},
+{
+"date": "2026-03-25",
+"client": "Test Client A024",
+"clinician": null,
+"code": "90834",
+"fee": 130,
+"insured": false,
+"insPaid": 0,
+"insUnpaid": 0
+},
+{
+"date": "2026-03-25",
+"client": "Test Client A028",
+"clinician": null,
+"code": "90837",
+"fee": 150,
+"insured": true,
+"insPaid": 118,
+"insUnpaid": 0
+},
+{
+"date": "2026-03-25",
+"client": "Test Client A046",
+"clinician": null,
+"code": "90837",
+"fee": 150,
+"insured": true,
+"insPaid": 110,
+"insUnpaid": 0
+},
+{
+"date": "2026-03-26",
+"client": "Test Client A007",
+"clinician": null,
+"code": "90834",
+"fee": 130,
+"insured": false,
+"insPaid": 0,
+"insUnpaid": 0
+},
+{
+"date": "2026-03-26",
+"client": "Test Client A025",
+"clinician": null,
+"code": "90837",
+"fee": 150,
+"insured": true,
+"insPaid": 99,
+"insUnpaid": 0
+},
+{
+"date": "2026-03-26",
+"client": "Test Client A027",
+"clinician": null,
+"code": "90837",
+"fee": 150,
+"insured": false,
+"insPaid": 0,
+"insUnpaid": 0
+},
+{
+"date": "2026-03-26",
+"client": "Test Client A039",
+"clinician": null,
+"code": "90837",
+"fee": 150,
+"insured": false,
+"insPaid": 0,
+"insUnpaid": 0
+},
+{
+"date": "2026-03-26",
+"client": "Test Client A045",
+"clinician": null,
+"code": "90837",
+"fee": 150,
+"insured": true,
+"insPaid": 99,
+"insUnpaid": 0
+},
+{
+"date": "2026-03-27",
+"client": "Test Client A009",
+"clinician": null,
+"code": "90837",
+"fee": 150,
+"insured": false,
+"insPaid": 0,
+"insUnpaid": 0
+},
+{
+"date": "2026-03-27",
+"client": "Test Client A013",
+"clinician": null,
+"code": "90837",
+"fee": 150,
+"insured": true,
+"insPaid": 99,
+"insUnpaid": 0
+},
+{
+"date": "2026-03-27",
+"client": "Test Client A014",
+"clinician": null,
+"code": "90837",
+"fee": 150,
+"insured": false,
+"insPaid": 0,
+"insUnpaid": 0
+},
+{
+"date": "2026-03-27",
+"client": "Test Client A047",
+"clinician": null,
+"code": "90834",
+"fee": 130,
+"insured": false,
+"insPaid": 0,
+"insUnpaid": 0
+},
+{
+"date": "2026-03-30",
+"client": "Test Client A001",
+"clinician": null,
+"code": "90837",
+"fee": 150,
+"insured": true,
+"insPaid": 99,
+"insUnpaid": 0
+},
+{
+"date": "2026-03-30",
+"client": "Test Client A012",
+"clinician": null,
+"code": "90837",
+"fee": 150,
+"insured": false,
+"insPaid": 0,
+"insUnpaid": 0
+},
+{
+"date": "2026-03-30",
+"client": "Test Client A021",
+"clinician": null,
+"code": "90834",
+"fee": 130,
+"insured": true,
+"insPaid": 82,
+"insUnpaid": 0
+},
+{
+"date": "2026-03-30",
+"client": "Test Client A037",
+"clinician": null,
+"code": "90837",
+"fee": 150,
+"insured": false,
+"insPaid": 0,
+"insUnpaid": 0
+},
+{
+"date": "2026-03-30",
+"client": "Test Client A041",
+"clinician": null,
+"code": "90837",
+"fee": 150,
+"insured": true,
+"insPaid": 99,
+"insUnpaid": 0
+},
+{
+"date": "2026-03-31",
+"client": "Test Client A003",
+"clinician": null,
+"code": "90837",
+"fee": 150,
+"insured": true,
+"insPaid": 127,
+"insUnpaid": 0
+},
+{
+"date": "2026-03-31",
+"client": "Test Client A005",
+"clinician": null,
+"code": "90834",
+"fee": 130,
+"insured": false,
+"insPaid": 0,
+"insUnpaid": 0
+},
+{
+"date": "2026-03-31",
+"client": "Test Client A006",
+"clinician": null,
+"code": "90834",
+"fee": 130,
+"insured": true,
+"insPaid": 91,
+"insUnpaid": 0
+},
+{
+"date": "2026-03-31",
+"client": "Test Client A011",
+"clinician": null,
+"code": "90837",
+"fee": 150,
+"insured": true,
+"insPaid": 127,
+"insUnpaid": 0
+},
+{
+"date": "2026-03-31",
+"client": "Test Client A018",
+"clinician": null,
+"code": "90834",
+"fee": 130,
+"insured": false,
+"insPaid": 0,
+"insUnpaid": 0
+},
+{
+"date": "2026-03-31",
+"client": "Test Client A032",
+"clinician": null,
+"code": "90834",
+"fee": 130,
+"insured": false,
+"insPaid": 0,
+"insUnpaid": 0
+},
+{
+"date": "2026-03-31",
+"client": "Test Client A033",
+"clinician": null,
+"code": "90834",
+"fee": 130,
+"insured": false,
+"insPaid": 0,
+"insUnpaid": 0
+},
+{
+"date": "2026-03-31",
+"client": "Test Client A038",
+"clinician": null,
+"code": "90834",
+"fee": 130,
+"insured": false,
+"insPaid": 0,
+"insUnpaid": 0
+},
+{
+"date": "2026-03-31",
+"client": "Test Client A044",
+"clinician": null,
+"code": "90834",
+"fee": 130,
+"insured": false,
+"insPaid": 0,
+"insUnpaid": 0
+},
+{
+"date": "2026-04-01",
+"client": "Test Client A015",
+"clinician": null,
+"code": "90837",
+"fee": 150,
+"insured": false,
+"insPaid": 0,
+"insUnpaid": 0
+},
+{
+"date": "2026-04-01",
+"client": "Test Client A017",
+"clinician": null,
+"code": "90837",
+"fee": 150,
+"insured": true,
+"insPaid": 99,
+"insUnpaid": 0
+},
+{
+"date": "2026-04-01",
+"client": "Test Client A020",
+"clinician": null,
+"code": "90837",
+"fee": 150,
+"insured": false,
+"insPaid": 0,
+"insUnpaid": 0
+},
+{
+"date": "2026-04-01",
+"client": "Test Client A023",
+"clinician": null,
+"code": "90837",
+"fee": 150,
+"insured": false,
+"insPaid": 0,
+"insUnpaid": 0
+},
+{
+"date": "2026-04-01",
+"client": "Test Client A024",
+"clinician": null,
+"code": "90834",
+"fee": 130,
+"insured": false,
+"insPaid": 0,
+"insUnpaid": 0
+},
+{
+"date": "2026-04-01",
+"client": "Test Client A046",
+"clinician": null,
+"code": "90837",
+"fee": 150,
+"insured": true,
+"insPaid": 110,
+"insUnpaid": 0
+},
+{
+"date": "2026-04-02",
+"client": "Test Client A002",
+"clinician": null,
+"code": "90837",
+"fee": 150,
+"insured": false,
+"insPaid": 0,
+"insUnpaid": 0
+},
+{
+"date": "2026-04-02",
+"client": "Test Client A007",
+"clinician": null,
+"code": "90834",
+"fee": 130,
+"insured": false,
+"insPaid": 0,
+"insUnpaid": 0
+},
+{
+"date": "2026-04-02",
+"client": "Test Client A045",
+"clinician": null,
+"code": "90837",
+"fee": 150,
+"insured": true,
+"insPaid": 99,
+"insUnpaid": 0
+},
+{
+"date": "2026-04-02",
+"client": "Test Client A049",
+"clinician": null,
+"code": "90791",
+"fee": 175,
+"insured": false,
+"insPaid": 0,
+"insUnpaid": 0
+},
+{
+"date": "2026-04-03",
+"client": "Test Client A009",
+"clinician": null,
+"code": "90837",
+"fee": 150,
+"insured": false,
+"insPaid": 0,
+"insUnpaid": 0
+},
+{
+"date": "2026-04-03",
+"client": "Test Client A013",
+"clinician": null,
+"code": "90837",
+"fee": 150,
+"insured": true,
+"insPaid": 99,
+"insUnpaid": 0
+},
+{
+"date": "2026-04-03",
+"client": "Test Client A014",
+"clinician": null,
+"code": "90837",
+"fee": 150,
+"insured": false,
+"insPaid": 0,
+"insUnpaid": 0
+},
+{
+"date": "2026-04-03",
+"client": "Test Client A047",
+"clinician": null,
+"code": "90834",
+"fee": 130,
+"insured": false,
+"insPaid": 0,
+"insUnpaid": 0
+},
+{
+"date": "2026-04-06",
+"client": "Test Client A001",
+"clinician": null,
+"code": "90837",
+"fee": 150,
+"insured": true,
+"insPaid": 99,
+"insUnpaid": 0
+},
+{
+"date": "2026-04-06",
+"client": "Test Client A012",
+"clinician": null,
+"code": "90837",
+"fee": 150,
+"insured": false,
+"insPaid": 0,
+"insUnpaid": 0
+},
+{
+"date": "2026-04-06",
+"client": "Test Client A037",
+"clinician": null,
+"code": "90837",
+"fee": 150,
+"insured": false,
+"insPaid": 0,
+"insUnpaid": 0
+},
+{
+"date": "2026-04-06",
+"client": "Test Client A041",
+"clinician": null,
+"code": "90837",
+"fee": 150,
+"insured": true,
+"insPaid": 99,
+"insUnpaid": 0
+},
+{
+"date": "2026-04-07",
+"client": "Test Client A003",
+"clinician": null,
+"code": "90837",
+"fee": 150,
+"insured": true,
+"insPaid": 127,
+"insUnpaid": 0
+},
+{
+"date": "2026-04-07",
+"client": "Test Client A005",
+"clinician": null,
+"code": "90834",
+"fee": 130,
+"insured": false,
+"insPaid": 0,
+"insUnpaid": 0
+},
+{
+"date": "2026-04-07",
+"client": "Test Client A011",
+"clinician": null,
+"code": "90837",
+"fee": 150,
+"insured": true,
+"insPaid": 127,
+"insUnpaid": 0
+},
+{
+"date": "2026-04-07",
+"client": "Test Client A026",
+"clinician": null,
+"code": "90837",
+"fee": 150,
+"insured": true,
+"insPaid": 110,
+"insUnpaid": 0
+},
+{
+"date": "2026-04-07",
+"client": "Test Client A032",
+"clinician": null,
+"code": "90834",
+"fee": 130,
+"insured": false,
+"insPaid": 0,
+"insUnpaid": 0
+},
+{
+"date": "2026-04-07",
+"client": "Test Client A034",
+"clinician": null,
+"code": "90837",
+"fee": 150,
+"insured": true,
+"insPaid": 110,
+"insUnpaid": 0
+},
+{
+"date": "2026-04-07",
+"client": "Test Client A036",
+"clinician": null,
+"code": "90834",
+"fee": 130,
+"insured": true,
+"insPaid": 98,
+"insUnpaid": 0
+},
+{
+"date": "2026-04-07",
+"client": "Test Client A038",
+"clinician": null,
+"code": "90834",
+"fee": 130,
+"insured": false,
+"insPaid": 0,
+"insUnpaid": 0
+},
+{
+"date": "2026-04-07",
+"client": "Test Client A044",
+"clinician": null,
+"code": "90834",
+"fee": 130,
+"insured": false,
+"insPaid": 0,
+"insUnpaid": 0
+},
+{
+"date": "2026-04-08",
+"client": "Test Client A020",
+"clinician": null,
+"code": "90837",
+"fee": 150,
+"insured": false,
+"insPaid": 0,
+"insUnpaid": 0
+},
+{
+"date": "2026-04-08",
+"client": "Test Client A024",
+"clinician": null,
+"code": "90834",
+"fee": 130,
+"insured": false,
+"insPaid": 0,
+"insUnpaid": 0
+},
+{
+"date": "2026-04-08",
+"client": "Test Client A028",
+"clinician": null,
+"code": "90837",
+"fee": 150,
+"insured": true,
+"insPaid": 118,
+"insUnpaid": 0
+},
+{
+"date": "2026-04-08",
+"client": "Test Client A046",
+"clinician": null,
+"code": "90837",
+"fee": 150,
+"insured": true,
+"insPaid": 110,
+"insUnpaid": 0
+},
+{
+"date": "2026-04-09",
+"client": "Test Client A002",
+"clinician": null,
+"code": "90837",
+"fee": 150,
+"insured": false,
+"insPaid": 0,
+"insUnpaid": 0
+},
+{
+"date": "2026-04-09",
+"client": "Test Client A007",
+"clinician": null,
+"code": "90834",
+"fee": 130,
+"insured": false,
+"insPaid": 0,
+"insUnpaid": 0
+},
+{
+"date": "2026-04-09",
+"client": "Test Client A025",
+"clinician": null,
+"code": "90837",
+"fee": 150,
+"insured": true,
+"insPaid": 99,
+"insUnpaid": 0
+},
+{
+"date": "2026-04-09",
+"client": "Test Client A027",
+"clinician": null,
+"code": "90837",
+"fee": 150,
+"insured": false,
+"insPaid": 0,
+"insUnpaid": 0
+},
+{
+"date": "2026-04-09",
+"client": "Test Client A045",
+"clinician": null,
+"code": "90837",
+"fee": 150,
+"insured": true,
+"insPaid": 99,
+"insUnpaid": 0
+},
+{
+"date": "2026-04-10",
+"client": "Test Client A009",
+"clinician": null,
+"code": "90837",
+"fee": 150,
+"insured": false,
+"insPaid": 0,
+"insUnpaid": 0
+},
+{
+"date": "2026-04-10",
+"client": "Test Client A013",
+"clinician": null,
+"code": "90837",
+"fee": 150,
+"insured": true,
+"insPaid": 99,
+"insUnpaid": 0
+},
+{
+"date": "2026-04-10",
+"client": "Test Client A014",
+"clinician": null,
+"code": "90837",
+"fee": 150,
+"insured": false,
+"insPaid": 0,
+"insUnpaid": 0
+},
+{
+"date": "2026-04-10",
+"client": "Test Client A047",
+"clinician": null,
+"code": "90834",
+"fee": 130,
+"insured": false,
+"insPaid": 0,
+"insUnpaid": 0
+},
+{
+"date": "2026-04-13",
+"client": "Test Client A001",
+"clinician": null,
+"code": "90837",
+"fee": 150,
+"insured": true,
+"insPaid": 99,
+"insUnpaid": 0
+},
+{
+"date": "2026-04-13",
+"client": "Test Client A012",
+"clinician": null,
+"code": "90837",
+"fee": 150,
+"insured": false,
+"insPaid": 0,
+"insUnpaid": 0
+},
+{
+"date": "2026-04-13",
+"client": "Test Client A021",
+"clinician": null,
+"code": "90834",
+"fee": 130,
+"insured": true,
+"insPaid": 82,
+"insUnpaid": 0
+},
+{
+"date": "2026-04-13",
+"client": "Test Client A037",
+"clinician": null,
+"code": "90837",
+"fee": 150,
+"insured": false,
+"insPaid": 0,
+"insUnpaid": 0
+},
+{
+"date": "2026-04-13",
+"client": "Test Client A040",
+"clinician": null,
+"code": "90837",
+"fee": 150,
+"insured": false,
+"insPaid": 0,
+"insUnpaid": 0
+},
+{
+"date": "2026-04-13",
+"client": "Test Client A041",
+"clinician": null,
+"code": "90837",
+"fee": 150,
+"insured": true,
+"insPaid": 99,
+"insUnpaid": 0
+},
+{
+"date": "2026-04-14",
+"client": "Test Client A005",
+"clinician": null,
+"code": "90834",
+"fee": 130,
+"insured": false,
+"insPaid": 0,
+"insUnpaid": 0
+},
+{
+"date": "2026-04-14",
+"client": "Test Client A006",
+"clinician": null,
+"code": "90834",
+"fee": 130,
+"insured": true,
+"insPaid": 91,
+"insUnpaid": 0
+},
+{
+"date": "2026-04-14",
+"client": "Test Client A011",
+"clinician": null,
+"code": "90837",
+"fee": 150,
+"insured": true,
+"insPaid": 127,
+"insUnpaid": 0
+},
+{
+"date": "2026-04-14",
+"client": "Test Client A018",
+"clinician": null,
+"code": "90834",
+"fee": 130,
+"insured": false,
+"insPaid": 0,
+"insUnpaid": 0
+},
+{
+"date": "2026-04-14",
+"client": "Test Client A029",
+"clinician": null,
+"code": "90837",
+"fee": 150,
+"insured": true,
+"insPaid": 99,
+"insUnpaid": 0
+},
+{
+"date": "2026-04-14",
+"client": "Test Client A032",
+"clinician": null,
+"code": "90834",
+"fee": 130,
+"insured": false,
+"insPaid": 0,
+"insUnpaid": 0
+},
+{
+"date": "2026-04-14",
+"client": "Test Client A038",
+"clinician": null,
+"code": "90834",
+"fee": 130,
+"insured": false,
+"insPaid": 0,
+"insUnpaid": 0
+},
+{
+"date": "2026-04-14",
+"client": "Test Client A044",
+"clinician": null,
+"code": "90834",
+"fee": 130,
+"insured": false,
+"insPaid": 0,
+"insUnpaid": 0
+},
+{
+"date": "2026-04-15",
+"client": "Test Client A017",
+"clinician": null,
+"code": "90837",
+"fee": 150,
+"insured": true,
+"insPaid": 99,
+"insUnpaid": 0
+},
+{
+"date": "2026-04-15",
+"client": "Test Client A020",
+"clinician": null,
+"code": "90837",
+"fee": 150,
+"insured": false,
+"insPaid": 0,
+"insUnpaid": 0
+},
+{
+"date": "2026-04-15",
+"client": "Test Client A023",
+"clinician": null,
+"code": "90837",
+"fee": 150,
+"insured": false,
+"insPaid": 0,
+"insUnpaid": 0
+},
+{
+"date": "2026-04-15",
+"client": "Test Client A024",
+"clinician": null,
+"code": "90834",
+"fee": 130,
+"insured": false,
+"insPaid": 0,
+"insUnpaid": 0
+},
+{
+"date": "2026-04-15",
+"client": "Test Client A046",
+"clinician": null,
+"code": "90837",
+"fee": 150,
+"insured": true,
+"insPaid": 110,
+"insUnpaid": 0
+},
+{
+"date": "2026-04-16",
+"client": "Test Client A002",
+"clinician": null,
+"code": "90837",
+"fee": 150,
+"insured": false,
+"insPaid": 0,
+"insUnpaid": 0
+},
+{
+"date": "2026-04-16",
+"client": "Test Client A007",
+"clinician": null,
+"code": "90834",
+"fee": 130,
+"insured": false,
+"insPaid": 0,
+"insUnpaid": 0
+},
+{
+"date": "2026-04-16",
+"client": "Test Client A025",
+"clinician": null,
+"code": "90837",
+"fee": 150,
+"insured": true,
+"insPaid": 99,
+"insUnpaid": 0
+},
+{
+"date": "2026-04-16",
+"client": "Test Client A027",
+"clinician": null,
+"code": "90837",
+"fee": 150,
+"insured": false,
+"insPaid": 0,
+"insUnpaid": 0
+},
+{
+"date": "2026-04-16",
+"client": "Test Client A049",
+"clinician": null,
+"code": "90837",
+"fee": 150,
+"insured": false,
+"insPaid": 0,
+"insUnpaid": 0
+},
+{
+"date": "2026-04-17",
+"client": "Test Client A009",
+"clinician": null,
+"code": "90837",
+"fee": 150,
+"insured": false,
+"insPaid": 0,
+"insUnpaid": 0
+},
+{
+"date": "2026-04-17",
+"client": "Test Client A013",
+"clinician": null,
+"code": "90837",
+"fee": 150,
+"insured": true,
+"insPaid": 99,
+"insUnpaid": 0
+},
+{
+"date": "2026-04-17",
+"client": "Test Client A014",
+"clinician": null,
+"code": "90837",
+"fee": 150,
+"insured": false,
+"insPaid": 0,
+"insUnpaid": 0
+},
+{
+"date": "2026-04-17",
+"client": "Test Client A047",
+"clinician": null,
+"code": "90834",
+"fee": 130,
+"insured": false,
+"insPaid": 0,
+"insUnpaid": 0
+},
+{
+"date": "2026-04-17",
+"client": "Test Client A052",
+"clinician": null,
+"code": "90791",
+"fee": 175,
+"insured": false,
+"insPaid": 0,
+"insUnpaid": 0
+},
+{
+"date": "2026-04-20",
+"client": "Test Client A001",
+"clinician": null,
+"code": "90837",
+"fee": 150,
+"insured": true,
+"insPaid": 99,
+"insUnpaid": 0
+},
+{
+"date": "2026-04-20",
+"client": "Test Client A012",
+"clinician": null,
+"code": "90837",
+"fee": 150,
+"insured": false,
+"insPaid": 0,
+"insUnpaid": 0
+},
+{
+"date": "2026-04-20",
+"client": "Test Client A037",
+"clinician": null,
+"code": "90837",
+"fee": 150,
+"insured": false,
+"insPaid": 0,
+"insUnpaid": 0
+},
+{
+"date": "2026-04-20",
+"client": "Test Client A041",
+"clinician": null,
+"code": "90837",
+"fee": 150,
+"insured": true,
+"insPaid": 99,
+"insUnpaid": 0
+},
+{
+"date": "2026-04-20",
+"client": "Test Client A053",
+"clinician": null,
+"code": "90791",
+"fee": 175,
+"insured": true,
+"insPaid": 118,
+"insUnpaid": 0
+},
+{
+"date": "2026-04-21",
+"client": "Test Client A005",
+"clinician": null,
+"code": "90834",
+"fee": 130,
+"insured": false,
+"insPaid": 0,
+"insUnpaid": 0
+},
+{
+"date": "2026-04-21",
+"client": "Test Client A006",
+"clinician": null,
+"code": "90834",
+"fee": 130,
+"insured": true,
+"insPaid": 91,
+"insUnpaid": 0
+},
+{
+"date": "2026-04-21",
+"client": "Test Client A011",
+"clinician": null,
+"code": "90837",
+"fee": 150,
+"insured": true,
+"insPaid": 127,
+"insUnpaid": 0
+},
+{
+"date": "2026-04-21",
+"client": "Test Client A026",
+"clinician": null,
+"code": "90837",
+"fee": 150,
+"insured": true,
+"insPaid": 110,
+"insUnpaid": 0
+},
+{
+"date": "2026-04-21",
+"client": "Test Client A032",
+"clinician": null,
+"code": "90834",
+"fee": 130,
+"insured": false,
+"insPaid": 0,
+"insUnpaid": 0
+},
+{
+"date": "2026-04-21",
+"client": "Test Client A034",
+"clinician": null,
+"code": "90837",
+"fee": 150,
+"insured": true,
+"insPaid": 110,
+"insUnpaid": 0
+},
+{
+"date": "2026-04-21",
+"client": "Test Client A036",
+"clinician": null,
+"code": "90834",
+"fee": 130,
+"insured": true,
+"insPaid": 98,
+"insUnpaid": 0
+},
+{
+"date": "2026-04-21",
+"client": "Test Client A038",
+"clinician": null,
+"code": "90834",
+"fee": 130,
+"insured": false,
+"insPaid": 0,
+"insUnpaid": 0
+},
+{
+"date": "2026-04-21",
+"client": "Test Client A044",
+"clinician": null,
+"code": "90834",
+"fee": 130,
+"insured": false,
+"insPaid": 0,
+"insUnpaid": 0
+},
+{
+"date": "2026-04-21",
+"client": "Test Client A051",
+"clinician": null,
+"code": "90791",
+"fee": 175,
+"insured": true,
+"insPaid": 151,
+"insUnpaid": 0
+},
+{
+"date": "2026-04-22",
+"client": "Test Client A020",
+"clinician": null,
+"code": "90837",
+"fee": 150,
+"insured": false,
+"insPaid": 0,
+"insUnpaid": 0
+},
+{
+"date": "2026-04-22",
+"client": "Test Client A023",
+"clinician": null,
+"code": "90837",
+"fee": 150,
+"insured": false,
+"insPaid": 0,
+"insUnpaid": 0
+},
+{
+"date": "2026-04-22",
+"client": "Test Client A024",
+"clinician": null,
+"code": "90834",
+"fee": 130,
+"insured": false,
+"insPaid": 0,
+"insUnpaid": 0
+},
+{
+"date": "2026-04-22",
+"client": "Test Client A028",
+"clinician": null,
+"code": "90837",
+"fee": 150,
+"insured": true,
+"insPaid": 118,
+"insUnpaid": 0
+},
+{
+"date": "2026-04-23",
+"client": "Test Client A002",
+"clinician": null,
+"code": "90837",
+"fee": 150,
+"insured": false,
+"insPaid": 0,
+"insUnpaid": 0
+},
+{
+"date": "2026-04-23",
+"client": "Test Client A007",
+"clinician": null,
+"code": "90834",
+"fee": 130,
+"insured": false,
+"insPaid": 0,
+"insUnpaid": 0
+},
+{
+"date": "2026-04-23",
+"client": "Test Client A025",
+"clinician": null,
+"code": "90837",
+"fee": 150,
+"insured": true,
+"insPaid": 99,
+"insUnpaid": 0
+},
+{
+"date": "2026-04-23",
+"client": "Test Client A027",
+"clinician": null,
+"code": "90837",
+"fee": 150,
+"insured": false,
+"insPaid": 0,
+"insUnpaid": 0
+},
+{
+"date": "2026-04-23",
+"client": "Test Client A045",
+"clinician": null,
+"code": "90837",
+"fee": 150,
+"insured": true,
+"insPaid": 99,
+"insUnpaid": 0
+},
+{
+"date": "2026-04-23",
+"client": "Test Client A048",
+"clinician": null,
+"code": "90791",
+"fee": 175,
+"insured": false,
+"insPaid": 0,
+"insUnpaid": 0
+},
+{
+"date": "2026-04-24",
+"client": "Test Client A009",
+"clinician": null,
+"code": "90837",
+"fee": 150,
+"insured": false,
+"insPaid": 0,
+"insUnpaid": 0
+},
+{
+"date": "2026-04-24",
+"client": "Test Client A013",
+"clinician": null,
+"code": "90837",
+"fee": 150,
+"insured": true,
+"insPaid": 99,
+"insUnpaid": 0
+},
+{
+"date": "2026-04-24",
+"client": "Test Client A014",
+"clinician": null,
+"code": "90837",
+"fee": 150,
+"insured": false,
+"insPaid": 0,
+"insUnpaid": 0
+},
+{
+"date": "2026-04-24",
+"client": "Test Client A047",
+"clinician": null,
+"code": "90834",
+"fee": 130,
+"insured": false,
+"insPaid": 0,
+"insUnpaid": 0
+},
+{
+"date": "2026-04-24",
+"client": "Test Client A050",
+"clinician": null,
+"code": "90791",
+"fee": 175,
+"insured": true,
+"insPaid": 130,
+"insUnpaid": 0
+},
+{
+"date": "2026-04-24",
+"client": "Test Client A052",
+"clinician": null,
+"code": "90837",
+"fee": 150,
+"insured": false,
+"insPaid": 0,
+"insUnpaid": 0
+},
+{
+"date": "2026-04-27",
+"client": "Test Client A001",
+"clinician": null,
+"code": "90837",
+"fee": 150,
+"insured": true,
+"insPaid": 99,
+"insUnpaid": 0
+},
+{
+"date": "2026-04-27",
+"client": "Test Client A021",
+"clinician": null,
+"code": "90834",
+"fee": 130,
+"insured": true,
+"insPaid": 82,
+"insUnpaid": 0
+},
+{
+"date": "2026-04-27",
+"client": "Test Client A037",
+"clinician": null,
+"code": "90837",
+"fee": 150,
+"insured": false,
+"insPaid": 0,
+"insUnpaid": 0
+},
+{
+"date": "2026-04-27",
+"client": "Test Client A040",
+"clinician": null,
+"code": "90837",
+"fee": 150,
+"insured": false,
+"insPaid": 0,
+"insUnpaid": 0
+},
+{
+"date": "2026-04-27",
+"client": "Test Client A041",
+"clinician": null,
+"code": "90837",
+"fee": 150,
+"insured": true,
+"insPaid": 99,
+"insUnpaid": 0
+},
+{
+"date": "2026-04-27",
+"client": "Test Client A053",
+"clinician": null,
+"code": "90834",
+"fee": 130,
+"insured": true,
+"insPaid": 82,
+"insUnpaid": 0
+},
+{
+"date": "2026-04-28",
+"client": "Test Client A003",
+"clinician": null,
+"code": "90837",
+"fee": 150,
+"insured": true,
+"insPaid": 127,
+"insUnpaid": 0
+},
+{
+"date": "2026-04-28",
+"client": "Test Client A011",
+"clinician": null,
+"code": "90837",
+"fee": 150,
+"insured": true,
+"insPaid": 127,
+"insUnpaid": 0
+},
+{
+"date": "2026-04-28",
+"client": "Test Client A018",
+"clinician": null,
+"code": "90834",
+"fee": 130,
+"insured": false,
+"insPaid": 0,
+"insUnpaid": 0
+},
+{
+"date": "2026-04-28",
+"client": "Test Client A032",
+"clinician": null,
+"code": "90834",
+"fee": 130,
+"insured": false,
+"insPaid": 0,
+"insUnpaid": 0
+},
+{
+"date": "2026-04-28",
+"client": "Test Client A033",
+"clinician": null,
+"code": "90834",
+"fee": 130,
+"insured": false,
+"insPaid": 0,
+"insUnpaid": 0
+},
+{
+"date": "2026-04-28",
+"client": "Test Client A036",
+"clinician": null,
+"code": "90834",
+"fee": 130,
+"insured": true,
+"insPaid": 98,
+"insUnpaid": 0
+},
+{
+"date": "2026-04-28",
+"client": "Test Client A038",
+"clinician": null,
+"code": "90834",
+"fee": 130,
+"insured": false,
+"insPaid": 0,
+"insUnpaid": 0
+},
+{
+"date": "2026-04-28",
+"client": "Test Client A044",
+"clinician": null,
+"code": "90834",
+"fee": 130,
+"insured": false,
+"insPaid": 0,
+"insUnpaid": 0
+},
+{
+"date": "2026-04-29",
+"client": "Test Client A017",
+"clinician": null,
+"code": "90837",
+"fee": 150,
+"insured": true,
+"insPaid": 99,
+"insUnpaid": 0
+},
+{
+"date": "2026-04-29",
+"client": "Test Client A023",
+"clinician": null,
+"code": "90837",
+"fee": 150,
+"insured": false,
+"insPaid": 0,
+"insUnpaid": 0
+},
+{
+"date": "2026-04-29",
+"client": "Test Client A024",
+"clinician": null,
+"code": "90834",
+"fee": 130,
+"insured": false,
+"insPaid": 0,
+"insUnpaid": 0
+},
+{
+"date": "2026-04-29",
+"client": "Test Client A046",
+"clinician": null,
+"code": "90837",
+"fee": 150,
+"insured": true,
+"insPaid": 110,
+"insUnpaid": 0
+},
+{
+"date": "2026-04-30",
+"client": "Test Client A002",
+"clinician": null,
+"code": "90837",
+"fee": 150,
+"insured": false,
+"insPaid": 0,
+"insUnpaid": 0
+},
+{
+"date": "2026-04-30",
+"client": "Test Client A027",
+"clinician": null,
+"code": "90837",
+"fee": 150,
+"insured": false,
+"insPaid": 0,
+"insUnpaid": 0
+},
+{
+"date": "2026-04-30",
+"client": "Test Client A045",
+"clinician": null,
+"code": "90837",
+"fee": 150,
+"insured": true,
+"insPaid": 99,
+"insUnpaid": 0
+},
+{
+"date": "2026-04-30",
+"client": "Test Client A049",
+"clinician": null,
+"code": "90837",
+"fee": 150,
+"insured": false,
+"insPaid": 0,
+"insUnpaid": 0
+},
+{
+"date": "2026-05-01",
+"client": "Test Client A009",
+"clinician": null,
+"code": "90837",
+"fee": 150,
+"insured": false,
+"insPaid": 0,
+"insUnpaid": 0
+},
+{
+"date": "2026-05-01",
+"client": "Test Client A013",
+"clinician": null,
+"code": "90837",
+"fee": 150,
+"insured": true,
+"insPaid": 99,
+"insUnpaid": 0
+},
+{
+"date": "2026-05-01",
+"client": "Test Client A014",
+"clinician": null,
+"code": "90837",
+"fee": 150,
+"insured": false,
+"insPaid": 0,
+"insUnpaid": 0
+},
+{
+"date": "2026-05-01",
+"client": "Test Client A047",
+"clinician": null,
+"code": "90834",
+"fee": 130,
+"insured": false,
+"insPaid": 0,
+"insUnpaid": 0
+},
+{
+"date": "2026-05-01",
+"client": "Test Client A052",
+"clinician": null,
+"code": "90837",
+"fee": 150,
+"insured": false,
+"insPaid": 0,
+"insUnpaid": 0
+},
+{
+"date": "2026-05-04",
+"client": "Test Client A001",
+"clinician": null,
+"code": "90837",
+"fee": 150,
+"insured": true,
+"insPaid": 99,
+"insUnpaid": 0
+},
+{
+"date": "2026-05-04",
+"client": "Test Client A037",
+"clinician": null,
+"code": "90837",
+"fee": 150,
+"insured": false,
+"insPaid": 0,
+"insUnpaid": 0
+},
+{
+"date": "2026-05-04",
+"client": "Test Client A041",
+"clinician": null,
+"code": "90837",
+"fee": 150,
+"insured": true,
+"insPaid": 99,
+"insUnpaid": 0
+},
+{
+"date": "2026-05-04",
+"client": "Test Client A053",
+"clinician": null,
+"code": "90834",
+"fee": 130,
+"insured": true,
+"insPaid": 82,
+"insUnpaid": 0
+},
+{
+"date": "2026-05-04",
+"client": "Test Client A055",
+"clinician": null,
+"code": "90791",
+"fee": 175,
+"insured": false,
+"insPaid": 0,
+"insUnpaid": 0
+},
+{
+"date": "2026-05-05",
+"client": "Test Client A005",
+"clinician": null,
+"code": "90834",
+"fee": 130,
+"insured": false,
+"insPaid": 0,
+"insUnpaid": 0
+},
+{
+"date": "2026-05-05",
+"client": "Test Client A006",
+"clinician": null,
+"code": "90834",
+"fee": 130,
+"insured": true,
+"insPaid": 91,
+"insUnpaid": 0
+},
+{
+"date": "2026-05-05",
+"client": "Test Client A011",
+"clinician": null,
+"code": "90837",
+"fee": 150,
+"insured": true,
+"insPaid": 127,
+"insUnpaid": 0
+},
+{
+"date": "2026-05-05",
+"client": "Test Client A026",
+"clinician": null,
+"code": "90837",
+"fee": 150,
+"insured": true,
+"insPaid": 110,
+"insUnpaid": 0
+},
+{
+"date": "2026-05-05",
+"client": "Test Client A029",
+"clinician": null,
+"code": "90837",
+"fee": 150,
+"insured": true,
+"insPaid": 99,
+"insUnpaid": 0
+},
+{
+"date": "2026-05-05",
+"client": "Test Client A036",
+"clinician": null,
+"code": "90834",
+"fee": 130,
+"insured": true,
+"insPaid": 98,
+"insUnpaid": 0
+},
+{
+"date": "2026-05-05",
+"client": "Test Client A044",
+"clinician": null,
+"code": "90834",
+"fee": 130,
+"insured": false,
+"insPaid": 0,
+"insUnpaid": 0
+},
+{
+"date": "2026-05-06",
+"client": "Test Client A023",
+"clinician": null,
+"code": "90837",
+"fee": 150,
+"insured": false,
+"insPaid": 0,
+"insUnpaid": 0
+},
+{
+"date": "2026-05-06",
+"client": "Test Client A024",
+"clinician": null,
+"code": "90834",
+"fee": 130,
+"insured": false,
+"insPaid": 0,
+"insUnpaid": 0
+},
+{
+"date": "2026-05-06",
+"client": "Test Client A028",
+"clinician": null,
+"code": "90837",
+"fee": 150,
+"insured": true,
+"insPaid": 118,
+"insUnpaid": 0
+},
+{
+"date": "2026-05-06",
+"client": "Test Client A046",
+"clinician": null,
+"code": "90837",
+"fee": 150,
+"insured": true,
+"insPaid": 110,
+"insUnpaid": 0
+},
+{
+"date": "2026-05-07",
+"client": "Test Client A007",
+"clinician": null,
+"code": "90834",
+"fee": 130,
+"insured": false,
+"insPaid": 0,
+"insUnpaid": 0
+},
+{
+"date": "2026-05-07",
+"client": "Test Client A025",
+"clinician": null,
+"code": "90837",
+"fee": 150,
+"insured": true,
+"insPaid": 99,
+"insUnpaid": 0
+},
+{
+"date": "2026-05-07",
+"client": "Test Client A027",
+"clinician": null,
+"code": "90837",
+"fee": 150,
+"insured": false,
+"insPaid": 0,
+"insUnpaid": 0
+},
+{
+"date": "2026-05-07",
+"client": "Test Client A045",
+"clinician": null,
+"code": "90837",
+"fee": 150,
+"insured": true,
+"insPaid": 99,
+"insUnpaid": 0
+},
+{
+"date": "2026-05-07",
+"client": "Test Client A048",
+"clinician": null,
+"code": "90834",
+"fee": 130,
+"insured": false,
+"insPaid": 0,
+"insUnpaid": 0
+},
+{
+"date": "2026-05-07",
+"client": "Test Client A058",
+"clinician": null,
+"code": "90791",
+"fee": 175,
+"insured": false,
+"insPaid": 0,
+"insUnpaid": 0
+},
+{
+"date": "2026-05-08",
+"client": "Test Client A009",
+"clinician": null,
+"code": "90837",
+"fee": 150,
+"insured": false,
+"insPaid": 0,
+"insUnpaid": 0
+},
+{
+"date": "2026-05-08",
+"client": "Test Client A047",
+"clinician": null,
+"code": "90834",
+"fee": 130,
+"insured": false,
+"insPaid": 0,
+"insUnpaid": 0
+},
+{
+"date": "2026-05-08",
+"client": "Test Client A050",
+"clinician": null,
+"code": "90837",
+"fee": 150,
+"insured": true,
+"insPaid": 110,
+"insUnpaid": 0
+},
+{
+"date": "2026-05-08",
+"client": "Test Client A052",
+"clinician": null,
+"code": "90837",
+"fee": 150,
+"insured": false,
+"insPaid": 0,
+"insUnpaid": 0
+},
+{
+"date": "2026-05-08",
+"client": "Test Client A056",
+"clinician": null,
+"code": "90791",
+"fee": 175,
+"insured": true,
+"insPaid": 140,
+"insUnpaid": 0
+},
+{
+"date": "2026-05-11",
+"client": "Test Client A001",
+"clinician": null,
+"code": "90837",
+"fee": 150,
+"insured": true,
+"insPaid": 99,
+"insUnpaid": 0
+},
+{
+"date": "2026-05-11",
+"client": "Test Client A012",
+"clinician": null,
+"code": "90837",
+"fee": 150,
+"insured": false,
+"insPaid": 0,
+"insUnpaid": 0
+},
+{
+"date": "2026-05-11",
+"client": "Test Client A021",
+"clinician": null,
+"code": "90834",
+"fee": 130,
+"insured": true,
+"insPaid": 82,
+"insUnpaid": 0
+},
+{
+"date": "2026-05-11",
+"client": "Test Client A037",
+"clinician": null,
+"code": "90837",
+"fee": 150,
+"insured": false,
+"insPaid": 0,
+"insUnpaid": 0
+},
+{
+"date": "2026-05-11",
+"client": "Test Client A040",
+"clinician": null,
+"code": "90837",
+"fee": 150,
+"insured": false,
+"insPaid": 0,
+"insUnpaid": 0
+},
+{
+"date": "2026-05-11",
+"client": "Test Client A041",
+"clinician": null,
+"code": "90837",
+"fee": 150,
+"insured": true,
+"insPaid": 99,
+"insUnpaid": 0
+},
+{
+"date": "2026-05-12",
+"client": "Test Client A003",
+"clinician": null,
+"code": "90837",
+"fee": 150,
+"insured": true,
+"insPaid": 127,
+"insUnpaid": 0
+},
+{
+"date": "2026-05-12",
+"client": "Test Client A005",
+"clinician": null,
+"code": "90834",
+"fee": 130,
+"insured": false,
+"insPaid": 0,
+"insUnpaid": 0
+},
+{
+"date": "2026-05-12",
+"client": "Test Client A011",
+"clinician": null,
+"code": "90837",
+"fee": 150,
+"insured": true,
+"insPaid": 127,
+"insUnpaid": 0
+},
+{
+"date": "2026-05-12",
+"client": "Test Client A029",
+"clinician": null,
+"code": "90837",
+"fee": 150,
+"insured": true,
+"insPaid": 99,
+"insUnpaid": 0
+},
+{
+"date": "2026-05-12",
+"client": "Test Client A032",
+"clinician": null,
+"code": "90834",
+"fee": 130,
+"insured": false,
+"insPaid": 0,
+"insUnpaid": 0
+},
+{
+"date": "2026-05-12",
+"client": "Test Client A038",
+"clinician": null,
+"code": "90834",
+"fee": 130,
+"insured": false,
+"insPaid": 0,
+"insUnpaid": 0
+},
+{
+"date": "2026-05-13",
+"client": "Test Client A017",
+"clinician": null,
+"code": "90837",
+"fee": 150,
+"insured": true,
+"insPaid": 99,
+"insUnpaid": 0
+},
+{
+"date": "2026-05-13",
+"client": "Test Client A024",
+"clinician": null,
+"code": "90834",
+"fee": 130,
+"insured": false,
+"insPaid": 0,
+"insUnpaid": 0
+},
+{
+"date": "2026-05-13",
+"client": "Test Client A046",
+"clinician": null,
+"code": "90837",
+"fee": 150,
+"insured": true,
+"insPaid": 110,
+"insUnpaid": 0
+},
+{
+"date": "2026-05-13",
+"client": "Test Client A057",
+"clinician": null,
+"code": "90791",
+"fee": 175,
+"insured": false,
+"insPaid": 0,
+"insUnpaid": 0
+},
+{
+"date": "2026-05-14",
+"client": "Test Client A002",
+"clinician": null,
+"code": "90837",
+"fee": 150,
+"insured": false,
+"insPaid": 0,
+"insUnpaid": 0
+},
+{
+"date": "2026-05-14",
+"client": "Test Client A007",
+"clinician": null,
+"code": "90834",
+"fee": 130,
+"insured": false,
+"insPaid": 0,
+"insUnpaid": 0
+},
+{
+"date": "2026-05-14",
+"client": "Test Client A027",
+"clinician": null,
+"code": "90837",
+"fee": 150,
+"insured": false,
+"insPaid": 0,
+"insUnpaid": 0
+},
+{
+"date": "2026-05-14",
+"client": "Test Client A049",
+"clinician": null,
+"code": "90837",
+"fee": 150,
+"insured": false,
+"insPaid": 0,
+"insUnpaid": 0
+},
+{
+"date": "2026-05-15",
+"client": "Test Client A009",
+"clinician": null,
+"code": "90837",
+"fee": 150,
+"insured": false,
+"insPaid": 0,
+"insUnpaid": 0
+},
+{
+"date": "2026-05-15",
+"client": "Test Client A013",
+"clinician": null,
+"code": "90837",
+"fee": 150,
+"insured": true,
+"insPaid": 99,
+"insUnpaid": 0
+},
+{
+"date": "2026-05-15",
+"client": "Test Client A047",
+"clinician": null,
+"code": "90834",
+"fee": 130,
+"insured": false,
+"insPaid": 0,
+"insUnpaid": 0
+},
+{
+"date": "2026-05-18",
+"client": "Test Client A001",
+"clinician": null,
+"code": "90837",
+"fee": 150,
+"insured": true,
+"insPaid": 99,
+"insUnpaid": 0
+},
+{
+"date": "2026-05-18",
+"client": "Test Client A012",
+"clinician": null,
+"code": "90837",
+"fee": 150,
+"insured": false,
+"insPaid": 0,
+"insUnpaid": 0
+},
+{
+"date": "2026-05-18",
+"client": "Test Client A037",
+"clinician": null,
+"code": "90837",
+"fee": 150,
+"insured": false,
+"insPaid": 0,
+"insUnpaid": 0
+},
+{
+"date": "2026-05-18",
+"client": "Test Client A041",
+"clinician": null,
+"code": "90837",
+"fee": 150,
+"insured": true,
+"insPaid": 99,
+"insUnpaid": 0
+},
+{
+"date": "2026-05-18",
+"client": "Test Client A053",
+"clinician": null,
+"code": "90834",
+"fee": 130,
+"insured": true,
+"insPaid": 82,
+"insUnpaid": 0
+},
+{
+"date": "2026-05-19",
+"client": "Test Client A003",
+"clinician": null,
+"code": "90837",
+"fee": 150,
+"insured": true,
+"insPaid": 127,
+"insUnpaid": 0
+},
+{
+"date": "2026-05-19",
+"client": "Test Client A005",
+"clinician": null,
+"code": "90834",
+"fee": 130,
+"insured": false,
+"insPaid": 0,
+"insUnpaid": 0
+},
+{
+"date": "2026-05-19",
+"client": "Test Client A006",
+"clinician": null,
+"code": "90834",
+"fee": 130,
+"insured": true,
+"insPaid": 91,
+"insUnpaid": 0
+},
+{
+"date": "2026-05-19",
+"client": "Test Client A011",
+"clinician": null,
+"code": "90837",
+"fee": 150,
+"insured": true,
+"insPaid": 127,
+"insUnpaid": 0
+},
+{
+"date": "2026-05-19",
+"client": "Test Client A026",
+"clinician": null,
+"code": "90837",
+"fee": 150,
+"insured": true,
+"insPaid": 110,
+"insUnpaid": 0
+},
+{
+"date": "2026-05-19",
+"client": "Test Client A032",
+"clinician": null,
+"code": "90834",
+"fee": 130,
+"insured": false,
+"insPaid": 0,
+"insUnpaid": 0
+},
+{
+"date": "2026-05-19",
+"client": "Test Client A038",
+"clinician": null,
+"code": "90834",
+"fee": 130,
+"insured": false,
+"insPaid": 0,
+"insUnpaid": 0
+},
+{
+"date": "2026-05-19",
+"client": "Test Client A044",
+"clinician": null,
+"code": "90834",
+"fee": 130,
+"insured": false,
+"insPaid": 0,
+"insUnpaid": 0
+},
+{
+"date": "2026-05-20",
+"client": "Test Client A023",
+"clinician": null,
+"code": "90837",
+"fee": 150,
+"insured": false,
+"insPaid": 0,
+"insUnpaid": 0
+},
+{
+"date": "2026-05-20",
+"client": "Test Client A024",
+"clinician": null,
+"code": "90834",
+"fee": 130,
+"insured": false,
+"insPaid": 0,
+"insUnpaid": 0
+},
+{
+"date": "2026-05-20",
+"client": "Test Client A028",
+"clinician": null,
+"code": "90837",
+"fee": 150,
+"insured": true,
+"insPaid": 118,
+"insUnpaid": 0
+},
+{
+"date": "2026-05-20",
+"client": "Test Client A046",
+"clinician": null,
+"code": "90837",
+"fee": 150,
+"insured": true,
+"insPaid": 110,
+"insUnpaid": 0
+},
+{
+"date": "2026-05-20",
+"client": "Test Client A057",
+"clinician": null,
+"code": "90837",
+"fee": 150,
+"insured": false,
+"insPaid": 0,
+"insUnpaid": 0
+},
+{
+"date": "2026-05-21",
+"client": "Test Client A002",
+"clinician": null,
+"code": "90837",
+"fee": 150,
+"insured": false,
+"insPaid": 0,
+"insUnpaid": 0
+},
+{
+"date": "2026-05-21",
+"client": "Test Client A007",
+"clinician": null,
+"code": "90834",
+"fee": 130,
+"insured": false,
+"insPaid": 0,
+"insUnpaid": 0
+},
+{
+"date": "2026-05-21",
+"client": "Test Client A025",
+"clinician": null,
+"code": "90837",
+"fee": 150,
+"insured": true,
+"insPaid": 99,
+"insUnpaid": 0
+},
+{
+"date": "2026-05-21",
+"client": "Test Client A027",
+"clinician": null,
+"code": "90837",
+"fee": 150,
+"insured": false,
+"insPaid": 0,
+"insUnpaid": 0
+},
+{
+"date": "2026-05-21",
+"client": "Test Client A045",
+"clinician": null,
+"code": "90837",
+"fee": 150,
+"insured": true,
+"insPaid": 99,
+"insUnpaid": 0
+},
+{
+"date": "2026-05-21",
+"client": "Test Client A048",
+"clinician": null,
+"code": "90834",
+"fee": 130,
+"insured": false,
+"insPaid": 0,
+"insUnpaid": 0
+},
+{
+"date": "2026-05-22",
+"client": "Test Client A009",
+"clinician": null,
+"code": "90837",
+"fee": 150,
+"insured": false,
+"insPaid": 0,
+"insUnpaid": 0
+},
+{
+"date": "2026-05-22",
+"client": "Test Client A013",
+"clinician": null,
+"code": "90837",
+"fee": 150,
+"insured": true,
+"insPaid": 99,
+"insUnpaid": 0
+},
+{
+"date": "2026-05-22",
+"client": "Test Client A047",
+"clinician": null,
+"code": "90834",
+"fee": 130,
+"insured": false,
+"insPaid": 0,
+"insUnpaid": 0
+},
+{
+"date": "2026-05-22",
+"client": "Test Client A052",
+"clinician": null,
+"code": "90837",
+"fee": 150,
+"insured": false,
+"insPaid": 0,
+"insUnpaid": 0
+},
+{
+"date": "2026-05-25",
+"client": "Test Client A001",
+"clinician": null,
+"code": "90837",
+"fee": 150,
+"insured": true,
+"insPaid": 99,
+"insUnpaid": 0
+},
+{
+"date": "2026-05-25",
+"client": "Test Client A037",
+"clinician": null,
+"code": "90837",
+"fee": 150,
+"insured": false,
+"insPaid": 0,
+"insUnpaid": 0
+},
+{
+"date": "2026-05-25",
+"client": "Test Client A040",
+"clinician": null,
+"code": "90837",
+"fee": 150,
+"insured": false,
+"insPaid": 0,
+"insUnpaid": 0
+},
+{
+"date": "2026-05-25",
+"client": "Test Client A041",
+"clinician": null,
+"code": "90837",
+"fee": 150,
+"insured": true,
+"insPaid": 99,
+"insUnpaid": 0
+},
+{
+"date": "2026-05-25",
+"client": "Test Client A053",
+"clinician": null,
+"code": "90834",
+"fee": 130,
+"insured": true,
+"insPaid": 82,
+"insUnpaid": 0
+},
+{
+"date": "2026-05-26",
+"client": "Test Client A032",
+"clinician": null,
+"code": "90834",
+"fee": 130,
+"insured": false,
+"insPaid": 0,
+"insUnpaid": 0
+},
+{
+"date": "2026-05-26",
+"client": "Test Client A033",
+"clinician": null,
+"code": "90834",
+"fee": 130,
+"insured": false,
+"insPaid": 0,
+"insUnpaid": 0
+},
+{
+"date": "2026-05-26",
+"client": "Test Client A038",
+"clinician": null,
+"code": "90834",
+"fee": 130,
+"insured": false,
+"insPaid": 0,
+"insUnpaid": 0
+},
+{
+"date": "2026-05-26",
+"client": "Test Client A054",
+"clinician": null,
+"code": "90791",
+"fee": 175,
+"insured": true,
+"insPaid": 130,
+"insUnpaid": 0
+},
+{
+"date": "2026-05-27",
+"client": "Test Client A015",
+"clinician": null,
+"code": "90837",
+"fee": 150,
+"insured": false,
+"insPaid": 0,
+"insUnpaid": 0
+},
+{
+"date": "2026-05-27",
+"client": "Test Client A017",
+"clinician": null,
+"code": "90837",
+"fee": 150,
+"insured": true,
+"insPaid": 99,
+"insUnpaid": 0
+},
+{
+"date": "2026-05-27",
+"client": "Test Client A024",
+"clinician": null,
+"code": "90834",
+"fee": 130,
+"insured": false,
+"insPaid": 0,
+"insUnpaid": 0
+},
+{
+"date": "2026-05-27",
+"client": "Test Client A046",
+"clinician": null,
+"code": "90837",
+"fee": 150,
+"insured": true,
+"insPaid": 110,
+"insUnpaid": 0
+},
+{
+"date": "2026-05-27",
+"client": "Test Client A057",
+"clinician": null,
+"code": "90837",
+"fee": 150,
+"insured": false,
+"insPaid": 0,
+"insUnpaid": 0
+},
+{
+"date": "2026-05-28",
+"client": "Test Client A002",
+"clinician": null,
+"code": "90837",
+"fee": 150,
+"insured": false,
+"insPaid": 0,
+"insUnpaid": 0
+},
+{
+"date": "2026-05-28",
+"client": "Test Client A007",
+"clinician": null,
+"code": "90834",
+"fee": 130,
+"insured": false,
+"insPaid": 0,
+"insUnpaid": 0
+},
+{
+"date": "2026-05-28",
+"client": "Test Client A025",
+"clinician": null,
+"code": "90837",
+"fee": 150,
+"insured": true,
+"insPaid": 99,
+"insUnpaid": 0
+},
+{
+"date": "2026-05-28",
+"client": "Test Client A045",
+"clinician": null,
+"code": "90837",
+"fee": 150,
+"insured": true,
+"insPaid": 99,
+"insUnpaid": 0
+},
+{
+"date": "2026-05-28",
+"client": "Test Client A049",
+"clinician": null,
+"code": "90837",
+"fee": 150,
+"insured": false,
+"insPaid": 0,
+"insUnpaid": 0
+},
+{
+"date": "2026-05-29",
+"client": "Test Client A009",
+"clinician": null,
+"code": "90837",
+"fee": 150,
+"insured": false,
+"insPaid": 0,
+"insUnpaid": 0
+},
+{
+"date": "2026-05-29",
+"client": "Test Client A013",
+"clinician": null,
+"code": "90837",
+"fee": 150,
+"insured": true,
+"insPaid": 99,
+"insUnpaid": 0
+},
+{
+"date": "2026-05-29",
+"client": "Test Client A047",
+"clinician": null,
+"code": "90834",
+"fee": 130,
+"insured": false,
+"insPaid": 0,
+"insUnpaid": 0
+},
+{
+"date": "2026-05-29",
+"client": "Test Client A052",
+"clinician": null,
+"code": "90837",
+"fee": 150,
+"insured": false,
+"insPaid": 0,
+"insUnpaid": 0
+},
+{
+"date": "2026-05-29",
+"client": "Test Client A059",
+"clinician": null,
+"code": "90791",
+"fee": 175,
+"insured": true,
+"insPaid": 151,
+"insUnpaid": 0
+},
+{
+"date": "2026-06-01",
+"client": "Test Client A001",
+"clinician": null,
+"code": "90837",
+"fee": 150,
+"insured": true,
+"insPaid": 99,
+"insUnpaid": 0
+},
+{
+"date": "2026-06-01",
+"client": "Test Client A012",
+"clinician": null,
+"code": "90837",
+"fee": 150,
+"insured": false,
+"insPaid": 0,
+"insUnpaid": 0
+},
+{
+"date": "2026-06-01",
+"client": "Test Client A037",
+"clinician": null,
+"code": "90837",
+"fee": 150,
+"insured": false,
+"insPaid": 0,
+"insUnpaid": 0
+},
+{
+"date": "2026-06-01",
+"client": "Test Client A041",
+"clinician": null,
+"code": "90837",
+"fee": 150,
+"insured": true,
+"insPaid": 99,
+"insUnpaid": 0
+},
+{
+"date": "2026-06-01",
+"client": "Test Client A053",
+"clinician": null,
+"code": "90834",
+"fee": 130,
+"insured": true,
+"insPaid": 82,
+"insUnpaid": 0
+},
+{
+"date": "2026-06-02",
+"client": "Test Client A003",
+"clinician": null,
+"code": "90837",
+"fee": 150,
+"insured": true,
+"insPaid": 127,
+"insUnpaid": 0
+},
+{
+"date": "2026-06-02",
+"client": "Test Client A006",
+"clinician": null,
+"code": "90834",
+"fee": 130,
+"insured": true,
+"insPaid": 91,
+"insUnpaid": 0
+},
+{
+"date": "2026-06-02",
+"client": "Test Client A011",
+"clinician": null,
+"code": "90837",
+"fee": 150,
+"insured": true,
+"insPaid": 127,
+"insUnpaid": 0
+},
+{
+"date": "2026-06-02",
+"client": "Test Client A026",
+"clinician": null,
+"code": "90837",
+"fee": 150,
+"insured": true,
+"insPaid": 110,
+"insUnpaid": 0
+},
+{
+"date": "2026-06-02",
+"client": "Test Client A032",
+"clinician": null,
+"code": "90834",
+"fee": 130,
+"insured": false,
+"insPaid": 0,
+"insUnpaid": 0
+},
+{
+"date": "2026-06-02",
+"client": "Test Client A038",
+"clinician": null,
+"code": "90834",
+"fee": 130,
+"insured": false,
+"insPaid": 0,
+"insUnpaid": 0
+},
+{
+"date": "2026-06-03",
+"client": "Test Client A023",
+"clinician": null,
+"code": "90837",
+"fee": 150,
+"insured": false,
+"insPaid": 0,
+"insUnpaid": 0
+},
+{
+"date": "2026-06-03",
+"client": "Test Client A024",
+"clinician": null,
+"code": "90834",
+"fee": 130,
+"insured": false,
+"insPaid": 0,
+"insUnpaid": 0
+},
+{
+"date": "2026-06-03",
+"client": "Test Client A057",
+"clinician": null,
+"code": "90837",
+"fee": 150,
+"insured": false,
+"insPaid": 0,
+"insUnpaid": 0
+},
+{
+"date": "2026-06-04",
+"client": "Test Client A002",
+"clinician": null,
+"code": "90837",
+"fee": 150,
+"insured": false,
+"insPaid": 0,
+"insUnpaid": 0
+},
+{
+"date": "2026-06-04",
+"client": "Test Client A007",
+"clinician": null,
+"code": "90834",
+"fee": 130,
+"insured": false,
+"insPaid": 0,
+"insUnpaid": 0
+},
+{
+"date": "2026-06-04",
+"client": "Test Client A025",
+"clinician": null,
+"code": "90837",
+"fee": 150,
+"insured": true,
+"insPaid": 99,
+"insUnpaid": 0
+},
+{
+"date": "2026-06-04",
+"client": "Test Client A027",
+"clinician": null,
+"code": "90837",
+"fee": 150,
+"insured": false,
+"insPaid": 0,
+"insUnpaid": 0
+},
+{
+"date": "2026-06-04",
+"client": "Test Client A048",
+"clinician": null,
+"code": "90834",
+"fee": 130,
+"insured": false,
+"insPaid": 0,
+"insUnpaid": 0
+},
+{
+"date": "2026-06-04",
+"client": "Test Client A058",
+"clinician": null,
+"code": "90837",
+"fee": 150,
+"insured": false,
+"insPaid": 0,
+"insUnpaid": 0
+},
+{
+"date": "2026-06-04",
+"client": "Test Client A060",
+"clinician": null,
+"code": "90791",
+"fee": 175,
+"insured": false,
+"insPaid": 0,
+"insUnpaid": 0
+},
+{
+"date": "2026-06-05",
+"client": "Test Client A009",
+"clinician": null,
+"code": "90837",
+"fee": 150,
+"insured": false,
+"insPaid": 0,
+"insUnpaid": 0
+},
+{
+"date": "2026-06-05",
+"client": "Test Client A013",
+"clinician": null,
+"code": "90837",
+"fee": 150,
+"insured": true,
+"insPaid": 99,
+"insUnpaid": 0
+},
+{
+"date": "2026-06-05",
+"client": "Test Client A047",
+"clinician": null,
+"code": "90834",
+"fee": 130,
+"insured": false,
+"insPaid": 0,
+"insUnpaid": 0
+},
+{
+"date": "2026-06-05",
+"client": "Test Client A050",
+"clinician": null,
+"code": "90837",
+"fee": 150,
+"insured": true,
+"insPaid": 110,
+"insUnpaid": 0
+},
+{
+"date": "2026-06-05",
+"client": "Test Client A052",
+"clinician": null,
+"code": "90837",
+"fee": 150,
+"insured": false,
+"insPaid": 0,
+"insUnpaid": 0
+},
+{
+"date": "2026-06-08",
+"client": "Test Client A001",
+"clinician": null,
+"code": "90837",
+"fee": 150,
+"insured": true,
+"insPaid": 99,
+"insUnpaid": 0
+},
+{
+"date": "2026-06-08",
+"client": "Test Client A012",
+"clinician": null,
+"code": "90837",
+"fee": 150,
+"insured": false,
+"insPaid": 0,
+"insUnpaid": 0
+},
+{
+"date": "2026-06-08",
+"client": "Test Client A037",
+"clinician": null,
+"code": "90837",
+"fee": 150,
+"insured": false,
+"insPaid": 0,
+"insUnpaid": 0
+},
+{
+"date": "2026-06-08",
+"client": "Test Client A040",
+"clinician": null,
+"code": "90837",
+"fee": 150,
+"insured": false,
+"insPaid": 0,
+"insUnpaid": 0
+},
+{
+"date": "2026-06-08",
+"client": "Test Client A041",
+"clinician": null,
+"code": "90837",
+"fee": 150,
+"insured": true,
+"insPaid": 99,
+"insUnpaid": 0
+},
+{
+"date": "2026-06-08",
+"client": "Test Client A053",
+"clinician": null,
+"code": "90834",
+"fee": 130,
+"insured": true,
+"insPaid": 82,
+"insUnpaid": 0
+},
+{
+"date": "2026-06-09",
+"client": "Test Client A006",
+"clinician": null,
+"code": "90834",
+"fee": 130,
+"insured": true,
+"insPaid": 91,
+"insUnpaid": 0
+},
+{
+"date": "2026-06-09",
+"client": "Test Client A011",
+"clinician": null,
+"code": "90837",
+"fee": 150,
+"insured": true,
+"insPaid": 127,
+"insUnpaid": 0
+},
+{
+"date": "2026-06-09",
+"client": "Test Client A032",
+"clinician": null,
+"code": "90834",
+"fee": 130,
+"insured": false,
+"insPaid": 0,
+"insUnpaid": 0
+},
+{
+"date": "2026-06-09",
+"client": "Test Client A033",
+"clinician": null,
+"code": "90834",
+"fee": 130,
+"insured": false,
+"insPaid": 0,
+"insUnpaid": 0
+},
+{
+"date": "2026-06-09",
+"client": "Test Client A038",
+"clinician": null,
+"code": "90834",
+"fee": 130,
+"insured": false,
+"insPaid": 0,
+"insUnpaid": 0
+},
+{
+"date": "2026-06-09",
+"client": "Test Client A054",
+"clinician": null,
+"code": "90837",
+"fee": 150,
+"insured": true,
+"insPaid": 110,
+"insUnpaid": 0
+},
+{
+"date": "2026-06-09",
+"client": "Test Client A061",
+"clinician": null,
+"code": "90791",
+"fee": 175,
+"insured": false,
+"insPaid": 0,
+"insUnpaid": 0
+},
+{
+"date": "2026-06-10",
+"client": "Test Client A015",
+"clinician": null,
+"code": "90837",
+"fee": 150,
+"insured": false,
+"insPaid": 0,
+"insUnpaid": 0
+},
+{
+"date": "2026-06-10",
+"client": "Test Client A023",
+"clinician": null,
+"code": "90837",
+"fee": 150,
+"insured": false,
+"insPaid": 0,
+"insUnpaid": 0
+},
+{
+"date": "2026-06-10",
+"client": "Test Client A024",
+"clinician": null,
+"code": "90834",
+"fee": 130,
+"insured": false,
+"insPaid": 0,
+"insUnpaid": 0
+},
+{
+"date": "2026-06-10",
+"client": "Test Client A046",
+"clinician": null,
+"code": "90837",
+"fee": 150,
+"insured": true,
+"insPaid": 110,
+"insUnpaid": 0
+},
+{
+"date": "2026-06-10",
+"client": "Test Client A057",
+"clinician": null,
+"code": "90837",
+"fee": 150,
+"insured": false,
+"insPaid": 0,
+"insUnpaid": 0
+},
+{
+"date": "2026-06-11",
+"client": "Test Client A002",
+"clinician": null,
+"code": "90837",
+"fee": 150,
+"insured": false,
+"insPaid": 0,
+"insUnpaid": 0
+},
+{
+"date": "2026-06-11",
+"client": "Test Client A007",
+"clinician": null,
+"code": "90834",
+"fee": 130,
+"insured": false,
+"insPaid": 0,
+"insUnpaid": 0
+},
+{
+"date": "2026-06-11",
+"client": "Test Client A027",
+"clinician": null,
+"code": "90837",
+"fee": 150,
+"insured": false,
+"insPaid": 0,
+"insUnpaid": 0
+},
+{
+"date": "2026-06-11",
+"client": "Test Client A045",
+"clinician": null,
+"code": "90837",
+"fee": 150,
+"insured": true,
+"insPaid": 99,
+"insUnpaid": 0
+},
+{
+"date": "2026-06-11",
+"client": "Test Client A049",
+"clinician": null,
+"code": "90837",
+"fee": 150,
+"insured": false,
+"insPaid": 0,
+"insUnpaid": 0
+},
+{
+"date": "2026-06-12",
+"client": "Test Client A009",
+"clinician": null,
+"code": "90837",
+"fee": 150,
+"insured": false,
+"insPaid": 0,
+"insUnpaid": 0
+},
+{
+"date": "2026-06-12",
+"client": "Test Client A013",
+"clinician": null,
+"code": "90837",
+"fee": 150,
+"insured": true,
+"insPaid": 99,
+"insUnpaid": 0
+},
+{
+"date": "2026-06-12",
+"client": "Test Client A047",
+"clinician": null,
+"code": "90834",
+"fee": 130,
+"insured": false,
+"insPaid": 0,
+"insUnpaid": 0
+},
+{
+"date": "2026-06-12",
+"client": "Test Client A052",
+"clinician": null,
+"code": "90837",
+"fee": 150,
+"insured": false,
+"insPaid": 0,
+"insUnpaid": 0
+},
+{
+"date": "2026-06-12",
+"client": "Test Client A059",
+"clinician": null,
+"code": "90837",
+"fee": 150,
+"insured": true,
+"insPaid": 127,
+"insUnpaid": 0
+},
+{
+"date": "2026-06-15",
+"client": "Test Client A001",
+"clinician": null,
+"code": "90837",
+"fee": 150,
+"insured": true,
+"insPaid": 99,
+"insUnpaid": 0
+},
+{
+"date": "2026-06-15",
+"client": "Test Client A012",
+"clinician": null,
+"code": "90837",
+"fee": 150,
+"insured": false,
+"insPaid": 0,
+"insUnpaid": 0
+},
+{
+"date": "2026-06-15",
+"client": "Test Client A041",
+"clinician": null,
+"code": "90837",
+"fee": 150,
+"insured": true,
+"insPaid": 99,
+"insUnpaid": 0
+},
+{
+"date": "2026-06-15",
+"client": "Test Client A053",
+"clinician": null,
+"code": "90834",
+"fee": 130,
+"insured": true,
+"insPaid": 82,
+"insUnpaid": 0
+},
+{
+"date": "2026-06-16",
+"client": "Test Client A006",
+"clinician": null,
+"code": "90834",
+"fee": 130,
+"insured": true,
+"insPaid": 91,
+"insUnpaid": 0
+},
+{
+"date": "2026-06-16",
+"client": "Test Client A011",
+"clinician": null,
+"code": "90837",
+"fee": 150,
+"insured": true,
+"insPaid": 127,
+"insUnpaid": 0
+},
+{
+"date": "2026-06-16",
+"client": "Test Client A032",
+"clinician": null,
+"code": "90834",
+"fee": 130,
+"insured": false,
+"insPaid": 0,
+"insUnpaid": 0
+},
+{
+"date": "2026-06-16",
+"client": "Test Client A038",
+"clinician": null,
+"code": "90834",
+"fee": 130,
+"insured": false,
+"insPaid": 0,
+"insUnpaid": 0
+},
+{
+"date": "2026-06-16",
+"client": "Test Client A061",
+"clinician": null,
+"code": "90837",
+"fee": 150,
+"insured": false,
+"insPaid": 0,
+"insUnpaid": 0
+},
+{
+"date": "2026-06-17",
+"client": "Test Client A023",
+"clinician": null,
+"code": "90837",
+"fee": 150,
+"insured": false,
+"insPaid": 0,
+"insUnpaid": 0
+},
+{
+"date": "2026-06-17",
+"client": "Test Client A024",
+"clinician": null,
+"code": "90834",
+"fee": 130,
+"insured": false,
+"insPaid": 0,
+"insUnpaid": 0
+},
+{
+"date": "2026-06-17",
+"client": "Test Client A028",
+"clinician": null,
+"code": "90837",
+"fee": 150,
+"insured": true,
+"insPaid": 118,
+"insUnpaid": 0
+},
+{
+"date": "2026-06-17",
+"client": "Test Client A046",
+"clinician": null,
+"code": "90837",
+"fee": 150,
+"insured": true,
+"insPaid": 110,
+"insUnpaid": 0
+},
+{
+"date": "2026-06-17",
+"client": "Test Client A057",
+"clinician": null,
+"code": "90837",
+"fee": 150,
+"insured": false,
+"insPaid": 0,
+"insUnpaid": 0
+},
+{
+"date": "2026-06-18",
+"client": "Test Client A002",
+"clinician": null,
+"code": "90837",
+"fee": 150,
+"insured": false,
+"insPaid": 0,
+"insUnpaid": 0
+},
+{
+"date": "2026-06-18",
+"client": "Test Client A007",
+"clinician": null,
+"code": "90834",
+"fee": 130,
+"insured": false,
+"insPaid": 0,
+"insUnpaid": 0
+},
+{
+"date": "2026-06-18",
+"client": "Test Client A027",
+"clinician": null,
+"code": "90837",
+"fee": 150,
+"insured": false,
+"insPaid": 0,
+"insUnpaid": 0
+},
+{
+"date": "2026-06-18",
+"client": "Test Client A045",
+"clinician": null,
+"code": "90837",
+"fee": 150,
+"insured": true,
+"insPaid": 99,
+"insUnpaid": 0
+},
+{
+"date": "2026-06-18",
+"client": "Test Client A048",
+"clinician": null,
+"code": "90834",
+"fee": 130,
+"insured": false,
+"insPaid": 0,
+"insUnpaid": 0
+},
+{
+"date": "2026-06-18",
+"client": "Test Client A058",
+"clinician": null,
+"code": "90837",
+"fee": 150,
+"insured": false,
+"insPaid": 0,
+"insUnpaid": 0
+},
+{
+"date": "2026-06-19",
+"client": "Test Client A009",
+"clinician": null,
+"code": "90837",
+"fee": 150,
+"insured": false,
+"insPaid": 0,
+"insUnpaid": 0
+},
+{
+"date": "2026-06-19",
+"client": "Test Client A047",
+"clinician": null,
+"code": "90834",
+"fee": 130,
+"insured": false,
+"insPaid": 0,
+"insUnpaid": 0
+},
+{
+"date": "2026-06-19",
+"client": "Test Client A050",
+"clinician": null,
+"code": "90837",
+"fee": 150,
+"insured": true,
+"insPaid": 110,
+"insUnpaid": 0
+},
+{
+"date": "2026-06-19",
+"client": "Test Client A052",
+"clinician": null,
+"code": "90837",
+"fee": 150,
+"insured": false,
+"insPaid": 0,
+"insUnpaid": 0
+},
+{
+"date": "2026-06-22",
+"client": "Test Client A001",
+"clinician": null,
+"code": "90837",
+"fee": 150,
+"insured": true,
+"insPaid": 99,
+"insUnpaid": 0
+},
+{
+"date": "2026-06-22",
+"client": "Test Client A012",
+"clinician": null,
+"code": "90837",
+"fee": 150,
+"insured": false,
+"insPaid": 0,
+"insUnpaid": 0
+},
+{
+"date": "2026-06-22",
+"client": "Test Client A037",
+"clinician": null,
+"code": "90837",
+"fee": 150,
+"insured": false,
+"insPaid": 0,
+"insUnpaid": 0
+},
+{
+"date": "2026-06-22",
+"client": "Test Client A040",
+"clinician": null,
+"code": "90837",
+"fee": 150,
+"insured": false,
+"insPaid": 0,
+"insUnpaid": 0
+},
+{
+"date": "2026-06-22",
+"client": "Test Client A053",
+"clinician": null,
+"code": "90834",
+"fee": 130,
+"insured": true,
+"insPaid": 82,
+"insUnpaid": 0
+},
+{
+"date": "2026-06-22",
+"client": "Test Client A062",
+"clinician": null,
+"code": "90791",
+"fee": 175,
+"insured": false,
+"insPaid": 0,
+"insUnpaid": 0
+},
+{
+"date": "2026-06-23",
+"client": "Test Client A003",
+"clinician": null,
+"code": "90837",
+"fee": 150,
+"insured": true,
+"insPaid": 127,
+"insUnpaid": 0
+},
+{
+"date": "2026-06-23",
+"client": "Test Client A006",
+"clinician": null,
+"code": "90834",
+"fee": 130,
+"insured": true,
+"insPaid": 91,
+"insUnpaid": 0
+},
+{
+"date": "2026-06-23",
+"client": "Test Client A011",
+"clinician": null,
+"code": "90837",
+"fee": 150,
+"insured": true,
+"insPaid": 127,
+"insUnpaid": 0
+},
+{
+"date": "2026-06-23",
+"client": "Test Client A032",
+"clinician": null,
+"code": "90834",
+"fee": 130,
+"insured": false,
+"insPaid": 0,
+"insUnpaid": 0
+},
+{
+"date": "2026-06-23",
+"client": "Test Client A033",
+"clinician": null,
+"code": "90834",
+"fee": 130,
+"insured": false,
+"insPaid": 0,
+"insUnpaid": 0
+},
+{
+"date": "2026-06-23",
+"client": "Test Client A038",
+"clinician": null,
+"code": "90834",
+"fee": 130,
+"insured": false,
+"insPaid": 0,
+"insUnpaid": 0
+},
+{
+"date": "2026-06-23",
+"client": "Test Client A054",
+"clinician": null,
+"code": "90837",
+"fee": 150,
+"insured": true,
+"insPaid": 110,
+"insUnpaid": 0
+},
+{
+"date": "2026-06-23",
+"client": "Test Client A061",
+"clinician": null,
+"code": "90837",
+"fee": 150,
+"insured": false,
+"insPaid": 0,
+"insUnpaid": 0
+},
+{
+"date": "2026-06-23",
+"client": "Test Client A063",
+"clinician": null,
+"code": "90791",
+"fee": 175,
+"insured": false,
+"insPaid": 0,
+"insUnpaid": 0
+},
+{
+"date": "2026-06-24",
+"client": "Test Client A015",
+"clinician": null,
+"code": "90837",
+"fee": 150,
+"insured": false,
+"insPaid": 0,
+"insUnpaid": 0
+},
+{
+"date": "2026-06-24",
+"client": "Test Client A017",
+"clinician": null,
+"code": "90837",
+"fee": 150,
+"insured": true,
+"insPaid": 99,
+"insUnpaid": 0
+},
+{
+"date": "2026-06-24",
+"client": "Test Client A024",
+"clinician": null,
+"code": "90834",
+"fee": 130,
+"insured": false,
+"insPaid": 0,
+"insUnpaid": 0
+},
+{
+"date": "2026-06-24",
+"client": "Test Client A046",
+"clinician": null,
+"code": "90837",
+"fee": 150,
+"insured": true,
+"insPaid": 110,
+"insUnpaid": 0
+},
+{
+"date": "2026-06-25",
+"client": "Test Client A002",
+"clinician": null,
+"code": "90837",
+"fee": 150,
+"insured": false,
+"insPaid": 0,
+"insUnpaid": 0
+},
+{
+"date": "2026-06-25",
+"client": "Test Client A007",
+"clinician": null,
+"code": "90834",
+"fee": 130,
+"insured": false,
+"insPaid": 0,
+"insUnpaid": 0
+},
+{
+"date": "2026-06-25",
+"client": "Test Client A025",
+"clinician": null,
+"code": "90837",
+"fee": 150,
+"insured": true,
+"insPaid": 99,
+"insUnpaid": 0
+},
+{
+"date": "2026-06-25",
+"client": "Test Client A045",
+"clinician": null,
+"code": "90837",
+"fee": 150,
+"insured": true,
+"insPaid": 99,
+"insUnpaid": 0
+},
+{
+"date": "2026-06-26",
+"client": "Test Client A009",
+"clinician": null,
+"code": "90837",
+"fee": 150,
+"insured": false,
+"insPaid": 0,
+"insUnpaid": 0
+},
+{
+"date": "2026-06-26",
+"client": "Test Client A013",
+"clinician": null,
+"code": "90837",
+"fee": 150,
+"insured": true,
+"insPaid": 99,
+"insUnpaid": 0
+},
+{
+"date": "2026-06-26",
+"client": "Test Client A047",
+"clinician": null,
+"code": "90834",
+"fee": 130,
+"insured": false,
+"insPaid": 0,
+"insUnpaid": 0
+},
+{
+"date": "2026-06-26",
+"client": "Test Client A052",
+"clinician": null,
+"code": "90837",
+"fee": 150,
+"insured": false,
+"insPaid": 0,
+"insUnpaid": 0
+},
+{
+"date": "2026-06-29",
+"client": "Test Client A001",
+"clinician": null,
+"code": "90837",
+"fee": 150,
+"insured": true,
+"insPaid": 99,
+"insUnpaid": 0
+},
+{
+"date": "2026-06-29",
+"client": "Test Client A041",
+"clinician": null,
+"code": "90837",
+"fee": 150,
+"insured": true,
+"insPaid": 99,
+"insUnpaid": 0
+},
+{
+"date": "2026-06-29",
+"client": "Test Client A053",
+"clinician": null,
+"code": "90834",
+"fee": 130,
+"insured": true,
+"insPaid": 82,
+"insUnpaid": 0
+},
+{
+"date": "2026-06-30",
+"client": "Test Client A003",
+"clinician": null,
+"code": "90837",
+"fee": 150,
+"insured": true,
+"insPaid": 127,
+"insUnpaid": 0
+},
+{
+"date": "2026-06-30",
+"client": "Test Client A006",
+"clinician": null,
+"code": "90834",
+"fee": 130,
+"insured": true,
+"insPaid": 91,
+"insUnpaid": 0
+},
+{
+"date": "2026-06-30",
+"client": "Test Client A026",
+"clinician": null,
+"code": "90837",
+"fee": 150,
+"insured": true,
+"insPaid": 110,
+"insUnpaid": 0
+},
+{
+"date": "2026-06-30",
+"client": "Test Client A038",
+"clinician": null,
+"code": "90834",
+"fee": 130,
+"insured": false,
+"insPaid": 0,
+"insUnpaid": 0
+},
+{
+"date": "2026-06-30",
+"client": "Test Client A061",
+"clinician": null,
+"code": "90837",
+"fee": 150,
+"insured": false,
+"insPaid": 0,
+"insUnpaid": 0
+},
+{
+"date": "2026-06-30",
+"client": "Test Client A063",
+"clinician": null,
+"code": "90834",
+"fee": 130,
+"insured": false,
+"insPaid": 0,
+"insUnpaid": 0
+},
+{
+"date": "2026-07-01",
+"client": "Test Client A023",
+"clinician": null,
+"code": "90837",
+"fee": 150,
+"insured": false,
+"insPaid": 0,
+"insUnpaid": 0
+},
+{
+"date": "2026-07-01",
+"client": "Test Client A024",
+"clinician": null,
+"code": "90834",
+"fee": 130,
+"insured": false,
+"insPaid": 0,
+"insUnpaid": 0
+},
+{
+"date": "2026-07-01",
+"client": "Test Client A028",
+"clinician": null,
+"code": "90837",
+"fee": 150,
+"insured": true,
+"insPaid": 118,
+"insUnpaid": 0
+},
+{
+"date": "2026-07-01",
+"client": "Test Client A046",
+"clinician": null,
+"code": "90837",
+"fee": 150,
+"insured": true,
+"insPaid": 110,
+"insUnpaid": 0
+},
+{
+"date": "2026-07-01",
+"client": "Test Client A057",
+"clinician": null,
+"code": "90837",
+"fee": 150,
+"insured": false,
+"insPaid": 0,
+"insUnpaid": 0
+},
+{
+"date": "2026-07-02",
+"client": "Test Client A002",
+"clinician": null,
+"code": "90837",
+"fee": 150,
+"insured": false,
+"insPaid": 0,
+"insUnpaid": 0
+},
+{
+"date": "2026-07-02",
+"client": "Test Client A007",
+"clinician": null,
+"code": "90834",
+"fee": 130,
+"insured": false,
+"insPaid": 0,
+"insUnpaid": 0
+},
+{
+"date": "2026-07-02",
+"client": "Test Client A025",
+"clinician": null,
+"code": "90837",
+"fee": 150,
+"insured": true,
+"insPaid": 99,
+"insUnpaid": 0
+},
+{
+"date": "2026-07-02",
+"client": "Test Client A045",
+"clinician": null,
+"code": "90837",
+"fee": 150,
+"insured": true,
+"insPaid": 99,
+"insUnpaid": 0
+},
+{
+"date": "2026-07-02",
+"client": "Test Client A048",
+"clinician": null,
+"code": "90834",
+"fee": 130,
+"insured": false,
+"insPaid": 0,
+"insUnpaid": 0
+},
+{
+"date": "2026-07-02",
+"client": "Test Client A058",
+"clinician": null,
+"code": "90837",
+"fee": 150,
+"insured": false,
+"insPaid": 0,
+"insUnpaid": 0
+},
+{
+"date": "2026-07-02",
+"client": "Test Client A060",
+"clinician": null,
+"code": "90837",
+"fee": 150,
+"insured": false,
+"insPaid": 0,
+"insUnpaid": 0
+},
+{
+"date": "2026-07-02",
+"client": "Test Client A064",
+"clinician": null,
+"code": "90791",
+"fee": 175,
+"insured": false,
+"insPaid": 0,
+"insUnpaid": 0
+},
+{
+"date": "2026-07-02",
+"client": "Test Client A065",
+"clinician": null,
+"code": "90791",
+"fee": 175,
+"insured": false,
+"insPaid": 0,
+"insUnpaid": 0
+},
+{
+"date": "2026-07-03",
+"client": "Test Client A009",
+"clinician": null,
+"code": "90837",
+"fee": 150,
+"insured": false,
+"insPaid": 0,
+"insUnpaid": 0
+},
+{
+"date": "2026-07-03",
+"client": "Test Client A013",
+"clinician": null,
+"code": "90837",
+"fee": 150,
+"insured": true,
+"insPaid": 99,
+"insUnpaid": 0
+},
+{
+"date": "2026-07-03",
+"client": "Test Client A050",
+"clinician": null,
+"code": "90837",
+"fee": 150,
+"insured": true,
+"insPaid": 110,
+"insUnpaid": 0
+},
+{
+"date": "2026-07-06",
+"client": "Test Client A001",
+"clinician": null,
+"code": "90837",
+"fee": 150,
+"insured": true,
+"insPaid": 99,
+"insUnpaid": 0
+},
+{
+"date": "2026-07-06",
+"client": "Test Client A012",
+"clinician": null,
+"code": "90837",
+"fee": 150,
+"insured": false,
+"insPaid": 0,
+"insUnpaid": 0
+},
+{
+"date": "2026-07-06",
+"client": "Test Client A040",
+"clinician": null,
+"code": "90837",
+"fee": 150,
+"insured": false,
+"insPaid": 0,
+"insUnpaid": 0
+},
+{
+"date": "2026-07-06",
+"client": "Test Client A041",
+"clinician": null,
+"code": "90837",
+"fee": 150,
+"insured": true,
+"insPaid": 99,
+"insUnpaid": 0
+},
+{
+"date": "2026-07-06",
+"client": "Test Client A053",
+"clinician": null,
+"code": "90834",
+"fee": 130,
+"insured": true,
+"insPaid": 82,
+"insUnpaid": 0
+},
+{
+"date": "2026-07-06",
+"client": "Test Client A062",
+"clinician": null,
+"code": "90837",
+"fee": 150,
+"insured": false,
+"insPaid": 0,
+"insUnpaid": 0
+},
+{
+"date": "2026-07-07",
+"client": "Test Client A003",
+"clinician": null,
+"code": "90837",
+"fee": 150,
+"insured": true,
+"insPaid": 127,
+"insUnpaid": 0
+},
+{
+"date": "2026-07-07",
+"client": "Test Client A006",
+"clinician": null,
+"code": "90834",
+"fee": 130,
+"insured": true,
+"insPaid": 91,
+"insUnpaid": 0
+},
+{
+"date": "2026-07-07",
+"client": "Test Client A011",
+"clinician": null,
+"code": "90837",
+"fee": 150,
+"insured": true,
+"insPaid": 127,
+"insUnpaid": 0
+},
+{
+"date": "2026-07-07",
+"client": "Test Client A032",
+"clinician": null,
+"code": "90834",
+"fee": 130,
+"insured": false,
+"insPaid": 0,
+"insUnpaid": 0
+},
+{
+"date": "2026-07-07",
+"client": "Test Client A033",
+"clinician": null,
+"code": "90834",
+"fee": 130,
+"insured": false,
+"insPaid": 0,
+"insUnpaid": 0
+},
+{
+"date": "2026-07-07",
+"client": "Test Client A054",
+"clinician": null,
+"code": "90837",
+"fee": 150,
+"insured": true,
+"insPaid": 110,
+"insUnpaid": 0
+},
+{
+"date": "2026-07-07",
+"client": "Test Client A061",
+"clinician": null,
+"code": "90837",
+"fee": 150,
+"insured": false,
+"insPaid": 0,
+"insUnpaid": 0
+},
+{
+"date": "2026-07-07",
+"client": "Test Client A063",
+"clinician": null,
+"code": "90834",
+"fee": 130,
+"insured": false,
+"insPaid": 0,
+"insUnpaid": 0
+},
+{
+"date": "2026-07-08",
+"client": "Test Client A015",
+"clinician": null,
+"code": "90837",
+"fee": 150,
+"insured": false,
+"insPaid": 0,
+"insUnpaid": 0
+},
+{
+"date": "2026-07-08",
+"client": "Test Client A017",
+"clinician": null,
+"code": "90837",
+"fee": 150,
+"insured": true,
+"insPaid": 99,
+"insUnpaid": 0
+},
+{
+"date": "2026-07-08",
+"client": "Test Client A023",
+"clinician": null,
+"code": "90837",
+"fee": 150,
+"insured": false,
+"insPaid": 0,
+"insUnpaid": 0
+},
+{
+"date": "2026-07-08",
+"client": "Test Client A024",
+"clinician": null,
+"code": "90834",
+"fee": 130,
+"insured": false,
+"insPaid": 0,
+"insUnpaid": 0
+},
+{
+"date": "2026-07-08",
+"client": "Test Client A046",
+"clinician": null,
+"code": "90837",
+"fee": 150,
+"insured": true,
+"insPaid": 110,
+"insUnpaid": 0
+},
+{
+"date": "2026-07-08",
+"client": "Test Client A057",
+"clinician": null,
+"code": "90837",
+"fee": 150,
+"insured": false,
+"insPaid": 0,
+"insUnpaid": 0
+},
+{
+"date": "2026-07-09",
+"client": "Test Client A002",
+"clinician": null,
+"code": "90837",
+"fee": 150,
+"insured": false,
+"insPaid": 0,
+"insUnpaid": 0
+},
+{
+"date": "2026-07-09",
+"client": "Test Client A007",
+"clinician": null,
+"code": "90834",
+"fee": 130,
+"insured": false,
+"insPaid": 0,
+"insUnpaid": 0
+},
+{
+"date": "2026-07-09",
+"client": "Test Client A025",
+"clinician": null,
+"code": "90837",
+"fee": 150,
+"insured": true,
+"insPaid": 99,
+"insUnpaid": 0
+},
+{
+"date": "2026-07-09",
+"client": "Test Client A045",
+"clinician": null,
+"code": "90837",
+"fee": 150,
+"insured": true,
+"insPaid": 99,
+"insUnpaid": 0
+},
+{
+"date": "2026-07-09",
+"client": "Test Client A065",
+"clinician": null,
+"code": "90837",
+"fee": 150,
+"insured": false,
+"insPaid": 0,
+"insUnpaid": 0
+},
+{
+"date": "2026-07-10",
+"client": "Test Client A009",
+"clinician": null,
+"code": "90837",
+"fee": 150,
+"insured": false,
+"insPaid": 0,
+"insUnpaid": 0
+},
+{
+"date": "2026-07-10",
+"client": "Test Client A047",
+"clinician": null,
+"code": "90834",
+"fee": 130,
+"insured": false,
+"insPaid": 0,
+"insUnpaid": 0
+},
+{
+"date": "2026-07-10",
+"client": "Test Client A052",
+"clinician": null,
+"code": "90837",
+"fee": 150,
+"insured": false,
+"insPaid": 0,
+"insUnpaid": 0
+},
+{
+"date": "2026-07-10",
+"client": "Test Client A059",
+"clinician": null,
+"code": "90837",
+"fee": 150,
+"insured": true,
+"insPaid": 127,
+"insUnpaid": 0
+},
+{
+"date": "2026-07-13",
+"client": "Test Client A001",
+"clinician": null,
+"code": "90837",
+"fee": 150,
+"insured": true,
+"insPaid": 99,
+"insUnpaid": 0
+},
+{
+"date": "2026-07-13",
+"client": "Test Client A053",
+"clinician": null,
+"code": "90834",
+"fee": 130,
+"insured": true,
+"insPaid": 82,
+"insUnpaid": 0
+},
+{
+"date": "2026-07-14",
+"client": "Test Client A003",
+"clinician": null,
+"code": "90837",
+"fee": 150,
+"insured": true,
+"insPaid": 127,
+"insUnpaid": 0
+},
+{
+"date": "2026-07-14",
+"client": "Test Client A006",
+"clinician": null,
+"code": "90834",
+"fee": 130,
+"insured": true,
+"insPaid": 91,
+"insUnpaid": 0
+},
+{
+"date": "2026-07-14",
+"client": "Test Client A011",
+"clinician": null,
+"code": "90837",
+"fee": 150,
+"insured": true,
+"insPaid": 127,
+"insUnpaid": 0
+},
+{
+"date": "2026-07-14",
+"client": "Test Client A026",
+"clinician": null,
+"code": "90837",
+"fee": 150,
+"insured": true,
+"insPaid": 110,
+"insUnpaid": 0
+},
+{
+"date": "2026-07-14",
+"client": "Test Client A032",
+"clinician": null,
+"code": "90834",
+"fee": 130,
+"insured": false,
+"insPaid": 0,
+"insUnpaid": 0
+},
+{
+"date": "2026-07-14",
+"client": "Test Client A038",
+"clinician": null,
+"code": "90834",
+"fee": 130,
+"insured": false,
+"insPaid": 0,
+"insUnpaid": 0
+},
+{
+"date": "2026-07-14",
+"client": "Test Client A061",
+"clinician": null,
+"code": "90837",
+"fee": 150,
+"insured": false,
+"insPaid": 0,
+"insUnpaid": 0
+},
+{
+"date": "2026-07-14",
+"client": "Test Client A063",
+"clinician": null,
+"code": "90834",
+"fee": 130,
+"insured": false,
+"insPaid": 0,
+"insUnpaid": 0
+},
+{
+"date": "2026-07-15",
+"client": "Test Client A023",
+"clinician": null,
+"code": "90837",
+"fee": 150,
+"insured": false,
+"insPaid": 0,
+"insUnpaid": 0
+},
+{
+"date": "2026-07-15",
+"client": "Test Client A024",
+"clinician": null,
+"code": "90834",
+"fee": 130,
+"insured": false,
+"insPaid": 0,
+"insUnpaid": 0
+},
+{
+"date": "2026-07-15",
+"client": "Test Client A028",
+"clinician": null,
+"code": "90837",
+"fee": 150,
+"insured": true,
+"insPaid": 118,
+"insUnpaid": 0
+},
+{
+"date": "2026-07-15",
+"client": "Test Client A046",
+"clinician": null,
+"code": "90837",
+"fee": 150,
+"insured": true,
+"insPaid": 110,
+"insUnpaid": 0
+},
+{
+"date": "2026-07-15",
+"client": "Test Client A057",
+"clinician": null,
+"code": "90837",
+"fee": 150,
+"insured": false,
+"insPaid": 0,
+"insUnpaid": 0
+},
+{
+"date": "2026-07-16",
+"client": "Test Client A002",
+"clinician": null,
+"code": "90837",
+"fee": 150,
+"insured": false,
+"insPaid": 0,
+"insUnpaid": 0
+},
+{
+"date": "2026-07-16",
+"client": "Test Client A007",
+"clinician": null,
+"code": "90834",
+"fee": 130,
+"insured": false,
+"insPaid": 0,
+"insUnpaid": 0
+},
+{
+"date": "2026-07-16",
+"client": "Test Client A025",
+"clinician": null,
+"code": "90837",
+"fee": 150,
+"insured": true,
+"insPaid": 99,
+"insUnpaid": 0
+},
+{
+"date": "2026-07-16",
+"client": "Test Client A045",
+"clinician": null,
+"code": "90837",
+"fee": 150,
+"insured": true,
+"insPaid": 99,
+"insUnpaid": 0
+},
+{
+"date": "2026-07-16",
+"client": "Test Client A058",
+"clinician": null,
+"code": "90837",
+"fee": 150,
+"insured": false,
+"insPaid": 0,
+"insUnpaid": 0
+},
+{
+"date": "2026-07-16",
+"client": "Test Client A064",
+"clinician": null,
+"code": "90837",
+"fee": 150,
+"insured": false,
+"insPaid": 0,
+"insUnpaid": 0
+},
+{
+"date": "2026-07-16",
+"client": "Test Client A065",
+"clinician": null,
+"code": "90837",
+"fee": 150,
+"insured": false,
+"insPaid": 0,
+"insUnpaid": 0
+},
+{
+"date": "2026-07-17",
+"client": "Test Client A013",
+"clinician": null,
+"code": "90837",
+"fee": 150,
+"insured": true,
+"insPaid": 99,
+"insUnpaid": 0
+},
+{
+"date": "2026-07-17",
+"client": "Test Client A047",
+"clinician": null,
+"code": "90834",
+"fee": 130,
+"insured": false,
+"insPaid": 0,
+"insUnpaid": 0
+},
+{
+"date": "2026-07-17",
+"client": "Test Client A050",
+"clinician": null,
+"code": "90837",
+"fee": 150,
+"insured": true,
+"insPaid": 110,
+"insUnpaid": 0
+},
+{
+"date": "2026-07-20",
+"client": "Test Client A001",
+"clinician": null,
+"code": "90837",
+"fee": 150,
+"insured": true,
+"insPaid": 99,
+"insUnpaid": 0
+},
+{
+"date": "2026-07-20",
+"client": "Test Client A012",
+"clinician": null,
+"code": "90837",
+"fee": 150,
+"insured": false,
+"insPaid": 0,
+"insUnpaid": 0
+},
+{
+"date": "2026-07-20",
+"client": "Test Client A040",
+"clinician": null,
+"code": "90837",
+"fee": 150,
+"insured": false,
+"insPaid": 0,
+"insUnpaid": 0
+},
+{
+"date": "2026-07-20",
+"client": "Test Client A053",
+"clinician": null,
+"code": "90834",
+"fee": 130,
+"insured": true,
+"insPaid": 82,
+"insUnpaid": 0
+},
+{
+"date": "2026-07-21",
+"client": "Test Client A006",
+"clinician": null,
+"code": "90834",
+"fee": 130,
+"insured": true,
+"insPaid": 91,
+"insUnpaid": 0
+},
+{
+"date": "2026-07-21",
+"client": "Test Client A011",
+"clinician": null,
+"code": "90837",
+"fee": 150,
+"insured": true,
+"insPaid": 127,
+"insUnpaid": 0
+},
+{
+"date": "2026-07-21",
+"client": "Test Client A038",
+"clinician": null,
+"code": "90834",
+"fee": 130,
+"insured": false,
+"insPaid": 0,
+"insUnpaid": 0
+},
+{
+"date": "2026-07-21",
+"client": "Test Client A054",
+"clinician": null,
+"code": "90837",
+"fee": 150,
+"insured": true,
+"insPaid": 110,
+"insUnpaid": 0
+},
+{
+"date": "2026-07-21",
+"client": "Test Client A061",
+"clinician": null,
+"code": "90837",
+"fee": 150,
+"insured": false,
+"insPaid": 0,
+"insUnpaid": 0
+},
+{
+"date": "2026-07-21",
+"client": "Test Client A063",
+"clinician": null,
+"code": "90834",
+"fee": 130,
+"insured": false,
+"insPaid": 0,
+"insUnpaid": 0
+},
+{
+"date": "2026-07-21",
+"client": "Test Client A067",
+"clinician": null,
+"code": "90791",
+"fee": 175,
+"insured": false,
+"insPaid": 0,
+"insUnpaid": 0
+},
+{
+"date": "2026-07-22",
+"client": "Test Client A015",
+"clinician": null,
+"code": "90837",
+"fee": 150,
+"insured": false,
+"insPaid": 0,
+"insUnpaid": 0
+},
+{
+"date": "2026-07-22",
+"client": "Test Client A017",
+"clinician": null,
+"code": "90837",
+"fee": 150,
+"insured": true,
+"insPaid": 99,
+"insUnpaid": 0
+},
+{
+"date": "2026-07-22",
+"client": "Test Client A023",
+"clinician": null,
+"code": "90837",
+"fee": 150,
+"insured": false,
+"insPaid": 0,
+"insUnpaid": 0
+},
+{
+"date": "2026-07-22",
+"client": "Test Client A024",
+"clinician": null,
+"code": "90834",
+"fee": 130,
+"insured": false,
+"insPaid": 0,
+"insUnpaid": 0
+},
+{
+"date": "2026-07-22",
+"client": "Test Client A046",
+"clinician": null,
+"code": "90837",
+"fee": 150,
+"insured": true,
+"insPaid": 110,
+"insUnpaid": 0
+},
+{
+"date": "2026-07-23",
+"client": "Test Client A002",
+"clinician": null,
+"code": "90837",
+"fee": 150,
+"insured": false,
+"insPaid": 0,
+"insUnpaid": 0
+},
+{
+"date": "2026-07-23",
+"client": "Test Client A025",
+"clinician": null,
+"code": "90837",
+"fee": 150,
+"insured": true,
+"insPaid": 99,
+"insUnpaid": 0
+},
+{
+"date": "2026-07-23",
+"client": "Test Client A045",
+"clinician": null,
+"code": "90837",
+"fee": 150,
+"insured": true,
+"insPaid": 99,
+"insUnpaid": 0
+},
+{
+"date": "2026-07-23",
+"client": "Test Client A065",
+"clinician": null,
+"code": "90837",
+"fee": 150,
+"insured": false,
+"insPaid": 0,
+"insUnpaid": 0
+},
+{
+"date": "2026-07-24",
+"client": "Test Client A009",
+"clinician": null,
+"code": "90837",
+"fee": 150,
+"insured": false,
+"insPaid": 0,
+"insUnpaid": 0
+},
+{
+"date": "2026-07-24",
+"client": "Test Client A013",
+"clinician": null,
+"code": "90837",
+"fee": 150,
+"insured": true,
+"insPaid": 99,
+"insUnpaid": 0
+},
+{
+"date": "2026-07-24",
+"client": "Test Client A066",
+"clinician": null,
+"code": "90791",
+"fee": 175,
+"insured": false,
+"insPaid": 0,
+"insUnpaid": 0
+},
+{
+"date": "2026-07-27",
+"client": "Test Client A001",
+"clinician": null,
+"code": "90837",
+"fee": 150,
+"insured": true,
+"insPaid": 99,
+"insUnpaid": 0
+},
+{
+"date": "2026-07-27",
+"client": "Test Client A012",
+"clinician": null,
+"code": "90837",
+"fee": 150,
+"insured": false,
+"insPaid": 0,
+"insUnpaid": 0
+},
+{
+"date": "2026-07-27",
+"client": "Test Client A053",
+"clinician": null,
+"code": "90834",
+"fee": 130,
+"insured": true,
+"insPaid": 82,
+"insUnpaid": 0
+},
+{
+"date": "2026-07-27",
+"client": "Test Client A069",
+"clinician": null,
+"code": "90791",
+"fee": 175,
+"insured": false,
+"insPaid": 0,
+"insUnpaid": 0
+},
+{
+"date": "2026-07-28",
+"client": "Test Client A006",
+"clinician": null,
+"code": "90834",
+"fee": 130,
+"insured": true,
+"insPaid": 91,
+"insUnpaid": 0
+},
+{
+"date": "2026-07-28",
+"client": "Test Client A011",
+"clinician": null,
+"code": "90837",
+"fee": 150,
+"insured": true,
+"insPaid": 127,
+"insUnpaid": 0
+},
+{
+"date": "2026-07-28",
+"client": "Test Client A026",
+"clinician": null,
+"code": "90837",
+"fee": 150,
+"insured": true,
+"insPaid": 110,
+"insUnpaid": 0
+},
+{
+"date": "2026-07-28",
+"client": "Test Client A063",
+"clinician": null,
+"code": "90834",
+"fee": 130,
+"insured": false,
+"insPaid": 0,
+"insUnpaid": 0
+},
+{
+"date": "2026-07-28",
+"client": "Test Client A067",
+"clinician": null,
+"code": "90834",
+"fee": 130,
+"insured": false,
+"insPaid": 0,
+"insUnpaid": 0
+},
+{
+"date": "2026-07-29",
+"client": "Test Client A023",
+"clinician": null,
+"code": "90837",
+"fee": 150,
+"insured": false,
+"insPaid": 0,
+"insUnpaid": 0
+},
+{
+"date": "2026-07-29",
+"client": "Test Client A024",
+"clinician": null,
+"code": "90834",
+"fee": 130,
+"insured": false,
+"insPaid": 0,
+"insUnpaid": 0
+},
+{
+"date": "2026-07-29",
+"client": "Test Client A028",
+"clinician": null,
+"code": "90837",
+"fee": 150,
+"insured": true,
+"insPaid": 118,
+"insUnpaid": 0
+},
+{
+"date": "2026-07-29",
+"client": "Test Client A046",
+"clinician": null,
+"code": "90837",
+"fee": 150,
+"insured": true,
+"insPaid": 110,
+"insUnpaid": 0
+},
+{
+"date": "2026-07-29",
+"client": "Test Client A057",
+"clinician": null,
+"code": "90837",
+"fee": 150,
+"insured": false,
+"insPaid": 0,
+"insUnpaid": 0
+},
+{
+"date": "2026-07-29",
+"client": "Test Client A068",
+"clinician": null,
+"code": "90791",
+"fee": 175,
+"insured": false,
+"insPaid": 0,
+"insUnpaid": 0
+},
+{
+"date": "2026-07-30",
+"client": "Test Client A002",
+"clinician": null,
+"code": "90837",
+"fee": 150,
+"insured": false,
+"insPaid": 0,
+"insUnpaid": 0
+},
+{
+"date": "2026-07-30",
+"client": "Test Client A025",
+"clinician": null,
+"code": "90837",
+"fee": 150,
+"insured": true,
+"insPaid": 99,
+"insUnpaid": 0
+},
+{
+"date": "2026-07-30",
+"client": "Test Client A045",
+"clinician": null,
+"code": "90837",
+"fee": 150,
+"insured": true,
+"insPaid": 99,
+"insUnpaid": 0
+},
+{
+"date": "2026-07-30",
+"client": "Test Client A048",
+"clinician": null,
+"code": "90834",
+"fee": 130,
+"insured": false,
+"insPaid": 0,
+"insUnpaid": 0
+},
+{
+"date": "2026-07-30",
+"client": "Test Client A058",
+"clinician": null,
+"code": "90837",
+"fee": 150,
+"insured": false,
+"insPaid": 0,
+"insUnpaid": 0
+},
+{
+"date": "2026-07-30",
+"client": "Test Client A064",
+"clinician": null,
+"code": "90837",
+"fee": 150,
+"insured": false,
+"insPaid": 0,
+"insUnpaid": 0
+},
+{
+"date": "2026-07-30",
+"client": "Test Client A065",
+"clinician": null,
+"code": "90837",
+"fee": 150,
+"insured": false,
+"insPaid": 0,
+"insUnpaid": 0
+},
+{
+"date": "2026-07-31",
+"client": "Test Client A009",
+"clinician": null,
+"code": "90837",
+"fee": 150,
+"insured": false,
+"insPaid": 0,
+"insUnpaid": 0
+},
+{
+"date": "2026-07-31",
+"client": "Test Client A047",
+"clinician": null,
+"code": "90834",
+"fee": 130,
+"insured": false,
+"insPaid": 0,
+"insUnpaid": 0
+},
+{
+"date": "2026-07-31",
+"client": "Test Client A050",
+"clinician": null,
+"code": "90837",
+"fee": 150,
+"insured": true,
+"insPaid": 110,
+"insUnpaid": 0
+},
+{
+"date": "2026-07-31",
+"client": "Test Client A066",
+"clinician": null,
+"code": "90834",
+"fee": 130,
+"insured": false,
+"insPaid": 0,
+"insUnpaid": 0
+},
+{
+"date": "2026-08-03",
+"client": "Test Client A001",
+"clinician": null,
+"code": "90837",
+"fee": 150,
+"insured": true,
+"insPaid": 99,
+"insUnpaid": 0
+},
+{
+"date": "2026-08-03",
+"client": "Test Client A012",
+"clinician": null,
+"code": "90837",
+"fee": 150,
+"insured": false,
+"insPaid": 0,
+"insUnpaid": 0
+},
+{
+"date": "2026-08-03",
+"client": "Test Client A040",
+"clinician": null,
+"code": "90837",
+"fee": 150,
+"insured": false,
+"insPaid": 0,
+"insUnpaid": 0
+},
+{
+"date": "2026-08-03",
+"client": "Test Client A053",
+"clinician": null,
+"code": "90834",
+"fee": 130,
+"insured": true,
+"insPaid": 82,
+"insUnpaid": 0
+},
+{
+"date": "2026-08-03",
+"client": "Test Client A069",
+"clinician": null,
+"code": "90837",
+"fee": 150,
+"insured": false,
+"insPaid": 0,
+"insUnpaid": 0
+},
+{
+"date": "2026-08-04",
+"client": "Test Client A006",
+"clinician": null,
+"code": "90834",
+"fee": 130,
+"insured": true,
+"insPaid": 91,
+"insUnpaid": 0
+},
+{
+"date": "2026-08-04",
+"client": "Test Client A011",
+"clinician": null,
+"code": "90837",
+"fee": 150,
+"insured": true,
+"insPaid": 127,
+"insUnpaid": 0
+},
+{
+"date": "2026-08-04",
+"client": "Test Client A032",
+"clinician": null,
+"code": "90834",
+"fee": 130,
+"insured": false,
+"insPaid": 0,
+"insUnpaid": 0
+},
+{
+"date": "2026-08-04",
+"client": "Test Client A033",
+"clinician": null,
+"code": "90834",
+"fee": 130,
+"insured": false,
+"insPaid": 0,
+"insUnpaid": 0
+},
+{
+"date": "2026-08-04",
+"client": "Test Client A038",
+"clinician": null,
+"code": "90834",
+"fee": 130,
+"insured": false,
+"insPaid": 0,
+"insUnpaid": 0
+},
+{
+"date": "2026-08-04",
+"client": "Test Client A054",
+"clinician": null,
+"code": "90837",
+"fee": 150,
+"insured": true,
+"insPaid": 110,
+"insUnpaid": 0
+},
+{
+"date": "2026-08-04",
+"client": "Test Client A070",
+"clinician": null,
+"code": "90791",
+"fee": 175,
+"insured": true,
+"insPaid": 130,
+"insUnpaid": 0
+},
+{
+"date": "2026-08-05",
+"client": "Test Client A015",
+"clinician": null,
+"code": "90837",
+"fee": 150,
+"insured": false,
+"insPaid": 0,
+"insUnpaid": 0
+},
+{
+"date": "2026-08-05",
+"client": "Test Client A046",
+"clinician": null,
+"code": "90837",
+"fee": 150,
+"insured": true,
+"insPaid": 110,
+"insUnpaid": 0
+},
+{
+"date": "2026-08-05",
+"client": "Test Client A057",
+"clinician": null,
+"code": "90837",
+"fee": 150,
+"insured": false,
+"insPaid": 0,
+"insUnpaid": 0
+},
+{
+"date": "2026-08-05",
+"client": "Test Client A068",
+"clinician": null,
+"code": "90834",
+"fee": 130,
+"insured": false,
+"insPaid": 0,
+"insUnpaid": 0
+},
+{
+"date": "2026-08-06",
+"client": "Test Client A002",
+"clinician": null,
+"code": "90837",
+"fee": 150,
+"insured": false,
+"insPaid": 0,
+"insUnpaid": 0
+},
+{
+"date": "2026-08-06",
+"client": "Test Client A007",
+"clinician": null,
+"code": "90834",
+"fee": 130,
+"insured": false,
+"insPaid": 0,
+"insUnpaid": 0
+},
+{
+"date": "2026-08-06",
+"client": "Test Client A045",
+"clinician": null,
+"code": "90837",
+"fee": 150,
+"insured": true,
+"insPaid": 99,
+"insUnpaid": 0
+},
+{
+"date": "2026-08-06",
+"client": "Test Client A065",
+"clinician": null,
+"code": "90837",
+"fee": 150,
+"insured": false,
+"insPaid": 0,
+"insUnpaid": 0
+},
+{
+"date": "2026-08-10",
+"client": "Test Client A001",
+"clinician": null,
+"code": "90837",
+"fee": 150,
+"insured": true,
+"insPaid": 99,
+"insUnpaid": 0
+},
+{
+"date": "2026-08-10",
+"client": "Test Client A012",
+"clinician": null,
+"code": "90837",
+"fee": 150,
+"insured": false,
+"insPaid": 0,
+"insUnpaid": 0
+},
+{
+"date": "2026-08-10",
+"client": "Test Client A069",
+"clinician": null,
+"code": "90837",
+"fee": 150,
+"insured": false,
+"insPaid": 0,
+"insUnpaid": 0
+},
+{
+"date": "2026-08-11",
+"client": "Test Client A006",
+"clinician": null,
+"code": "90834",
+"fee": 130,
+"insured": true,
+"insPaid": 91,
+"insUnpaid": 0
+},
+{
+"date": "2026-08-11",
+"client": "Test Client A011",
+"clinician": null,
+"code": "90837",
+"fee": 150,
+"insured": true,
+"insPaid": 127,
+"insUnpaid": 0
+},
+{
+"date": "2026-08-11",
+"client": "Test Client A026",
+"clinician": null,
+"code": "90837",
+"fee": 150,
+"insured": true,
+"insPaid": 110,
+"insUnpaid": 0
+},
+{
+"date": "2026-08-11",
+"client": "Test Client A032",
+"clinician": null,
+"code": "90834",
+"fee": 130,
+"insured": false,
+"insPaid": 0,
+"insUnpaid": 0
+},
+{
+"date": "2026-08-11",
+"client": "Test Client A061",
+"clinician": null,
+"code": "90837",
+"fee": 150,
+"insured": false,
+"insPaid": 0,
+"insUnpaid": 0
+},
+{
+"date": "2026-08-11",
+"client": "Test Client A063",
+"clinician": null,
+"code": "90834",
+"fee": 130,
+"insured": false,
+"insPaid": 0,
+"insUnpaid": 0
+},
+{
+"date": "2026-08-12",
+"client": "Test Client A023",
+"clinician": null,
+"code": "90837",
+"fee": 150,
+"insured": false,
+"insPaid": 0,
+"insUnpaid": 0
+},
+{
+"date": "2026-08-12",
+"client": "Test Client A028",
+"clinician": null,
+"code": "90837",
+"fee": 150,
+"insured": true,
+"insPaid": 118,
+"insUnpaid": 0
+},
+{
+"date": "2026-08-12",
+"client": "Test Client A046",
+"clinician": null,
+"code": "90837",
+"fee": 150,
+"insured": true,
+"insPaid": 110,
+"insUnpaid": 0
+},
+{
+"date": "2026-08-12",
+"client": "Test Client A068",
+"clinician": null,
+"code": "90834",
+"fee": 130,
+"insured": false,
+"insPaid": 0,
+"insUnpaid": 0
+},
+{
+"date": "2026-08-13",
+"client": "Test Client A002",
+"clinician": null,
+"code": "90837",
+"fee": 150,
+"insured": false,
+"insPaid": 0,
+"insUnpaid": 0
+},
+{
+"date": "2026-08-13",
+"client": "Test Client A007",
+"clinician": null,
+"code": "90834",
+"fee": 130,
+"insured": false,
+"insPaid": 0,
+"insUnpaid": 0
+},
+{
+"date": "2026-08-13",
+"client": "Test Client A025",
+"clinician": null,
+"code": "90837",
+"fee": 150,
+"insured": true,
+"insPaid": 99,
+"insUnpaid": 0
+},
+{
+"date": "2026-08-13",
+"client": "Test Client A045",
+"clinician": null,
+"code": "90837",
+"fee": 150,
+"insured": true,
+"insPaid": 99,
+"insUnpaid": 0
+},
+{
+"date": "2026-08-13",
+"client": "Test Client A048",
+"clinician": null,
+"code": "90834",
+"fee": 130,
+"insured": false,
+"insPaid": 0,
+"insUnpaid": 0
+},
+{
+"date": "2026-08-13",
+"client": "Test Client A064",
+"clinician": null,
+"code": "90837",
+"fee": 150,
+"insured": false,
+"insPaid": 0,
+"insUnpaid": 0
+},
+{
+"date": "2026-08-13",
+"client": "Test Client A065",
+"clinician": null,
+"code": "90837",
+"fee": 150,
+"insured": false,
+"insPaid": 0,
+"insUnpaid": 0
+},
+{
+"date": "2026-08-14",
+"client": "Test Client A013",
+"clinician": null,
+"code": "90837",
+"fee": 150,
+"insured": true,
+"insPaid": 99,
+"insUnpaid": 0
+},
+{
+"date": "2026-08-14",
+"client": "Test Client A066",
+"clinician": null,
+"code": "90834",
+"fee": 130,
+"insured": false,
+"insPaid": 0,
+"insUnpaid": 0
+},
+{
+"date": "2026-08-17",
+"client": "Test Client A001",
+"clinician": null,
+"code": "90837",
+"fee": 150,
+"insured": true,
+"insPaid": 99,
+"insUnpaid": 0
+},
+{
+"date": "2026-08-17",
+"client": "Test Client A012",
+"clinician": null,
+"code": "90837",
+"fee": 150,
+"insured": false,
+"insPaid": 0,
+"insUnpaid": 0
+},
+{
+"date": "2026-08-17",
+"client": "Test Client A040",
+"clinician": null,
+"code": "90837",
+"fee": 150,
+"insured": false,
+"insPaid": 0,
+"insUnpaid": 0
+},
+{
+"date": "2026-08-17",
+"client": "Test Client A069",
+"clinician": null,
+"code": "90837",
+"fee": 150,
+"insured": false,
+"insPaid": 0,
+"insUnpaid": 0
+},
+{
+"date": "2026-08-18",
+"client": "Test Client A006",
+"clinician": null,
+"code": "90834",
+"fee": 130,
+"insured": true,
+"insPaid": 91,
+"insUnpaid": 0
+},
+{
+"date": "2026-08-18",
+"client": "Test Client A011",
+"clinician": null,
+"code": "90837",
+"fee": 150,
+"insured": true,
+"insPaid": 127,
+"insUnpaid": 0
+},
+{
+"date": "2026-08-18",
+"client": "Test Client A033",
+"clinician": null,
+"code": "90834",
+"fee": 130,
+"insured": false,
+"insPaid": 0,
+"insUnpaid": 0
+},
+{
+"date": "2026-08-18",
+"client": "Test Client A038",
+"clinician": null,
+"code": "90834",
+"fee": 130,
+"insured": false,
+"insPaid": 0,
+"insUnpaid": 0
+},
+{
+"date": "2026-08-18",
+"client": "Test Client A063",
+"clinician": null,
+"code": "90834",
+"fee": 130,
+"insured": false,
+"insPaid": 0,
+"insUnpaid": 0
+},
+{
+"date": "2026-08-18",
+"client": "Test Client A067",
+"clinician": null,
+"code": "90834",
+"fee": 130,
+"insured": false,
+"insPaid": 0,
+"insUnpaid": 0
+},
+{
+"date": "2026-08-18",
+"client": "Test Client A070",
+"clinician": null,
+"code": "90837",
+"fee": 150,
+"insured": true,
+"insPaid": 110,
+"insUnpaid": 0
+},
+{
+"date": "2026-08-19",
+"client": "Test Client A015",
+"clinician": null,
+"code": "90837",
+"fee": 150,
+"insured": false,
+"insPaid": 0,
+"insUnpaid": 0
+},
+{
+"date": "2026-08-19",
+"client": "Test Client A017",
+"clinician": null,
+"code": "90837",
+"fee": 150,
+"insured": true,
+"insPaid": 99,
+"insUnpaid": 0
+},
+{
+"date": "2026-08-19",
+"client": "Test Client A023",
+"clinician": null,
+"code": "90837",
+"fee": 150,
+"insured": false,
+"insPaid": 0,
+"insUnpaid": 0
+},
+{
+"date": "2026-08-19",
+"client": "Test Client A024",
+"clinician": null,
+"code": "90834",
+"fee": 130,
+"insured": false,
+"insPaid": 0,
+"insUnpaid": 0
+},
+{
+"date": "2026-08-19",
+"client": "Test Client A046",
+"clinician": null,
+"code": "90837",
+"fee": 150,
+"insured": true,
+"insPaid": 110,
+"insUnpaid": 0
+},
+{
+"date": "2026-08-19",
+"client": "Test Client A057",
+"clinician": null,
+"code": "90837",
+"fee": 150,
+"insured": false,
+"insPaid": 0,
+"insUnpaid": 0
+},
+{
+"date": "2026-08-19",
+"client": "Test Client A068",
+"clinician": null,
+"code": "90834",
+"fee": 130,
+"insured": false,
+"insPaid": 0,
+"insUnpaid": 0
+},
+{
+"date": "2026-08-20",
+"client": "Test Client A002",
+"clinician": null,
+"code": "90837",
+"fee": 150,
+"insured": false,
+"insPaid": 0,
+"insUnpaid": 0
+},
+{
+"date": "2026-08-20",
+"client": "Test Client A007",
+"clinician": null,
+"code": "90834",
+"fee": 130,
+"insured": false,
+"insPaid": 0,
+"insUnpaid": 0
+},
+{
+"date": "2026-08-20",
+"client": "Test Client A045",
+"clinician": null,
+"code": "90837",
+"fee": 150,
+"insured": true,
+"insPaid": 99,
+"insUnpaid": 0
+},
+{
+"date": "2026-08-20",
+"client": "Test Client A065",
+"clinician": null,
+"code": "90837",
+"fee": 150,
+"insured": false,
+"insPaid": 0,
+"insUnpaid": 0
+},
+{
+"date": "2026-08-21",
+"client": "Test Client A009",
+"clinician": null,
+"code": "90837",
+"fee": 150,
+"insured": false,
+"insPaid": 0,
+"insUnpaid": 0
+},
+{
+"date": "2026-08-21",
+"client": "Test Client A066",
+"clinician": null,
+"code": "90834",
+"fee": 130,
+"insured": false,
+"insPaid": 0,
+"insUnpaid": 0
+},
+{
+"date": "2026-08-21",
+"client": "Test Client A071",
+"clinician": null,
+"code": "90791",
+"fee": 175,
+"insured": false,
+"insPaid": 0,
+"insUnpaid": 0
+},
+{
+"date": "2026-08-24",
+"client": "Test Client A001",
+"clinician": null,
+"code": "90837",
+"fee": 150,
+"insured": true,
+"insPaid": 99,
+"insUnpaid": 0
+},
+{
+"date": "2026-08-24",
+"client": "Test Client A012",
+"clinician": null,
+"code": "90837",
+"fee": 150,
+"insured": false,
+"insPaid": 0,
+"insUnpaid": 0
+},
+{
+"date": "2026-08-24",
+"client": "Test Client A069",
+"clinician": null,
+"code": "90837",
+"fee": 150,
+"insured": false,
+"insPaid": 0,
+"insUnpaid": 0
+},
+{
+"date": "2026-08-25",
+"client": "Test Client A006",
+"clinician": null,
+"code": "90834",
+"fee": 130,
+"insured": true,
+"insPaid": 91,
+"insUnpaid": 0
+},
+{
+"date": "2026-08-25",
+"client": "Test Client A026",
+"clinician": null,
+"code": "90837",
+"fee": 150,
+"insured": true,
+"insPaid": 110,
+"insUnpaid": 0
+},
+{
+"date": "2026-08-25",
+"client": "Test Client A032",
+"clinician": null,
+"code": "90834",
+"fee": 130,
+"insured": false,
+"insPaid": 0,
+"insUnpaid": 0
+},
+{
+"date": "2026-08-25",
+"client": "Test Client A038",
+"clinician": null,
+"code": "90834",
+"fee": 130,
+"insured": false,
+"insPaid": 0,
+"insUnpaid": 0
+},
+{
+"date": "2026-08-25",
+"client": "Test Client A061",
+"clinician": null,
+"code": "90837",
+"fee": 150,
+"insured": false,
+"insPaid": 0,
+"insUnpaid": 0
+},
+{
+"date": "2026-08-25",
+"client": "Test Client A063",
+"clinician": null,
+"code": "90834",
+"fee": 130,
+"insured": false,
+"insPaid": 0,
+"insUnpaid": 0
+},
+{
+"date": "2026-08-25",
+"client": "Test Client A067",
+"clinician": null,
+"code": "90834",
+"fee": 130,
+"insured": false,
+"insPaid": 0,
+"insUnpaid": 0
+},
+{
+"date": "2026-08-26",
+"client": "Test Client A023",
+"clinician": null,
+"code": "90837",
+"fee": 150,
+"insured": false,
+"insPaid": 0,
+"insUnpaid": 0
+},
+{
+"date": "2026-08-26",
+"client": "Test Client A028",
+"clinician": null,
+"code": "90837",
+"fee": 150,
+"insured": true,
+"insPaid": 118,
+"insUnpaid": 0
+},
+{
+"date": "2026-08-26",
+"client": "Test Client A046",
+"clinician": null,
+"code": "90837",
+"fee": 150,
+"insured": true,
+"insPaid": 110,
+"insUnpaid": 0
+},
+{
+"date": "2026-08-26",
+"client": "Test Client A057",
+"clinician": null,
+"code": "90837",
+"fee": 150,
+"insured": false,
+"insPaid": 0,
+"insUnpaid": 0
+},
+{
+"date": "2026-08-27",
+"client": "Test Client A002",
+"clinician": null,
+"code": "90837",
+"fee": 150,
+"insured": false,
+"insPaid": 0,
+"insUnpaid": 0
+},
+{
+"date": "2026-08-27",
+"client": "Test Client A007",
+"clinician": null,
+"code": "90834",
+"fee": 130,
+"insured": false,
+"insPaid": 0,
+"insUnpaid": 0
+},
+{
+"date": "2026-08-27",
+"client": "Test Client A025",
+"clinician": null,
+"code": "90837",
+"fee": 150,
+"insured": true,
+"insPaid": 99,
+"insUnpaid": 0
+},
+{
+"date": "2026-08-27",
+"client": "Test Client A045",
+"clinician": null,
+"code": "90837",
+"fee": 150,
+"insured": true,
+"insPaid": 99,
+"insUnpaid": 0
+},
+{
+"date": "2026-08-27",
+"client": "Test Client A048",
+"clinician": null,
+"code": "90834",
+"fee": 130,
+"insured": false,
+"insPaid": 0,
+"insUnpaid": 0
+},
+{
+"date": "2026-08-27",
+"client": "Test Client A058",
+"clinician": null,
+"code": "90837",
+"fee": 150,
+"insured": false,
+"insPaid": 0,
+"insUnpaid": 0
+},
+{
+"date": "2026-08-27",
+"client": "Test Client A065",
+"clinician": null,
+"code": "90837",
+"fee": 150,
+"insured": false,
+"insPaid": 0,
+"insUnpaid": 0
+},
+{
+"date": "2026-08-28",
+"client": "Test Client A009",
+"clinician": null,
+"code": "90837",
+"fee": 150,
+"insured": false,
+"insPaid": 0,
+"insUnpaid": 0
+},
+{
+"date": "2026-08-28",
+"client": "Test Client A013",
+"clinician": null,
+"code": "90837",
+"fee": 150,
+"insured": true,
+"insPaid": 99,
+"insUnpaid": 0
+},
+{
+"date": "2026-08-28",
+"client": "Test Client A066",
+"clinician": null,
+"code": "90834",
+"fee": 130,
+"insured": false,
+"insPaid": 0,
+"insUnpaid": 0
+},
+{
+"date": "2026-08-28",
+"client": "Test Client A071",
+"clinician": null,
+"code": "90837",
+"fee": 150,
+"insured": false,
+"insPaid": 0,
+"insUnpaid": 0
+},
+{
+"date": "2026-08-31",
+"client": "Test Client A001",
+"clinician": null,
+"code": "90837",
+"fee": 150,
+"insured": true,
+"insPaid": 99,
+"insUnpaid": 0
+},
+{
+"date": "2026-08-31",
+"client": "Test Client A012",
+"clinician": null,
+"code": "90837",
+"fee": 150,
+"insured": false,
+"insPaid": 0,
+"insUnpaid": 0
+},
+{
+"date": "2026-08-31",
+"client": "Test Client A040",
+"clinician": null,
+"code": "90837",
+"fee": 150,
+"insured": false,
+"insPaid": 0,
+"insUnpaid": 0
+},
+{
+"date": "2026-08-31",
+"client": "Test Client A069",
+"clinician": null,
+"code": "90837",
+"fee": 150,
+"insured": false,
+"insPaid": 0,
+"insUnpaid": 0
+},
+{
+"date": "2026-09-01",
+"client": "Test Client A011",
+"clinician": null,
+"code": "90837",
+"fee": 150,
+"insured": true,
+"insPaid": 127,
+"insUnpaid": 0
+},
+{
+"date": "2026-09-01",
+"client": "Test Client A032",
+"clinician": null,
+"code": "90834",
+"fee": 130,
+"insured": false,
+"insPaid": 0,
+"insUnpaid": 0
+},
+{
+"date": "2026-09-01",
+"client": "Test Client A033",
+"clinician": null,
+"code": "90834",
+"fee": 130,
+"insured": false,
+"insPaid": 0,
+"insUnpaid": 0
+},
+{
+"date": "2026-09-01",
+"client": "Test Client A038",
+"clinician": null,
+"code": "90834",
+"fee": 130,
+"insured": false,
+"insPaid": 0,
+"insUnpaid": 0
+},
+{
+"date": "2026-09-01",
+"client": "Test Client A063",
+"clinician": null,
+"code": "90834",
+"fee": 130,
+"insured": false,
+"insPaid": 0,
+"insUnpaid": 0
+},
+{
+"date": "2026-09-01",
+"client": "Test Client A067",
+"clinician": null,
+"code": "90834",
+"fee": 130,
+"insured": false,
+"insPaid": 0,
+"insUnpaid": 0
+},
+{
+"date": "2026-09-02",
+"client": "Test Client A017",
+"clinician": null,
+"code": "90837",
+"fee": 150,
+"insured": true,
+"insPaid": 99,
+"insUnpaid": 0
+},
+{
+"date": "2026-09-02",
+"client": "Test Client A023",
+"clinician": null,
+"code": "90837",
+"fee": 150,
+"insured": false,
+"insPaid": 0,
+"insUnpaid": 0
+},
+{
+"date": "2026-09-02",
+"client": "Test Client A046",
+"clinician": null,
+"code": "90837",
+"fee": 150,
+"insured": true,
+"insPaid": 110,
+"insUnpaid": 0
+},
+{
+"date": "2026-09-02",
+"client": "Test Client A073",
+"clinician": null,
+"code": "90791",
+"fee": 175,
+"insured": true,
+"insPaid": 118,
+"insUnpaid": 0
+},
+{
+"date": "2026-09-03",
+"client": "Test Client A002",
+"clinician": null,
+"code": "90837",
+"fee": 150,
+"insured": false,
+"insPaid": 0,
+"insUnpaid": 0
+},
+{
+"date": "2026-09-03",
+"client": "Test Client A007",
+"clinician": null,
+"code": "90834",
+"fee": 130,
+"insured": false,
+"insPaid": 0,
+"insUnpaid": 0
+},
+{
+"date": "2026-09-03",
+"client": "Test Client A025",
+"clinician": null,
+"code": "90837",
+"fee": 150,
+"insured": true,
+"insPaid": 99,
+"insUnpaid": 0
+},
+{
+"date": "2026-09-03",
+"client": "Test Client A045",
+"clinician": null,
+"code": "90837",
+"fee": 150,
+"insured": true,
+"insPaid": 99,
+"insUnpaid": 0
+},
+{
+"date": "2026-09-04",
+"client": "Test Client A009",
+"clinician": null,
+"code": "90837",
+"fee": 150,
+"insured": false,
+"insPaid": 0,
+"insUnpaid": 0
+},
+{
+"date": "2026-09-04",
+"client": "Test Client A066",
+"clinician": null,
+"code": "90834",
+"fee": 130,
+"insured": false,
+"insPaid": 0,
+"insUnpaid": 0
+},
+{
+"date": "2026-09-07",
+"client": "Test Client A001",
+"clinician": null,
+"code": "90837",
+"fee": 150,
+"insured": true,
+"insPaid": 99,
+"insUnpaid": 0
+},
+{
+"date": "2026-09-07",
+"client": "Test Client A069",
+"clinician": null,
+"code": "90837",
+"fee": 150,
+"insured": false,
+"insPaid": 0,
+"insUnpaid": 0
+},
+{
+"date": "2026-09-07",
+"client": "Test Client A074",
+"clinician": null,
+"code": "90791",
+"fee": 175,
+"insured": false,
+"insPaid": 0,
+"insUnpaid": 0
+},
+{
+"date": "2026-09-08",
+"client": "Test Client A006",
+"clinician": null,
+"code": "90834",
+"fee": 130,
+"insured": true,
+"insPaid": 91,
+"insUnpaid": 0
+},
+{
+"date": "2026-09-08",
+"client": "Test Client A011",
+"clinician": null,
+"code": "90837",
+"fee": 150,
+"insured": true,
+"insPaid": 127,
+"insUnpaid": 0
+},
+{
+"date": "2026-09-08",
+"client": "Test Client A038",
+"clinician": null,
+"code": "90834",
+"fee": 130,
+"insured": false,
+"insPaid": 0,
+"insUnpaid": 0
+},
+{
+"date": "2026-09-08",
+"client": "Test Client A063",
+"clinician": null,
+"code": "90834",
+"fee": 130,
+"insured": false,
+"insPaid": 0,
+"insUnpaid": 0
+},
+{
+"date": "2026-09-09",
+"client": "Test Client A023",
+"clinician": null,
+"code": "90837",
+"fee": 150,
+"insured": false,
+"insPaid": 0,
+"insUnpaid": 0
+},
+{
+"date": "2026-09-09",
+"client": "Test Client A028",
+"clinician": null,
+"code": "90837",
+"fee": 150,
+"insured": true,
+"insPaid": 118,
+"insUnpaid": 0
+},
+{
+"date": "2026-09-09",
+"client": "Test Client A046",
+"clinician": null,
+"code": "90837",
+"fee": 150,
+"insured": true,
+"insPaid": 110,
+"insUnpaid": 0
+},
+{
+"date": "2026-09-09",
+"client": "Test Client A057",
+"clinician": null,
+"code": "90837",
+"fee": 150,
+"insured": false,
+"insPaid": 0,
+"insUnpaid": 0
+},
+{
+"date": "2026-09-09",
+"client": "Test Client A073",
+"clinician": null,
+"code": "90837",
+"fee": 150,
+"insured": true,
+"insPaid": 99,
+"insUnpaid": 0
+},
+{
+"date": "2026-09-10",
+"client": "Test Client A002",
+"clinician": null,
+"code": "90837",
+"fee": 150,
+"insured": false,
+"insPaid": 0,
+"insUnpaid": 0
+},
+{
+"date": "2026-09-10",
+"client": "Test Client A007",
+"clinician": null,
+"code": "90834",
+"fee": 130,
+"insured": false,
+"insPaid": 0,
+"insUnpaid": 0
+},
+{
+"date": "2026-09-10",
+"client": "Test Client A025",
+"clinician": null,
+"code": "90837",
+"fee": 150,
+"insured": true,
+"insPaid": 99,
+"insUnpaid": 0
+},
+{
+"date": "2026-09-10",
+"client": "Test Client A045",
+"clinician": null,
+"code": "90837",
+"fee": 150,
+"insured": true,
+"insPaid": 99,
+"insUnpaid": 0
+},
+{
+"date": "2026-09-10",
+"client": "Test Client A048",
+"clinician": null,
+"code": "90834",
+"fee": 130,
+"insured": false,
+"insPaid": 0,
+"insUnpaid": 0
+},
+{
+"date": "2026-09-11",
+"client": "Test Client A013",
+"clinician": null,
+"code": "90837",
+"fee": 150,
+"insured": true,
+"insPaid": 99,
+"insUnpaid": 0
+},
+{
+"date": "2026-09-11",
+"client": "Test Client A050",
+"clinician": null,
+"code": "90837",
+"fee": 150,
+"insured": true,
+"insPaid": 110,
+"insUnpaid": 0
+},
+{
+"date": "2026-09-11",
+"client": "Test Client A066",
+"clinician": null,
+"code": "90834",
+"fee": 130,
+"insured": false,
+"insPaid": 0,
+"insUnpaid": 0
+},
+{
+"date": "2026-09-11",
+"client": "Test Client A071",
+"clinician": null,
+"code": "90837",
+"fee": 150,
+"insured": false,
+"insPaid": 0,
+"insUnpaid": 0
+},
+{
+"date": "2026-09-14",
+"client": "Test Client A001",
+"clinician": null,
+"code": "90837",
+"fee": 150,
+"insured": true,
+"insPaid": 99,
+"insUnpaid": 0
+},
+{
+"date": "2026-09-14",
+"client": "Test Client A012",
+"clinician": null,
+"code": "90837",
+"fee": 150,
+"insured": false,
+"insPaid": 0,
+"insUnpaid": 0
+},
+{
+"date": "2026-09-14",
+"client": "Test Client A069",
+"clinician": null,
+"code": "90837",
+"fee": 150,
+"insured": false,
+"insPaid": 0,
+"insUnpaid": 0
+},
+{
+"date": "2026-09-14",
+"client": "Test Client A075",
+"clinician": null,
+"code": "90791",
+"fee": 175,
+"insured": false,
+"insPaid": 0,
+"insUnpaid": 0
+},
+{
+"date": "2026-09-14",
+"client": "Test Client A076",
+"clinician": null,
+"code": "90791",
+"fee": 175,
+"insured": false,
+"insPaid": 0,
+"insUnpaid": 0
+},
+{
+"date": "2026-09-15",
+"client": "Test Client A038",
+"clinician": null,
+"code": "90834",
+"fee": 130,
+"insured": false,
+"insPaid": 0,
+"insUnpaid": 0
+},
+{
+"date": "2026-09-15",
+"client": "Test Client A054",
+"clinician": null,
+"code": "90837",
+"fee": 150,
+"insured": true,
+"insPaid": 110,
+"insUnpaid": 0
+},
+{
+"date": "2026-09-15",
+"client": "Test Client A063",
+"clinician": null,
+"code": "90834",
+"fee": 130,
+"insured": false,
+"insPaid": 0,
+"insUnpaid": 0
+},
+{
+"date": "2026-09-15",
+"client": "Test Client A067",
+"clinician": null,
+"code": "90834",
+"fee": 130,
+"insured": false,
+"insPaid": 0,
+"insUnpaid": 0
+},
+{
+"date": "2026-09-16",
+"client": "Test Client A017",
+"clinician": null,
+"code": "90837",
+"fee": 150,
+"insured": true,
+"insPaid": 99,
+"insUnpaid": 0
+},
+{
+"date": "2026-09-16",
+"client": "Test Client A023",
+"clinician": null,
+"code": "90837",
+"fee": 150,
+"insured": false,
+"insPaid": 0,
+"insUnpaid": 0
+},
+{
+"date": "2026-09-16",
+"client": "Test Client A046",
+"clinician": null,
+"code": "90837",
+"fee": 150,
+"insured": true,
+"insPaid": 110,
+"insUnpaid": 0
+},
+{
+"date": "2026-09-16",
+"client": "Test Client A073",
+"clinician": null,
+"code": "90837",
+"fee": 150,
+"insured": true,
+"insPaid": 99,
+"insUnpaid": 0
+},
+{
+"date": "2026-09-17",
+"client": "Test Client A002",
+"clinician": null,
+"code": "90837",
+"fee": 150,
+"insured": false,
+"insPaid": 0,
+"insUnpaid": 0
+},
+{
+"date": "2026-09-17",
+"client": "Test Client A007",
+"clinician": null,
+"code": "90834",
+"fee": 130,
+"insured": false,
+"insPaid": 0,
+"insUnpaid": 0
+},
+{
+"date": "2026-09-17",
+"client": "Test Client A025",
+"clinician": null,
+"code": "90837",
+"fee": 150,
+"insured": true,
+"insPaid": 99,
+"insUnpaid": 0
+},
+{
+"date": "2026-09-17",
+"client": "Test Client A045",
+"clinician": null,
+"code": "90837",
+"fee": 150,
+"insured": true,
+"insPaid": 99,
+"insUnpaid": 0
+},
+{
+"date": "2026-09-18",
+"client": "Test Client A013",
+"clinician": null,
+"code": "90837",
+"fee": 150,
+"insured": true,
+"insPaid": 99,
+"insUnpaid": 0
+},
+{
+"date": "2026-09-18",
+"client": "Test Client A071",
+"clinician": null,
+"code": "90837",
+"fee": 150,
+"insured": false,
+"insPaid": 0,
+"insUnpaid": 0
+},
+{
+"date": "2026-09-21",
+"client": "Test Client A001",
+"clinician": null,
+"code": "90837",
+"fee": 150,
+"insured": true,
+"insPaid": 99,
+"insUnpaid": 0
+},
+{
+"date": "2026-09-21",
+"client": "Test Client A012",
+"clinician": null,
+"code": "90837",
+"fee": 150,
+"insured": false,
+"insPaid": 0,
+"insUnpaid": 0
+},
+{
+"date": "2026-09-21",
+"client": "Test Client A069",
+"clinician": null,
+"code": "90837",
+"fee": 150,
+"insured": false,
+"insPaid": 0,
+"insUnpaid": 0
+},
+{
+"date": "2026-09-21",
+"client": "Test Client A075",
+"clinician": null,
+"code": "90834",
+"fee": 130,
+"insured": false,
+"insPaid": 0,
+"insUnpaid": 0
+},
+{
+"date": "2026-09-21",
+"client": "Test Client A076",
+"clinician": null,
+"code": "90837",
+"fee": 150,
+"insured": false,
+"insPaid": 0,
+"insUnpaid": 0
+},
+{
+"date": "2026-09-22",
+"client": "Test Client A011",
+"clinician": null,
+"code": "90837",
+"fee": 150,
+"insured": true,
+"insPaid": 127,
+"insUnpaid": 0
+},
+{
+"date": "2026-09-22",
+"client": "Test Client A038",
+"clinician": null,
+"code": "90834",
+"fee": 130,
+"insured": false,
+"insPaid": 0,
+"insUnpaid": 0
+},
+{
+"date": "2026-09-23",
+"client": "Test Client A073",
+"clinician": null,
+"code": "90837",
+"fee": 150,
+"insured": true,
+"insPaid": 99,
+"insUnpaid": 0
+},
+{
+"date": "2026-09-24",
+"client": "Test Client A002",
+"clinician": null,
+"code": "90837",
+"fee": 150,
+"insured": false,
+"insPaid": 0,
+"insUnpaid": 0
+},
+{
+"date": "2026-09-24",
+"client": "Test Client A007",
+"clinician": null,
+"code": "90834",
+"fee": 130,
+"insured": false,
+"insPaid": 0,
+"insUnpaid": 0
+},
+{
+"date": "2026-09-24",
+"client": "Test Client A045",
+"clinician": null,
+"code": "90837",
+"fee": 150,
+"insured": true,
+"insPaid": 99,
+"insUnpaid": 0
+},
+{
+"date": "2026-09-24",
+"client": "Test Client A048",
+"clinician": null,
+"code": "90834",
+"fee": 130,
+"insured": false,
+"insPaid": 0,
+"insUnpaid": 0
+},
+{
+"date": "2026-09-24",
+"client": "Test Client A058",
+"clinician": null,
+"code": "90837",
+"fee": 150,
+"insured": false,
+"insPaid": 0,
+"insUnpaid": 0
+},
+{
+"date": "2026-09-24",
+"client": "Test Client A072",
+"clinician": null,
+"code": "90791",
+"fee": 175,
+"insured": true,
+"insPaid": 140,
+"insUnpaid": 0
+},
+{
+"date": "2026-09-25",
+"client": "Test Client A009",
+"clinician": null,
+"code": "90837",
+"fee": 150,
+"insured": false,
+"insPaid": 0,
+"insUnpaid": 0
+},
+{
+"date": "2026-09-25",
+"client": "Test Client A013",
+"clinician": null,
+"code": "90837",
+"fee": 150,
+"insured": true,
+"insPaid": 99,
+"insUnpaid": 0
+},
+{
+"date": "2026-09-25",
+"client": "Test Client A050",
+"clinician": null,
+"code": "90837",
+"fee": 150,
+"insured": true,
+"insPaid": 110,
+"insUnpaid": 0
+},
+{
+"date": "2026-09-25",
+"client": "Test Client A071",
+"clinician": null,
+"code": "90837",
+"fee": 150,
+"insured": false,
+"insPaid": 0,
+"insUnpaid": 0
+},
+{
+"date": "2026-09-28",
+"client": "Test Client A012",
+"clinician": null,
+"code": "90837",
+"fee": 150,
+"insured": false,
+"insPaid": 0,
+"insUnpaid": 0
+},
+{
+"date": "2026-09-28",
+"client": "Test Client A040",
+"clinician": null,
+"code": "90837",
+"fee": 150,
+"insured": false,
+"insPaid": 0,
+"insUnpaid": 0
+},
+{
+"date": "2026-09-28",
+"client": "Test Client A069",
+"clinician": null,
+"code": "90837",
+"fee": 150,
+"insured": false,
+"insPaid": 0,
+"insUnpaid": 0
+},
+{
+"date": "2026-09-28",
+"client": "Test Client A075",
+"clinician": null,
+"code": "90834",
+"fee": 130,
+"insured": false,
+"insPaid": 0,
+"insUnpaid": 0
+},
+{
+"date": "2026-09-28",
+"client": "Test Client A076",
+"clinician": null,
+"code": "90837",
+"fee": 150,
+"insured": false,
+"insPaid": 0,
+"insUnpaid": 0
+},
+{
+"date": "2026-09-29",
+"client": "Test Client A011",
+"clinician": null,
+"code": "90837",
+"fee": 150,
+"insured": true,
+"insPaid": 127,
+"insUnpaid": 0
+},
+{
+"date": "2026-09-29",
+"client": "Test Client A033",
+"clinician": null,
+"code": "90834",
+"fee": 130,
+"insured": false,
+"insPaid": 0,
+"insUnpaid": 0
+},
+{
+"date": "2026-09-29",
+"client": "Test Client A038",
+"clinician": null,
+"code": "90834",
+"fee": 130,
+"insured": false,
+"insPaid": 0,
+"insUnpaid": 0
+},
+{
+"date": "2026-09-29",
+"client": "Test Client A054",
+"clinician": null,
+"code": "90837",
+"fee": 150,
+"insured": true,
+"insPaid": 110,
+"insUnpaid": 0
+},
+{
+"date": "2026-09-29",
+"client": "Test Client A063",
+"clinician": null,
+"code": "90834",
+"fee": 130,
+"insured": false,
+"insPaid": 0,
+"insUnpaid": 0
+},
+{
+"date": "2026-09-29",
+"client": "Test Client A067",
+"clinician": null,
+"code": "90834",
+"fee": 130,
+"insured": false,
+"insPaid": 0,
+"insUnpaid": 0
+},
+{
+"date": "2026-09-30",
+"client": "Test Client A017",
+"clinician": null,
+"code": "90837",
+"fee": 150,
+"insured": true,
+"insPaid": 99,
+"insUnpaid": 0
+},
+{
+"date": "2026-09-30",
+"client": "Test Client A023",
+"clinician": null,
+"code": "90837",
+"fee": 150,
+"insured": false,
+"insPaid": 0,
+"insUnpaid": 0
+},
+{
+"date": "2026-09-30",
+"client": "Test Client A073",
+"clinician": null,
+"code": "90837",
+"fee": 150,
+"insured": true,
+"insPaid": 99,
+"insUnpaid": 0
+},
+{
+"date": "2026-10-01",
+"client": "Test Client A007",
+"clinician": null,
+"code": "90834",
+"fee": 130,
+"insured": false,
+"insPaid": 0,
+"insUnpaid": 0
+},
+{
+"date": "2026-10-01",
+"client": "Test Client A025",
+"clinician": null,
+"code": "90837",
+"fee": 150,
+"insured": true,
+"insPaid": 99,
+"insUnpaid": 0
+},
+{
+"date": "2026-10-01",
+"client": "Test Client A045",
+"clinician": null,
+"code": "90837",
+"fee": 150,
+"insured": true,
+"insPaid": 99,
+"insUnpaid": 0
+},
+{
+"date": "2026-10-01",
+"client": "Test Client A078",
+"clinician": null,
+"code": "90791",
+"fee": 175,
+"insured": true,
+"insPaid": 130,
+"insUnpaid": 0
+},
+{
+"date": "2026-10-02",
+"client": "Test Client A009",
+"clinician": null,
+"code": "90837",
+"fee": 150,
+"insured": false,
+"insPaid": 0,
+"insUnpaid": 0
+},
+{
+"date": "2026-10-02",
+"client": "Test Client A013",
+"clinician": null,
+"code": "90837",
+"fee": 150,
+"insured": true,
+"insPaid": 99,
+"insUnpaid": 0
+},
+{
+"date": "2026-10-05",
+"client": "Test Client A012",
+"clinician": null,
+"code": "90837",
+"fee": 150,
+"insured": false,
+"insPaid": 0,
+"insUnpaid": 0
+},
+{
+"date": "2026-10-05",
+"client": "Test Client A075",
+"clinician": null,
+"code": "90834",
+"fee": 130,
+"insured": false,
+"insPaid": 0,
+"insUnpaid": 0
+},
+{
+"date": "2026-10-05",
+"client": "Test Client A076",
+"clinician": null,
+"code": "90837",
+"fee": 150,
+"insured": false,
+"insPaid": 0,
+"insUnpaid": 0
+},
+{
+"date": "2026-10-06",
+"client": "Test Client A011",
+"clinician": null,
+"code": "90837",
+"fee": 150,
+"insured": true,
+"insPaid": 127,
+"insUnpaid": 0
+},
+{
+"date": "2026-10-06",
+"client": "Test Client A038",
+"clinician": null,
+"code": "90834",
+"fee": 130,
+"insured": false,
+"insPaid": 0,
+"insUnpaid": 0
+},
+{
+"date": "2026-10-06",
+"client": "Test Client A063",
+"clinician": null,
+"code": "90834",
+"fee": 130,
+"insured": false,
+"insPaid": 0,
+"insUnpaid": 0
+},
+{
+"date": "2026-10-06",
+"client": "Test Client A067",
+"clinician": null,
+"code": "90834",
+"fee": 130,
+"insured": false,
+"insPaid": 0,
+"insUnpaid": 0
+},
+{
+"date": "2026-10-07",
+"client": "Test Client A028",
+"clinician": null,
+"code": "90837",
+"fee": 150,
+"insured": true,
+"insPaid": 118,
+"insUnpaid": 0
+},
+{
+"date": "2026-10-07",
+"client": "Test Client A073",
+"clinician": null,
+"code": "90837",
+"fee": 150,
+"insured": true,
+"insPaid": 99,
+"insUnpaid": 0
+},
+{
+"date": "2026-10-08",
+"client": "Test Client A002",
+"clinician": null,
+"code": "90837",
+"fee": 150,
+"insured": false,
+"insPaid": 0,
+"insUnpaid": 0
+},
+{
+"date": "2026-10-08",
+"client": "Test Client A007",
+"clinician": null,
+"code": "90834",
+"fee": 130,
+"insured": false,
+"insPaid": 0,
+"insUnpaid": 0
+},
+{
+"date": "2026-10-08",
+"client": "Test Client A025",
+"clinician": null,
+"code": "90837",
+"fee": 150,
+"insured": true,
+"insPaid": 99,
+"insUnpaid": 0
+},
+{
+"date": "2026-10-08",
+"client": "Test Client A045",
+"clinician": null,
+"code": "90837",
+"fee": 150,
+"insured": true,
+"insPaid": 99,
+"insUnpaid": 0
+},
+{
+"date": "2026-10-08",
+"client": "Test Client A058",
+"clinician": null,
+"code": "90837",
+"fee": 150,
+"insured": false,
+"insPaid": 0,
+"insUnpaid": 0
+},
+{
+"date": "2026-10-08",
+"client": "Test Client A072",
+"clinician": null,
+"code": "90837",
+"fee": 150,
+"insured": true,
+"insPaid": 118,
+"insUnpaid": 0
+},
+{
+"date": "2026-10-08",
+"client": "Test Client A077",
+"clinician": null,
+"code": "90791",
+"fee": 175,
+"insured": false,
+"insPaid": 0,
+"insUnpaid": 0
+},
+{
+"date": "2026-10-09",
+"client": "Test Client A009",
+"clinician": null,
+"code": "90837",
+"fee": 150,
+"insured": false,
+"insPaid": 0,
+"insUnpaid": 0
+},
+{
+"date": "2026-10-09",
+"client": "Test Client A013",
+"clinician": null,
+"code": "90837",
+"fee": 150,
+"insured": true,
+"insPaid": 99,
+"insUnpaid": 0
+},
+{
+"date": "2026-10-09",
+"client": "Test Client A071",
+"clinician": null,
+"code": "90837",
+"fee": 150,
+"insured": false,
+"insPaid": 0,
+"insUnpaid": 0
+},
+{
+"date": "2026-10-12",
+"client": "Test Client A012",
+"clinician": null,
+"code": "90837",
+"fee": 150,
+"insured": false,
+"insPaid": 0,
+"insUnpaid": 0
+},
+{
+"date": "2026-10-12",
+"client": "Test Client A040",
+"clinician": null,
+"code": "90837",
+"fee": 150,
+"insured": false,
+"insPaid": 0,
+"insUnpaid": 0
+},
+{
+"date": "2026-10-12",
+"client": "Test Client A075",
+"clinician": null,
+"code": "90834",
+"fee": 130,
+"insured": false,
+"insPaid": 0,
+"insUnpaid": 0
+},
+{
+"date": "2026-10-12",
+"client": "Test Client A076",
+"clinician": null,
+"code": "90837",
+"fee": 150,
+"insured": false,
+"insPaid": 0,
+"insUnpaid": 0
+},
+{
+"date": "2026-10-13",
+"client": "Test Client A011",
+"clinician": null,
+"code": "90837",
+"fee": 150,
+"insured": true,
+"insPaid": 127,
+"insUnpaid": 0
+},
+{
+"date": "2026-10-13",
+"client": "Test Client A033",
+"clinician": null,
+"code": "90834",
+"fee": 130,
+"insured": false,
+"insPaid": 0,
+"insUnpaid": 0
+},
+{
+"date": "2026-10-13",
+"client": "Test Client A054",
+"clinician": null,
+"code": "90837",
+"fee": 150,
+"insured": true,
+"insPaid": 110,
+"insUnpaid": 0
+},
+{
+"date": "2026-10-13",
+"client": "Test Client A063",
+"clinician": null,
+"code": "90834",
+"fee": 130,
+"insured": false,
+"insPaid": 0,
+"insUnpaid": 0
+},
+{
+"date": "2026-10-13",
+"client": "Test Client A067",
+"clinician": null,
+"code": "90834",
+"fee": 130,
+"insured": false,
+"insPaid": 0,
+"insUnpaid": 0
+},
+{
+"date": "2026-10-14",
+"client": "Test Client A073",
+"clinician": null,
+"code": "90837",
+"fee": 150,
+"insured": true,
+"insPaid": 99,
+"insUnpaid": 0
+},
+{
+"date": "2026-10-15",
+"client": "Test Client A002",
+"clinician": null,
+"code": "90837",
+"fee": 150,
+"insured": false,
+"insPaid": 0,
+"insUnpaid": 0
+},
+{
+"date": "2026-10-15",
+"client": "Test Client A025",
+"clinician": null,
+"code": "90837",
+"fee": 150,
+"insured": true,
+"insPaid": 99,
+"insUnpaid": 0
+},
+{
+"date": "2026-10-15",
+"client": "Test Client A045",
+"clinician": null,
+"code": "90837",
+"fee": 150,
+"insured": true,
+"insPaid": 99,
+"insUnpaid": 0
+},
+{
+"date": "2026-10-15",
+"client": "Test Client A078",
+"clinician": null,
+"code": "90837",
+"fee": 150,
+"insured": true,
+"insPaid": 110,
+"insUnpaid": 0
+},
+{
+"date": "2026-10-16",
+"client": "Test Client A009",
+"clinician": null,
+"code": "90837",
+"fee": 150,
+"insured": false,
+"insPaid": 0,
+"insUnpaid": 0
+},
+{
+"date": "2026-10-16",
+"client": "Test Client A013",
+"clinician": null,
+"code": "90837",
+"fee": 150,
+"insured": true,
+"insPaid": 99,
+"insUnpaid": 0
+},
+{
+"date": "2026-10-16",
+"client": "Test Client A071",
+"clinician": null,
+"code": "90837",
+"fee": 150,
+"insured": false,
+"insPaid": 0,
+"insUnpaid": 0
+},
+{
+"date": "2026-10-19",
+"client": "Test Client A012",
+"clinician": null,
+"code": "90837",
+"fee": 150,
+"insured": false,
+"insPaid": 0,
+"insUnpaid": 0
+},
+{
+"date": "2026-10-19",
+"client": "Test Client A075",
+"clinician": null,
+"code": "90834",
+"fee": 130,
+"insured": false,
+"insPaid": 0,
+"insUnpaid": 0
+},
+{
+"date": "2026-10-19",
+"client": "Test Client A076",
+"clinician": null,
+"code": "90837",
+"fee": 150,
+"insured": false,
+"insPaid": 0,
+"insUnpaid": 0
+},
+{
+"date": "2026-10-20",
+"client": "Test Client A011",
+"clinician": null,
+"code": "90837",
+"fee": 150,
+"insured": true,
+"insPaid": 127,
+"insUnpaid": 0
+},
+{
+"date": "2026-10-20",
+"client": "Test Client A026",
+"clinician": null,
+"code": "90837",
+"fee": 150,
+"insured": true,
+"insPaid": 110,
+"insUnpaid": 0
+},
+{
+"date": "2026-10-21",
+"client": "Test Client A028",
+"clinician": null,
+"code": "90837",
+"fee": 150,
+"insured": true,
+"insPaid": 118,
+"insUnpaid": 0
+},
+{
+"date": "2026-10-21",
+"client": "Test Client A073",
+"clinician": null,
+"code": "90837",
+"fee": 150,
+"insured": true,
+"insPaid": 99,
+"insUnpaid": 0
+},
+{
+"date": "2026-10-22",
+"client": "Test Client A002",
+"clinician": null,
+"code": "90837",
+"fee": 150,
+"insured": false,
+"insPaid": 0,
+"insUnpaid": 0
+},
+{
+"date": "2026-10-22",
+"client": "Test Client A007",
+"clinician": null,
+"code": "90834",
+"fee": 130,
+"insured": false,
+"insPaid": 0,
+"insUnpaid": 0
+},
+{
+"date": "2026-10-22",
+"client": "Test Client A045",
+"clinician": null,
+"code": "90837",
+"fee": 150,
+"insured": true,
+"insPaid": 99,
+"insUnpaid": 0
+},
+{
+"date": "2026-10-22",
+"client": "Test Client A048",
+"clinician": null,
+"code": "90834",
+"fee": 130,
+"insured": false,
+"insPaid": 0,
+"insUnpaid": 0
+},
+{
+"date": "2026-10-22",
+"client": "Test Client A058",
+"clinician": null,
+"code": "90837",
+"fee": 150,
+"insured": false,
+"insPaid": 0,
+"insUnpaid": 0
+},
+{
+"date": "2026-10-23",
+"client": "Test Client A009",
+"clinician": null,
+"code": "90837",
+"fee": 150,
+"insured": false,
+"insPaid": 0,
+"insUnpaid": 0
+},
+{
+"date": "2026-10-23",
+"client": "Test Client A013",
+"clinician": null,
+"code": "90837",
+"fee": 150,
+"insured": true,
+"insPaid": 99,
+"insUnpaid": 0
+},
+{
+"date": "2026-10-23",
+"client": "Test Client A071",
+"clinician": null,
+"code": "90837",
+"fee": 150,
+"insured": false,
+"insPaid": 0,
+"insUnpaid": 0
+},
+{
+"date": "2026-10-23",
+"client": "Test Client A079",
+"clinician": null,
+"code": "90791",
+"fee": 175,
+"insured": false,
+"insPaid": 0,
+"insUnpaid": 0
+},
+{
+"date": "2026-10-26",
+"client": "Test Client A012",
+"clinician": null,
+"code": "90837",
+"fee": 150,
+"insured": false,
+"insPaid": 0,
+"insUnpaid": 0
+},
+{
+"date": "2026-10-26",
+"client": "Test Client A040",
+"clinician": null,
+"code": "90837",
+"fee": 150,
+"insured": false,
+"insPaid": 0,
+"insUnpaid": 0
+},
+{
+"date": "2026-10-26",
+"client": "Test Client A075",
+"clinician": null,
+"code": "90834",
+"fee": 130,
+"insured": false,
+"insPaid": 0,
+"insUnpaid": 0
+},
+{
+"date": "2026-10-27",
+"client": "Test Client A038",
+"clinician": null,
+"code": "90834",
+"fee": 130,
+"insured": false,
+"insPaid": 0,
+"insUnpaid": 0
+},
+{
+"date": "2026-10-27",
+"client": "Test Client A054",
+"clinician": null,
+"code": "90837",
+"fee": 150,
+"insured": true,
+"insPaid": 110,
+"insUnpaid": 0
+},
+{
+"date": "2026-10-27",
+"client": "Test Client A067",
+"clinician": null,
+"code": "90834",
+"fee": 130,
+"insured": false,
+"insPaid": 0,
+"insUnpaid": 0
+},
+{
+"date": "2026-10-28",
+"client": "Test Client A017",
+"clinician": null,
+"code": "90837",
+"fee": 150,
+"insured": true,
+"insPaid": 99,
+"insUnpaid": 0
+},
+{
+"date": "2026-10-28",
+"client": "Test Client A073",
+"clinician": null,
+"code": "90837",
+"fee": 150,
+"insured": true,
+"insPaid": 99,
+"insUnpaid": 0
+},
+{
+"date": "2026-10-29",
+"client": "Test Client A007",
+"clinician": null,
+"code": "90834",
+"fee": 130,
+"insured": false,
+"insPaid": 0,
+"insUnpaid": 0
+},
+{
+"date": "2026-10-29",
+"client": "Test Client A025",
+"clinician": null,
+"code": "90837",
+"fee": 150,
+"insured": true,
+"insPaid": 99,
+"insUnpaid": 0
+},
+{
+"date": "2026-10-29",
+"client": "Test Client A045",
+"clinician": null,
+"code": "90837",
+"fee": 150,
+"insured": true,
+"insPaid": 99,
+"insUnpaid": 0
+},
+{
+"date": "2026-10-29",
+"client": "Test Client A078",
+"clinician": null,
+"code": "90837",
+"fee": 150,
+"insured": true,
+"insPaid": 110,
+"insUnpaid": 0
+},
+{
+"date": "2026-10-30",
+"client": "Test Client A009",
+"clinician": null,
+"code": "90837",
+"fee": 150,
+"insured": false,
+"insPaid": 0,
+"insUnpaid": 0
+},
+{
+"date": "2026-10-30",
+"client": "Test Client A071",
+"clinician": null,
+"code": "90837",
+"fee": 150,
+"insured": false,
+"insPaid": 0,
+"insUnpaid": 0
+},
+{
+"date": "2026-10-30",
+"client": "Test Client A079",
+"clinician": null,
+"code": "90837",
+"fee": 150,
+"insured": false,
+"insPaid": 0,
+"insUnpaid": 0
+},
+{
+"date": "2026-11-02",
+"client": "Test Client A075",
+"clinician": null,
+"code": "90834",
+"fee": 130,
+"insured": false,
+"insPaid": 0,
+"insUnpaid": 0
+},
+{
+"date": "2026-11-02",
+"client": "Test Client A076",
+"clinician": null,
+"code": "90837",
+"fee": 150,
+"insured": false,
+"insPaid": 0,
+"insUnpaid": 0
+},
+{
+"date": "2026-11-03",
+"client": "Test Client A011",
+"clinician": null,
+"code": "90837",
+"fee": 150,
+"insured": true,
+"insPaid": 127,
+"insUnpaid": 0
+},
+{
+"date": "2026-11-03",
+"client": "Test Client A026",
+"clinician": null,
+"code": "90837",
+"fee": 150,
+"insured": true,
+"insPaid": 110,
+"insUnpaid": 0
+},
+{
+"date": "2026-11-03",
+"client": "Test Client A038",
+"clinician": null,
+"code": "90834",
+"fee": 130,
+"insured": false,
+"insPaid": 0,
+"insUnpaid": 0
+},
+{
+"date": "2026-11-03",
+"client": "Test Client A063",
+"clinician": null,
+"code": "90834",
+"fee": 130,
+"insured": false,
+"insPaid": 0,
+"insUnpaid": 0
+},
+{
+"date": "2026-11-03",
+"client": "Test Client A067",
+"clinician": null,
+"code": "90834",
+"fee": 130,
+"insured": false,
+"insPaid": 0,
+"insUnpaid": 0
+},
+{
+"date": "2026-11-04",
+"client": "Test Client A073",
+"clinician": null,
+"code": "90837",
+"fee": 150,
+"insured": true,
+"insPaid": 99,
+"insUnpaid": 0
+},
+{
+"date": "2026-11-05",
+"client": "Test Client A002",
+"clinician": null,
+"code": "90837",
+"fee": 150,
+"insured": false,
+"insPaid": 0,
+"insUnpaid": 0
+},
+{
+"date": "2026-11-05",
+"client": "Test Client A045",
+"clinician": null,
+"code": "90837",
+"fee": 150,
+"insured": true,
+"insPaid": 99,
+"insUnpaid": 0
+},
+{
+"date": "2026-11-05",
+"client": "Test Client A048",
+"clinician": null,
+"code": "90834",
+"fee": 130,
+"insured": false,
+"insPaid": 0,
+"insUnpaid": 0
+},
+{
+"date": "2026-11-05",
+"client": "Test Client A058",
+"clinician": null,
+"code": "90837",
+"fee": 150,
+"insured": false,
+"insPaid": 0,
+"insUnpaid": 0
+},
+{
+"date": "2026-11-05",
+"client": "Test Client A072",
+"clinician": null,
+"code": "90837",
+"fee": 150,
+"insured": true,
+"insPaid": 118,
+"insUnpaid": 0
+},
+{
+"date": "2026-11-06",
+"client": "Test Client A013",
+"clinician": null,
+"code": "90837",
+"fee": 150,
+"insured": true,
+"insPaid": 99,
+"insUnpaid": 0
+},
+{
+"date": "2026-11-06",
+"client": "Test Client A071",
+"clinician": null,
+"code": "90837",
+"fee": 150,
+"insured": false,
+"insPaid": 0,
+"insUnpaid": 0
+},
+{
+"date": "2026-11-09",
+"client": "Test Client A012",
+"clinician": null,
+"code": "90837",
+"fee": 150,
+"insured": false,
+"insPaid": 0,
+"insUnpaid": 0
+},
+{
+"date": "2026-11-09",
+"client": "Test Client A075",
+"clinician": null,
+"code": "90834",
+"fee": 130,
+"insured": false,
+"insPaid": 0,
+"insUnpaid": 0
+},
+{
+"date": "2026-11-10",
+"client": "Test Client A011",
+"clinician": null,
+"code": "90837",
+"fee": 150,
+"insured": true,
+"insPaid": 0,
+"insUnpaid": 127
+},
+{
+"date": "2026-11-10",
+"client": "Test Client A033",
+"clinician": null,
+"code": "90834",
+"fee": 130,
+"insured": false,
+"insPaid": 0,
+"insUnpaid": 0
+},
+{
+"date": "2026-11-10",
+"client": "Test Client A038",
+"clinician": null,
+"code": "90834",
+"fee": 130,
+"insured": false,
+"insPaid": 0,
+"insUnpaid": 0
+},
+{
+"date": "2026-11-10",
+"client": "Test Client A054",
+"clinician": null,
+"code": "90837",
+"fee": 150,
+"insured": true,
+"insPaid": 0,
+"insUnpaid": 110
+},
+{
+"date": "2026-11-10",
+"client": "Test Client A063",
+"clinician": null,
+"code": "90834",
+"fee": 130,
+"insured": false,
+"insPaid": 0,
+"insUnpaid": 0
+},
+{
+"date": "2026-11-10",
+"client": "Test Client A067",
+"clinician": null,
+"code": "90834",
+"fee": 130,
+"insured": false,
+"insPaid": 0,
+"insUnpaid": 0
+},
+{
+"date": "2026-11-11",
+"client": "Test Client A073",
+"clinician": null,
+"code": "90837",
+"fee": 150,
+"insured": true,
+"insPaid": 0,
+"insUnpaid": 99
+},
+{
+"date": "2026-11-12",
+"client": "Test Client A002",
+"clinician": null,
+"code": "90837",
+"fee": 150,
+"insured": false,
+"insPaid": 0,
+"insUnpaid": 0
+},
+{
+"date": "2026-11-12",
+"client": "Test Client A045",
+"clinician": null,
+"code": "90837",
+"fee": 150,
+"insured": true,
+"insPaid": 0,
+"insUnpaid": 99
+},
+{
+"date": "2026-11-12",
+"client": "Test Client A078",
+"clinician": null,
+"code": "90837",
+"fee": 150,
+"insured": true,
+"insPaid": 110,
+"insUnpaid": 0
+},
+{
+"date": "2026-11-13",
+"client": "Test Client A009",
+"clinician": null,
+"code": "90837",
+"fee": 150,
+"insured": false,
+"insPaid": 0,
+"insUnpaid": 0
+},
+{
+"date": "2026-11-13",
+"client": "Test Client A013",
+"clinician": null,
+"code": "90837",
+"fee": 150,
+"insured": true,
+"insPaid": 99,
+"insUnpaid": 0
+},
+{
+"date": "2026-11-13",
+"client": "Test Client A071",
+"clinician": null,
+"code": "90837",
+"fee": 150,
+"insured": false,
+"insPaid": 0,
+"insUnpaid": 0
+},
+{
+"date": "2026-11-16",
+"client": "Test Client A012",
+"clinician": null,
+"code": "90837",
+"fee": 150,
+"insured": false,
+"insPaid": 0,
+"insUnpaid": 0
+},
+{
+"date": "2026-11-16",
+"client": "Test Client A075",
+"clinician": null,
+"code": "90834",
+"fee": 130,
+"insured": false,
+"insPaid": 0,
+"insUnpaid": 0
+},
+{
+"date": "2026-11-17",
+"client": "Test Client A011",
+"clinician": null,
+"code": "90837",
+"fee": 150,
+"insured": true,
+"insPaid": 0,
+"insUnpaid": 127
+},
+{
+"date": "2026-11-17",
+"client": "Test Client A026",
+"clinician": null,
+"code": "90837",
+"fee": 150,
+"insured": true,
+"insPaid": 0,
+"insUnpaid": 110
+},
+{
+"date": "2026-11-17",
+"client": "Test Client A038",
+"clinician": null,
+"code": "90834",
+"fee": 130,
+"insured": false,
+"insPaid": 0,
+"insUnpaid": 0
+},
+{
+"date": "2026-11-17",
+"client": "Test Client A063",
+"clinician": null,
+"code": "90834",
+"fee": 130,
+"insured": false,
+"insPaid": 0,
+"insUnpaid": 0
+},
+{
+"date": "2026-11-17",
+"client": "Test Client A067",
+"clinician": null,
+"code": "90834",
+"fee": 130,
+"insured": false,
+"insPaid": 0,
+"insUnpaid": 0
+},
+{
+"date": "2026-11-17",
+"client": "Test Client A080",
+"clinician": null,
+"code": "90791",
+"fee": 175,
+"insured": false,
+"insPaid": 0,
+"insUnpaid": 0
+},
+{
+"date": "2026-11-17",
+"client": "Test Client A081",
+"clinician": null,
+"code": "90791",
+"fee": 175,
+"insured": false,
+"insPaid": 0,
+"insUnpaid": 0
+},
+{
+"date": "2026-11-18",
+"client": "Test Client A028",
+"clinician": null,
+"code": "90837",
+"fee": 150,
+"insured": true,
+"insPaid": 118,
+"insUnpaid": 0
+},
+{
+"date": "2026-11-18",
+"client": "Test Client A073",
+"clinician": null,
+"code": "90837",
+"fee": 150,
+"insured": true,
+"insPaid": 99,
+"insUnpaid": 0
+},
+{
+"date": "2026-11-19",
+"client": "Test Client A002",
+"clinician": null,
+"code": "90837",
+"fee": 150,
+"insured": false,
+"insPaid": 0,
+"insUnpaid": 0
+},
+{
+"date": "2026-11-19",
+"client": "Test Client A058",
+"clinician": null,
+"code": "90837",
+"fee": 150,
+"insured": false,
+"insPaid": 0,
+"insUnpaid": 0
+},
+{
+"date": "2026-11-19",
+"client": "Test Client A072",
+"clinician": null,
+"code": "90837",
+"fee": 150,
+"insured": true,
+"insPaid": 0,
+"insUnpaid": 118
+},
+{
+"date": "2026-11-19",
+"client": "Test Client A082",
+"clinician": null,
+"code": "90791",
+"fee": 175,
+"insured": false,
+"insPaid": 0,
+"insUnpaid": 0
+},
+{
+"date": "2026-11-20",
+"client": "Test Client A009",
+"clinician": null,
+"code": "90837",
+"fee": 150,
+"insured": false,
+"insPaid": 0,
+"insUnpaid": 0
+},
+{
+"date": "2026-11-20",
+"client": "Test Client A013",
+"clinician": null,
+"code": "90837",
+"fee": 150,
+"insured": true,
+"insPaid": 0,
+"insUnpaid": 99
+},
+{
+"date": "2026-11-20",
+"client": "Test Client A071",
+"clinician": null,
+"code": "90837",
+"fee": 150,
+"insured": false,
+"insPaid": 0,
+"insUnpaid": 0
+},
+{
+"date": "2026-11-23",
+"client": "Test Client A012",
+"clinician": null,
+"code": "90837",
+"fee": 150,
+"insured": false,
+"insPaid": 0,
+"insUnpaid": 0
+},
+{
+"date": "2026-11-23",
+"client": "Test Client A040",
+"clinician": null,
+"code": "90837",
+"fee": 150,
+"insured": false,
+"insPaid": 0,
+"insUnpaid": 0
+},
+{
+"date": "2026-11-23",
+"client": "Test Client A075",
+"clinician": null,
+"code": "90834",
+"fee": 130,
+"insured": false,
+"insPaid": 0,
+"insUnpaid": 0
+},
+{
+"date": "2026-11-23",
+"client": "Test Client A083",
+"clinician": null,
+"code": "90791",
+"fee": 175,
+"insured": true,
+"insPaid": 0,
+"insUnpaid": 151
+},
+{
+"date": "2026-11-24",
+"client": "Test Client A011",
+"clinician": null,
+"code": "90837",
+"fee": 150,
+"insured": true,
+"insPaid": 0,
+"insUnpaid": 127
+},
+{
+"date": "2026-11-24",
+"client": "Test Client A033",
+"clinician": null,
+"code": "90834",
+"fee": 130,
+"insured": false,
+"insPaid": 0,
+"insUnpaid": 0
+},
+{
+"date": "2026-11-24",
+"client": "Test Client A038",
+"clinician": null,
+"code": "90834",
+"fee": 130,
+"insured": false,
+"insPaid": 0,
+"insUnpaid": 0
+},
+{
+"date": "2026-11-24",
+"client": "Test Client A054",
+"clinician": null,
+"code": "90837",
+"fee": 150,
+"insured": true,
+"insPaid": 0,
+"insUnpaid": 110
+},
+{
+"date": "2026-11-24",
+"client": "Test Client A063",
+"clinician": null,
+"code": "90834",
+"fee": 130,
+"insured": false,
+"insPaid": 0,
+"insUnpaid": 0
+},
+{
+"date": "2026-11-24",
+"client": "Test Client A081",
+"clinician": null,
+"code": "90837",
+"fee": 150,
+"insured": false,
+"insPaid": 0,
+"insUnpaid": 0
+},
+{
+"date": "2026-11-25",
+"client": "Test Client A017",
+"clinician": null,
+"code": "90837",
+"fee": 150,
+"insured": true,
+"insPaid": 0,
+"insUnpaid": 99
+},
+{
+"date": "2026-11-25",
+"client": "Test Client A073",
+"clinician": null,
+"code": "90837",
+"fee": 150,
+"insured": true,
+"insPaid": 0,
+"insUnpaid": 99
+},
+{
+"date": "2026-11-26",
+"client": "Test Client A002",
+"clinician": null,
+"code": "90837",
+"fee": 150,
+"insured": false,
+"insPaid": 0,
+"insUnpaid": 0
+},
+{
+"date": "2026-11-26",
+"client": "Test Client A078",
+"clinician": null,
+"code": "90837",
+"fee": 150,
+"insured": true,
+"insPaid": 0,
+"insUnpaid": 110
+},
+{
+"date": "2026-11-27",
+"client": "Test Client A013",
+"clinician": null,
+"code": "90837",
+"fee": 150,
+"insured": true,
+"insPaid": 99,
+"insUnpaid": 0
+},
+{
+"date": "2026-11-30",
+"client": "Test Client A075",
+"clinician": null,
+"code": "90834",
+"fee": 130,
+"insured": false,
+"insPaid": 0,
+"insUnpaid": 0
+},
+{
+"date": "2026-11-30",
+"client": "Test Client A083",
+"clinician": null,
+"code": "90834",
+"fee": 130,
+"insured": true,
+"insPaid": 0,
+"insUnpaid": 106
+},
+{
+"date": "2026-12-01",
+"client": "Test Client A011",
+"clinician": null,
+"code": "90837",
+"fee": 150,
+"insured": true,
+"insPaid": 0,
+"insUnpaid": 127
+},
+{
+"date": "2026-12-01",
+"client": "Test Client A026",
+"clinician": null,
+"code": "90837",
+"fee": 150,
+"insured": true,
+"insPaid": 0,
+"insUnpaid": 110
+},
+{
+"date": "2026-12-01",
+"client": "Test Client A038",
+"clinician": null,
+"code": "90834",
+"fee": 130,
+"insured": false,
+"insPaid": 0,
+"insUnpaid": 0
+},
+{
+"date": "2026-12-01",
+"client": "Test Client A067",
+"clinician": null,
+"code": "90834",
+"fee": 130,
+"insured": false,
+"insPaid": 0,
+"insUnpaid": 0
+},
+{
+"date": "2026-12-01",
+"client": "Test Client A080",
+"clinician": null,
+"code": "90837",
+"fee": 150,
+"insured": false,
+"insPaid": 0,
+"insUnpaid": 0
+},
+{
+"date": "2026-12-01",
+"client": "Test Client A081",
+"clinician": null,
+"code": "90837",
+"fee": 150,
+"insured": false,
+"insPaid": 0,
+"insUnpaid": 0
+},
+{
+"date": "2026-12-03",
+"client": "Test Client A002",
+"clinician": null,
+"code": "90837",
+"fee": 150,
+"insured": false,
+"insPaid": 0,
+"insUnpaid": 0
+},
+{
+"date": "2026-12-03",
+"client": "Test Client A045",
+"clinician": null,
+"code": "90837",
+"fee": 150,
+"insured": true,
+"insPaid": 0,
+"insUnpaid": 99
+},
+{
+"date": "2026-12-03",
+"client": "Test Client A048",
+"clinician": null,
+"code": "90834",
+"fee": 130,
+"insured": false,
+"insPaid": 0,
+"insUnpaid": 0
+},
+{
+"date": "2026-12-03",
+"client": "Test Client A072",
+"clinician": null,
+"code": "90837",
+"fee": 150,
+"insured": true,
+"insPaid": 0,
+"insUnpaid": 118
+},
+{
+"date": "2026-12-03",
+"client": "Test Client A082",
+"clinician": null,
+"code": "90837",
+"fee": 150,
+"insured": false,
+"insPaid": 0,
+"insUnpaid": 0
+},
+{
+"date": "2026-12-04",
+"client": "Test Client A009",
+"clinician": null,
+"code": "90837",
+"fee": 150,
+"insured": false,
+"insPaid": 0,
+"insUnpaid": 0
+},
+{
+"date": "2026-12-04",
+"client": "Test Client A013",
+"clinician": null,
+"code": "90837",
+"fee": 150,
+"insured": true,
+"insPaid": 0,
+"insUnpaid": 99
+},
+{
+"date": "2026-12-07",
+"client": "Test Client A012",
+"clinician": null,
+"code": "90837",
+"fee": 150,
+"insured": false,
+"insPaid": 0,
+"insUnpaid": 0
+},
+{
+"date": "2026-12-07",
+"client": "Test Client A040",
+"clinician": null,
+"code": "90837",
+"fee": 150,
+"insured": false,
+"insPaid": 0,
+"insUnpaid": 0
+},
+{
+"date": "2026-12-07",
+"client": "Test Client A075",
+"clinician": null,
+"code": "90834",
+"fee": 130,
+"insured": false,
+"insPaid": 0,
+"insUnpaid": 0
+},
+{
+"date": "2026-12-07",
+"client": "Test Client A083",
+"clinician": null,
+"code": "90834",
+"fee": 130,
+"insured": true,
+"insPaid": 0,
+"insUnpaid": 106
+},
+{
+"date": "2026-12-07",
+"client": "Test Client A084",
+"clinician": null,
+"code": "90791",
+"fee": 175,
+"insured": true,
+"insPaid": 0,
+"insUnpaid": 140
+},
+{
+"date": "2026-12-08",
+"client": "Test Client A011",
+"clinician": null,
+"code": "90837",
+"fee": 150,
+"insured": true,
+"insPaid": 0,
+"insUnpaid": 127
+},
+{
+"date": "2026-12-08",
+"client": "Test Client A033",
+"clinician": null,
+"code": "90834",
+"fee": 130,
+"insured": false,
+"insPaid": 0,
+"insUnpaid": 0
+},
+{
+"date": "2026-12-08",
+"client": "Test Client A063",
+"clinician": null,
+"code": "90834",
+"fee": 130,
+"insured": false,
+"insPaid": 0,
+"insUnpaid": 0
+},
+{
+"date": "2026-12-08",
+"client": "Test Client A080",
+"clinician": null,
+"code": "90837",
+"fee": 150,
+"insured": false,
+"insPaid": 0,
+"insUnpaid": 0
+},
+{
+"date": "2026-12-08",
+"client": "Test Client A081",
+"clinician": null,
+"code": "90837",
+"fee": 150,
+"insured": false,
+"insPaid": 0,
+"insUnpaid": 0
+},
+{
+"date": "2026-12-09",
+"client": "Test Client A017",
+"clinician": null,
+"code": "90837",
+"fee": 150,
+"insured": true,
+"insPaid": 0,
+"insUnpaid": 99
+},
+{
+"date": "2026-12-09",
+"client": "Test Client A073",
+"clinician": null,
+"code": "90837",
+"fee": 150,
+"insured": true,
+"insPaid": 0,
+"insUnpaid": 99
+},
+{
+"date": "2026-12-10",
+"client": "Test Client A045",
+"clinician": null,
+"code": "90837",
+"fee": 150,
+"insured": true,
+"insPaid": 0,
+"insUnpaid": 99
+},
+{
+"date": "2026-12-10",
+"client": "Test Client A078",
+"clinician": null,
+"code": "90837",
+"fee": 150,
+"insured": true,
+"insPaid": 0,
+"insUnpaid": 110
+},
+{
+"date": "2026-12-11",
+"client": "Test Client A009",
+"clinician": null,
+"code": "90837",
+"fee": 150,
+"insured": false,
+"insPaid": 0,
+"insUnpaid": 0
+},
+{
+"date": "2026-12-11",
+"client": "Test Client A013",
+"clinician": null,
+"code": "90837",
+"fee": 150,
+"insured": true,
+"insPaid": 0,
+"insUnpaid": 99
+}
+]

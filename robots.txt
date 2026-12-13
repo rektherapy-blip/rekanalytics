@@ -1,32 +1,42 @@
 # REK Analytics: search engines and AI search tools are welcome.
 User-agent: *
 Allow: /
+Disallow: /practice-insights/app
 
 User-agent: OAI-SearchBot
 Allow: /
+Disallow: /practice-insights/app
 
 User-agent: ChatGPT-User
 Allow: /
+Disallow: /practice-insights/app
 
 User-agent: GPTBot
 Allow: /
+Disallow: /practice-insights/app
 
 User-agent: Claude-SearchBot
 Allow: /
+Disallow: /practice-insights/app
 
 User-agent: Claude-User
 Allow: /
+Disallow: /practice-insights/app
 
 User-agent: ClaudeBot
 Allow: /
+Disallow: /practice-insights/app
 
 User-agent: PerplexityBot
 Allow: /
+Disallow: /practice-insights/app
 
 User-agent: Googlebot
 Allow: /
+Disallow: /practice-insights/app
 
 User-agent: Bingbot
 Allow: /
+Disallow: /practice-insights/app
 
 Sitemap: https://www.rekanalytics.com/sitemap.xml

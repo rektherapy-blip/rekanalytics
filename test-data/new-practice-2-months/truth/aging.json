@@ -1,0 +1,47 @@
+[
+{
+"client": "Test Client A002",
+"clinician": null,
+"current": 0.0,
+"past30": 150.0,
+"past60": 0.0,
+"past61": 0.0,
+"total": 150.0
+},
+{
+"client": "Test Client A003",
+"clinician": null,
+"current": 0.0,
+"past30": 300.0,
+"past60": 175.0,
+"past61": 0.0,
+"total": 475.0
+},
+{
+"client": "Test Client A005",
+"clinician": null,
+"current": 0.0,
+"past30": 150.0,
+"past60": 0.0,
+"past61": 0.0,
+"total": 150.0
+},
+{
+"client": "Test Client A007",
+"clinician": null,
+"current": 0.0,
+"past30": 30.0,
+"past60": 0.0,
+"past61": 0.0,
+"total": 30.0
+},
+{
+"client": "Test Client A013",
+"clinician": null,
+"current": 150.0,
+"past30": 0.0,
+"past60": 0.0,
+"past61": 0.0,
+"total": 150.0
+}
+]

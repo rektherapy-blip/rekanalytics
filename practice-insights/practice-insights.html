@@ -1,0 +1,268 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Practice Insights: Plain-English Dashboards for SimplePractice Reports | REK Analytics</title>
+<meta name="description" content="Drop in your SimplePractice reports and see missed-session costs, income trends, unpaid balances and caseload in plain English. Your files never leave your computer.">
+<meta name="author" content="REK Analytics">
+<meta name="robots" content="index, follow">
+<link rel="canonical" href="https://www.rekanalytics.com/practice-insights">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="REK Analytics">
+<meta property="og:url" content="https://www.rekanalytics.com/practice-insights">
+<meta property="og:title" content="Practice Insights: see where your practice is losing time and money">
+<meta property="og:description" content="Plain-English dashboards from your SimplePractice reports. Your files never leave your computer.">
+<meta property="og:image" content="https://www.rekanalytics.com/practice-insights/assets/img/og-practice-insights.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="A Practice Insights dashboard for a made-up therapy practice">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Practice Insights: see where your practice is losing time and money">
+<meta name="twitter:description" content="Plain-English dashboards from your SimplePractice reports. Your files never leave your computer.">
+<meta name="twitter:image" content="https://www.rekanalytics.com/practice-insights/assets/img/og-practice-insights.png">
+<meta name="theme-color" content="#F5F6F3">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%230F1E2E'/%3E%3Crect x='6' y='16' width='5' height='10' fill='%230B6E64'/%3E%3Crect x='13.5' y='9' width='5' height='17' fill='%23E3A71B'/%3E%3Crect x='21' y='13' width='5' height='13' fill='%2395C9BC'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="/practice-insights/assets/fonts/fonts.css">
+<link rel="stylesheet" href="/practice-insights/assets/site.css">
+<link rel="stylesheet" href="/practice-insights/assets/product.css">
+<script src="/practice-insights/assets/product.js" defer></script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "SoftwareApplication",
+      "name": "Practice Insights",
+      "applicationCategory": "BusinessApplication",
+      "operatingSystem": "Web browser",
+      "url": "https://www.rekanalytics.com/practice-insights",
+      "description": "Plain-English dashboards built from SimplePractice report exports, processed entirely in the browser.",
+      "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD", "description": "Free pilot for a small group of practices" },
+      "publisher": { "@type": "Organization", "name": "REK Analytics", "url": "https://www.rekanalytics.com" }
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        { "@type": "Question", "name": "Do you see my data?", "acceptedAnswer": { "@type": "Answer", "text": "No. Your browser reads the files on your own computer. Nothing is uploaded to us or anyone else, and nothing is saved after you close the page." } },
+        { "@type": "Question", "name": "Which reports do I export?", "acceptedAnswer": { "@type": "Answer", "text": "Start with the Attendance report. Add Outstanding balances and Income for the money views, and Client invoice aging and Client details if you have them. Client demographics (on Essential and Plus) adds the age and other mix of the clients you serve, as counts only. Each one is a Download CSV or Download XLSX button in SimplePractice Reports." } },
+        { "@type": "Question", "name": "Does it work on a Mac or iPad?", "acceptedAnswer": { "@type": "Answer", "text": "Yes. It runs in a current version of Safari, Chrome, Edge or Firefox on a Mac, Windows PC or iPad. On an iPad, save the reports to the Files app, then choose them from there." } },
+        { "@type": "Question", "name": "Is this from SimplePractice?", "acceptedAnswer": { "@type": "Answer", "text": "No. Practice Insights is made by REK Analytics. We are not affiliated with SimplePractice. It reads the standard reports SimplePractice lets you download." } },
+        { "@type": "Question", "name": "What does it cost?", "acceptedAnswer": { "@type": "Answer", "text": "The pilot is free for a small group of practices. Paid plans come later." } }
+      ]
+    }
+  ]
+}
+</script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+
+<nav id="nav" aria-label="Main">
+  <div class="wrap nav-in">
+    <a href="https://www.rekanalytics.com/" class="logo" aria-label="REK Analytics, home">REK<span class="dot">.</span><span class="rest">Analytics</span></a>
+    <button class="menu-btn" id="menuBtn" aria-expanded="false" aria-controls="links">Menu</button>
+    <div class="links" id="links">
+      <a href="https://www.rekanalytics.com/#work">Our work</a>
+      <a href="https://www.rekanalytics.com/#services">Services</a>
+      <a href="https://www.rekanalytics.com/practice-insights" aria-current="page">Practice Insights</a>
+      <a href="https://www.rekanalytics.com/#payroll">Payroll automation</a>
+      <a href="https://www.rekanalytics.com/blog">Blog</a>
+      <a href="#pilot" class="btn nav-cta">Join the pilot</a>
+    </div>
+  </div>
+</nav>
+
+<main id="main">
+
+<section class="p-hero" aria-labelledby="hero-h">
+  <div class="wrap p-hero-grid">
+    <div>
+      <p class="eyebrow">Practice Insights</p>
+      <h1 id="hero-h">See where your practice is losing time and money.</h1>
+      <p class="sub">Drop in your SimplePractice reports and get clear answers in seconds. Your files never leave your computer.</p>
+      <div class="p-hero-actions">
+        <a class="btn" href="/practice-insights/demo">Try it with sample data</a>
+        <a class="btn quiet" href="#pilot">Join the pilot</a>
+      </div>
+      <p class="p-hero-note"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M8 1a3.5 3.5 0 0 0-3.5 3.5V7H4a1 1 0 0 0-1 1v6a1 1 0 0 0 1 1h8a1 1 0 0 0 1-1V8a1 1 0 0 0-1-1h-.5V4.5A3.5 3.5 0 0 0 8 1Zm-2 6V4.5a2 2 0 1 1 4 0V7H6Z"/></svg>No upload, no account, nothing saved.</p>
+    </div>
+    <figure class="shot">
+      <img src="/practice-insights/assets/img/overview-desktop.png" width="1440" height="1000" alt="The Practice Insights overview for a made-up solo practice: the top three findings, then a summary of money, attendance, collections and caseload." fetchpriority="high">
+      <figcaption>The overview for our sample solo practice. Every name and number is made up.</figcaption>
+    </figure>
+  </div>
+</section>
+
+<section class="section white" id="see" aria-labelledby="see-h">
+  <div class="wrap">
+    <p class="eyebrow">What you'll see</p>
+    <h2 id="see-h">Answers to the questions you ask at the end of the month</h2>
+    <p class="lede">Each dashboard opens with the three things that stand out, then a card for every number. Each card says what the number means for your practice, how we worked it out, and a few business ideas to try.</p>
+    <div class="see-grid">
+      <article class="see">
+        <h3>Money</h3>
+        <p>Where your income is heading, and what each session really brings in.</p>
+        <ul><li>Monthly income and the trend over the last three months</li><li>Income per session, and how much comes from insurance</li><li>Card fees, and a simple three-month outlook</li></ul>
+      </article>
+      <article class="see alt">
+        <h3>Attendance</h3>
+        <p>What missed sessions cost you, and where they cluster.</p>
+        <ul><li>Income lost to no-shows and late cancels</li><li>The day of the week with the most misses</li><li>Clients who missed more than once lately</li></ul>
+      </article>
+      <article class="see alt">
+        <h3>Collections</h3>
+        <p>Money you have earned but not yet collected.</p>
+        <ul><li>What clients owe, and who owes the most</li><li>Sessions that were never invoiced</li><li>Balances more than 60 days past due</li></ul>
+      </article>
+      <article class="see">
+        <h3>Caseload</h3>
+        <p>How full your schedule is, and whether new clients stay.</p>
+        <ul><li>Open session slots against your weekly target</li><li>New clients who came once and didn't return</li><li>Regular clients who have gone quiet, so you can check in</li></ul>
+      </article>
+    </div>
+    <p class="who-not">A Who you serve view counts the clients you saw by age and other groups, for grant and annual reports, and never lists individual clients. Group practices also get a Clinicians view that compares schedules, missed sessions and new-client retention side by side.</p>
+    <div class="see-shots">
+      <figure class="shot">
+        <img src="/practice-insights/assets/img/attendance-desktop.png" width="1440" height="1000" alt="The Attendance dashboard for the sample practice, with income lost to missed sessions and a chart of misses by weekday." loading="lazy">
+        <figcaption>Attendance, sample data</figcaption>
+      </figure>
+      <figure class="shot">
+        <img src="/practice-insights/assets/img/money-phone.png" width="390" height="844" alt="The Money dashboard for the sample practice on a phone." loading="lazy">
+        <figcaption>Money on a phone, sample data</figcaption>
+      </figure>
+    </div>
+  </div>
+</section>
+
+<section class="section" id="how" aria-labelledby="how-h">
+  <div class="wrap">
+    <p class="eyebrow">How it works</p>
+    <h2 id="how-h">Four steps, about five minutes</h2>
+    <ol class="steps-p">
+      <li><h3>Export your reports</h3><p>In SimplePractice, open Reports and download the Attendance report as CSV or Excel. Add the money reports if you have them.</p></li>
+      <li><h3>Drop them in</h3><p>Open Practice Insights and drag the files onto the page. We tell you which reports we found and which would add more.</p></li>
+      <li><h3>Read your story</h3><p>See the three biggest findings first, then explore each dashboard. Filter by date range or clinician.</p></li>
+      <li><h3>Save a summary</h3><p>Download a one-page PDF with practice-level numbers only. Client names are never included.</p></li>
+    </ol>
+  </div>
+</section>
+
+<section class="section private" id="privacy" aria-labelledby="priv-h">
+  <div class="wrap">
+    <p class="eyebrow">Your files stay with you</p>
+    <h2 id="priv-h">We built this so we never see your data</h2>
+    <p class="lede">Your client information stays on your computer. Practice Insights is a web page that does all its work inside your browser, so there is nothing for us to receive, store or lose.</p>
+    <div class="private-grid">
+      <div><h3>Nothing is uploaded</h3><p>Your browser reads the files you choose. The page has no upload button behind the scenes and no server that processes data.</p></div>
+      <div><h3>Nothing is saved</h3><p>No cookies, no browser storage and no offline copies. Close the tab or press Clear data and the numbers are gone.</p></div>
+      <div><h3>The page can't send it</h3><p>The tool's security settings tell your browser to block the page from opening any outgoing connection, so it has no way to send your files in the background.</p></div>
+    </div>
+    <div class="verify">
+      <h3>Check it yourself</h3>
+      <ol>
+        <li>Open Practice Insights and wait for the page to load.</li>
+        <li>Turn off Wi-Fi or unplug your network cable.</li>
+        <li>Drop in your reports. Everything still works, because nothing needs the internet.</li>
+        <li>If you like, open your browser's developer tools, choose the Network tab, and watch: no requests go out when you add files.</li>
+      </ol>
+    </div>
+    <p class="not-legal">Because your files never reach us, we don't hold or process your clients' information. You remain responsible for how you store the exported files on your own computer. Read our <a href="/privacy">privacy page</a> for the details.</p>
+  </div>
+</section>
+
+<section class="section" id="who" aria-labelledby="who-h">
+  <div class="wrap">
+    <p class="eyebrow">Who it's for</p>
+    <h2 id="who-h">Therapists and group owners who use SimplePractice</h2>
+    <div class="who-grid">
+      <div class="who"><h3>Solo practices</h3><p>You see clients all day and do the business side at night. You want to know, in a few minutes, whether the month went well and what to fix.</p></div>
+      <div class="who"><h3>Small groups</h3><p>You run a practice of 2 to 10 clinicians and want to compare schedules, missed sessions and retention without building spreadsheets.</p></div>
+      <div class="who"><h3>Insurance-heavy practices</h3><p>You bill insurance and need to see what is still owed, what was never invoiced, and how much of your income depends on payers.</p></div>
+    </div>
+    <p class="who-not">It reads the standard reports that SimplePractice lets you download, so you don't need an add-on. If your plan already includes SimplePractice's own Insights tab, Practice Insights adds plain-English explanations, dollar estimates and ideas to try.</p>
+  </div>
+</section>
+
+<section class="section white" id="faq" aria-labelledby="faq-h">
+  <div class="wrap">
+    <p class="eyebrow">Questions</p>
+    <h2 id="faq-h">Frequently asked questions</h2>
+    <div class="faq">
+      <details><summary>Do you see my data?</summary><p>No. Your browser reads the files on your own computer. Nothing is uploaded to us or anyone else, and nothing is saved after you close the page. You can check this yourself by turning off your internet once the page has loaded.</p></details>
+      <details><summary>Which reports do I export?</summary><p>Start with the Attendance report (Reports, then Attendance). Add Outstanding balances and Income (under Billing reports) for the money views, and Client invoice aging and Client details if you have them. Client demographics (on Essential and Plus) adds the age and other mix of the clients you serve, as counts only. Each report has a Download CSV or Download XLSX button. Practice Insights tells you which reports it found and what each one adds.</p></details>
+      <details><summary>Does it work on a Mac or iPad?</summary><p>Yes. It runs in a current version of Safari, Chrome, Edge or Firefox on a Mac, Windows PC or iPad. On an iPad, save the reports to the Files app, then choose them from there. Phones work for reading the dashboards, though a bigger screen is easier.</p></details>
+      <details><summary>Is this from SimplePractice?</summary><p>No. Practice Insights is made by REK Analytics. We are not affiliated with SimplePractice. It reads the standard reports SimplePractice lets you download.</p></details>
+      <details><summary>Are the numbers exact?</summary><p>Counts and totals come straight from your reports. Dollar figures for lost or open sessions are estimates based on the fee you set, and they are labeled as estimates. Every card explains how it was calculated.</p></details>
+      <details><summary>What does it cost?</summary><p>The pilot is free for a small group of practices. Paid plans come later.</p></details>
+    </div>
+  </div>
+</section>
+
+<section class="section pilot" id="pilot" aria-labelledby="pilot-h">
+  <div class="wrap pilot-grid">
+    <div>
+      <p class="eyebrow">Join the pilot</p>
+      <h2 id="pilot-h">Help us shape Practice Insights</h2>
+      <p class="lede">We're inviting a small group of practices to use Practice Insights free and tell us what would make it worth paying for.</p>
+      <ul class="pilot-list">
+        <li>Free during the pilot</li>
+        <li>A short call with our team to get you set up</li>
+        <li>Your ideas shape what we build next</li>
+      </ul>
+    </div>
+    <form class="form" id="pilot-form" action="https://formspree.io/f/xreynqnb" method="POST">
+      <input type="hidden" name="form_type" value="Practice Insights pilot">
+      <input type="hidden" name="_subject" value="Practice Insights pilot sign-up">
+      <div class="frow">
+        <div class="field"><label for="p-fn">First name</label><input type="text" id="p-fn" name="first_name" autocomplete="given-name" required></div>
+        <div class="field"><label for="p-em">Email</label><input type="email" id="p-em" name="email" autocomplete="email" required></div>
+      </div>
+      <div class="frow">
+        <div class="field">
+          <label for="p-size">Practice size</label>
+          <select id="p-size" name="practice_size" required>
+            <option value="">Choose one</option>
+            <option>Solo</option>
+            <option>2 to 5</option>
+            <option>6 to 10</option>
+            <option>11 or more</option>
+          </select>
+        </div>
+        <div class="field">
+          <label for="p-plan">SimplePractice plan</label>
+          <select id="p-plan" name="simplepractice_plan" required>
+            <option value="">Choose one</option>
+            <option>Starter</option>
+            <option>Essential</option>
+            <option>Plus</option>
+            <option>Not sure</option>
+          </select>
+        </div>
+      </div>
+      <label class="check" for="p-ok"><input type="checkbox" id="p-ok" name="consent" value="yes" required><span>It's OK for REK Analytics to email me about the Practice Insights pilot. We'll never share your email.</span></label>
+      <button type="submit" class="btn" id="p-send">Join the pilot</button>
+      <div id="fsuccess" role="status">Thanks, we'll be in touch.</div>
+      <p class="form-error" id="p-err" role="alert">Something went wrong. Please try again, or email us at hello&#64;rekanalytics.com.</p>
+    </form>
+  </div>
+</section>
+
+</main>
+
+<footer>
+  <div class="wrap foot">
+    <a href="https://www.rekanalytics.com/" class="logo" aria-label="REK Analytics, home">REK<span class="dot">.</span><span class="rest">Analytics</span></a>
+    <div class="foot-links">
+      <a href="https://www.rekanalytics.com/#services">Services</a>
+      <a href="https://www.rekanalytics.com/practice-insights">Practice Insights</a>
+      <a href="https://www.rekanalytics.com/blog">Blog</a>
+      <a href="https://www.rekanalytics.com/privacy">Privacy</a>
+      <a href="mailto:hello@rekanalytics.com">hello&#64;rekanalytics.com</a>
+    </div>
+    <p class="copy">© 2026 REK Analytics LLC. Omaha, Nebraska.</p>
+    <p class="tm">SimplePractice is a trademark of its owner. REK Analytics is not affiliated with SimplePractice.</p>
+  </div>
+</footer>
+</body>
+</html>

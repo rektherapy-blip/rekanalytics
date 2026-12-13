@@ -1,0 +1,2291 @@
+[
+{
+"client": "Test Client A002",
+"clinician": "Clinician Ash",
+"date": "2026-08-13",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A006",
+"clinician": "Clinician Ash",
+"date": "2026-08-13",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A008",
+"clinician": "Clinician Ash",
+"date": "2026-08-13",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A009",
+"clinician": "Clinician Ash",
+"date": "2026-08-13",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A013",
+"clinician": "Clinician Ash",
+"date": "2026-08-13",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A015",
+"clinician": "Clinician Ash",
+"date": "2026-08-13",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A016",
+"clinician": "Clinician Ash",
+"date": "2026-08-13",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A019",
+"clinician": "Clinician Ash",
+"date": "2026-08-13",
+"time": null,
+"status": "No show"
+},
+{
+"client": "Test Client A007",
+"clinician": "Clinician Ash",
+"date": "2026-08-14",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A011",
+"clinician": "Clinician Ash",
+"date": "2026-08-14",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A004",
+"clinician": "Clinician Ash",
+"date": "2026-08-17",
+"time": null,
+"status": "Late canceled"
+},
+{
+"client": "Test Client A020",
+"clinician": "Clinician Ash",
+"date": "2026-08-17",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A005",
+"clinician": "Clinician Ash",
+"date": "2026-08-18",
+"time": null,
+"status": "Canceled"
+},
+{
+"client": "Test Client A012",
+"clinician": "Clinician Ash",
+"date": "2026-08-18",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A017",
+"clinician": "Clinician Ash",
+"date": "2026-08-18",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A018",
+"clinician": "Clinician Ash",
+"date": "2026-08-18",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A021",
+"clinician": "Clinician Ash",
+"date": "2026-08-18",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A022",
+"clinician": "Clinician Ash",
+"date": "2026-08-18",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A010",
+"clinician": "Clinician Ash",
+"date": "2026-08-19",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A014",
+"clinician": "Clinician Ash",
+"date": "2026-08-19",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A002",
+"clinician": "Clinician Ash",
+"date": "2026-08-20",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A003",
+"clinician": "Clinician Ash",
+"date": "2026-08-20",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A006",
+"clinician": "Clinician Ash",
+"date": "2026-08-20",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A008",
+"clinician": "Clinician Ash",
+"date": "2026-08-20",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A009",
+"clinician": "Clinician Ash",
+"date": "2026-08-20",
+"time": null,
+"status": "Canceled"
+},
+{
+"client": "Test Client A013",
+"clinician": "Clinician Ash",
+"date": "2026-08-20",
+"time": null,
+"status": "Late canceled"
+},
+{
+"client": "Test Client A016",
+"clinician": "Clinician Ash",
+"date": "2026-08-20",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A019",
+"clinician": "Clinician Ash",
+"date": "2026-08-20",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A001",
+"clinician": "Clinician Ash",
+"date": "2026-08-21",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A007",
+"clinician": "Clinician Ash",
+"date": "2026-08-21",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A012",
+"clinician": "Clinician Ash",
+"date": "2026-08-25",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A017",
+"clinician": "Clinician Ash",
+"date": "2026-08-25",
+"time": null,
+"status": "No show"
+},
+{
+"client": "Test Client A018",
+"clinician": "Clinician Ash",
+"date": "2026-08-25",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A022",
+"clinician": "Clinician Ash",
+"date": "2026-08-25",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A010",
+"clinician": "Clinician Ash",
+"date": "2026-08-26",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A014",
+"clinician": "Clinician Ash",
+"date": "2026-08-26",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A002",
+"clinician": "Clinician Ash",
+"date": "2026-08-27",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A006",
+"clinician": "Clinician Ash",
+"date": "2026-08-27",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A008",
+"clinician": "Clinician Ash",
+"date": "2026-08-27",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A009",
+"clinician": "Clinician Ash",
+"date": "2026-08-27",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A013",
+"clinician": "Clinician Ash",
+"date": "2026-08-27",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A015",
+"clinician": "Clinician Ash",
+"date": "2026-08-27",
+"time": null,
+"status": "No show"
+},
+{
+"client": "Test Client A016",
+"clinician": "Clinician Ash",
+"date": "2026-08-27",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A019",
+"clinician": "Clinician Ash",
+"date": "2026-08-27",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A007",
+"clinician": "Clinician Ash",
+"date": "2026-08-28",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A011",
+"clinician": "Clinician Ash",
+"date": "2026-08-28",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A004",
+"clinician": "Clinician Ash",
+"date": "2026-08-31",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A020",
+"clinician": "Clinician Ash",
+"date": "2026-08-31",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A005",
+"clinician": "Clinician Ash",
+"date": "2026-09-01",
+"time": null,
+"status": "Canceled"
+},
+{
+"client": "Test Client A012",
+"clinician": "Clinician Ash",
+"date": "2026-09-01",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A017",
+"clinician": "Clinician Ash",
+"date": "2026-09-01",
+"time": null,
+"status": "No show"
+},
+{
+"client": "Test Client A018",
+"clinician": "Clinician Ash",
+"date": "2026-09-01",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A021",
+"clinician": "Clinician Ash",
+"date": "2026-09-01",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A022",
+"clinician": "Clinician Ash",
+"date": "2026-09-01",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A023",
+"clinician": "Clinician Ash",
+"date": "2026-09-01",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A010",
+"clinician": "Clinician Ash",
+"date": "2026-09-02",
+"time": null,
+"status": "Canceled"
+},
+{
+"client": "Test Client A014",
+"clinician": "Clinician Ash",
+"date": "2026-09-02",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A002",
+"clinician": "Clinician Ash",
+"date": "2026-09-03",
+"time": null,
+"status": "Clinician canceled"
+},
+{
+"client": "Test Client A003",
+"clinician": "Clinician Ash",
+"date": "2026-09-03",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A006",
+"clinician": "Clinician Ash",
+"date": "2026-09-03",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A008",
+"clinician": "Clinician Ash",
+"date": "2026-09-03",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A009",
+"clinician": "Clinician Ash",
+"date": "2026-09-03",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A013",
+"clinician": "Clinician Ash",
+"date": "2026-09-03",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A016",
+"clinician": "Clinician Ash",
+"date": "2026-09-03",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A019",
+"clinician": "Clinician Ash",
+"date": "2026-09-03",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A001",
+"clinician": "Clinician Ash",
+"date": "2026-09-04",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A007",
+"clinician": "Clinician Ash",
+"date": "2026-09-04",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A024",
+"clinician": "Clinician Ash",
+"date": "2026-09-04",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A012",
+"clinician": "Clinician Ash",
+"date": "2026-09-08",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A017",
+"clinician": "Clinician Ash",
+"date": "2026-09-08",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A018",
+"clinician": "Clinician Ash",
+"date": "2026-09-08",
+"time": null,
+"status": "No show"
+},
+{
+"client": "Test Client A022",
+"clinician": "Clinician Ash",
+"date": "2026-09-08",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A023",
+"clinician": "Clinician Ash",
+"date": "2026-09-08",
+"time": null,
+"status": "Late canceled"
+},
+{
+"client": "Test Client A010",
+"clinician": "Clinician Ash",
+"date": "2026-09-09",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A014",
+"clinician": "Clinician Ash",
+"date": "2026-09-09",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A002",
+"clinician": "Clinician Ash",
+"date": "2026-09-10",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A006",
+"clinician": "Clinician Ash",
+"date": "2026-09-10",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A008",
+"clinician": "Clinician Ash",
+"date": "2026-09-10",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A009",
+"clinician": "Clinician Ash",
+"date": "2026-09-10",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A013",
+"clinician": "Clinician Ash",
+"date": "2026-09-10",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A015",
+"clinician": "Clinician Ash",
+"date": "2026-09-10",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A016",
+"clinician": "Clinician Ash",
+"date": "2026-09-10",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A019",
+"clinician": "Clinician Ash",
+"date": "2026-09-10",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A007",
+"clinician": "Clinician Ash",
+"date": "2026-09-11",
+"time": null,
+"status": "Late canceled"
+},
+{
+"client": "Test Client A011",
+"clinician": "Clinician Ash",
+"date": "2026-09-11",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A024",
+"clinician": "Clinician Ash",
+"date": "2026-09-11",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A004",
+"clinician": "Clinician Ash",
+"date": "2026-09-14",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A020",
+"clinician": "Clinician Ash",
+"date": "2026-09-14",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A005",
+"clinician": "Clinician Ash",
+"date": "2026-09-15",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A012",
+"clinician": "Clinician Ash",
+"date": "2026-09-15",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A017",
+"clinician": "Clinician Ash",
+"date": "2026-09-15",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A018",
+"clinician": "Clinician Ash",
+"date": "2026-09-15",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A021",
+"clinician": "Clinician Ash",
+"date": "2026-09-15",
+"time": null,
+"status": "Late canceled"
+},
+{
+"client": "Test Client A022",
+"clinician": "Clinician Ash",
+"date": "2026-09-15",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A023",
+"clinician": "Clinician Ash",
+"date": "2026-09-15",
+"time": null,
+"status": "No show"
+},
+{
+"client": "Test Client A025",
+"clinician": "Clinician Ash",
+"date": "2026-09-15",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A010",
+"clinician": "Clinician Ash",
+"date": "2026-09-16",
+"time": null,
+"status": "Canceled"
+},
+{
+"client": "Test Client A014",
+"clinician": "Clinician Ash",
+"date": "2026-09-16",
+"time": null,
+"status": "No show"
+},
+{
+"client": "Test Client A002",
+"clinician": "Clinician Ash",
+"date": "2026-09-17",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A003",
+"clinician": "Clinician Ash",
+"date": "2026-09-17",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A006",
+"clinician": "Clinician Ash",
+"date": "2026-09-17",
+"time": null,
+"status": "Late canceled"
+},
+{
+"client": "Test Client A008",
+"clinician": "Clinician Ash",
+"date": "2026-09-17",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A009",
+"clinician": "Clinician Ash",
+"date": "2026-09-17",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A019",
+"clinician": "Clinician Ash",
+"date": "2026-09-17",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A001",
+"clinician": "Clinician Ash",
+"date": "2026-09-18",
+"time": null,
+"status": "Late canceled"
+},
+{
+"client": "Test Client A007",
+"clinician": "Clinician Ash",
+"date": "2026-09-18",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A024",
+"clinician": "Clinician Ash",
+"date": "2026-09-18",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A012",
+"clinician": "Clinician Ash",
+"date": "2026-09-22",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A017",
+"clinician": "Clinician Ash",
+"date": "2026-09-22",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A018",
+"clinician": "Clinician Ash",
+"date": "2026-09-22",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A022",
+"clinician": "Clinician Ash",
+"date": "2026-09-22",
+"time": null,
+"status": "Clinician canceled"
+},
+{
+"client": "Test Client A023",
+"clinician": "Clinician Ash",
+"date": "2026-09-22",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A010",
+"clinician": "Clinician Ash",
+"date": "2026-09-23",
+"time": null,
+"status": "No show"
+},
+{
+"client": "Test Client A014",
+"clinician": "Clinician Ash",
+"date": "2026-09-23",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A002",
+"clinician": "Clinician Ash",
+"date": "2026-09-24",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A006",
+"clinician": "Clinician Ash",
+"date": "2026-09-24",
+"time": null,
+"status": "Late canceled"
+},
+{
+"client": "Test Client A008",
+"clinician": "Clinician Ash",
+"date": "2026-09-24",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A009",
+"clinician": "Clinician Ash",
+"date": "2026-09-24",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A015",
+"clinician": "Clinician Ash",
+"date": "2026-09-24",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A019",
+"clinician": "Clinician Ash",
+"date": "2026-09-24",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A026",
+"clinician": "Clinician Ash",
+"date": "2026-09-24",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A007",
+"clinician": "Clinician Ash",
+"date": "2026-09-25",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A011",
+"clinician": "Clinician Ash",
+"date": "2026-09-25",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A024",
+"clinician": "Clinician Ash",
+"date": "2026-09-25",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A004",
+"clinician": "Clinician Ash",
+"date": "2026-09-28",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A020",
+"clinician": "Clinician Ash",
+"date": "2026-09-28",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A005",
+"clinician": "Clinician Ash",
+"date": "2026-09-29",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A012",
+"clinician": "Clinician Ash",
+"date": "2026-09-29",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A017",
+"clinician": "Clinician Ash",
+"date": "2026-09-29",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A018",
+"clinician": "Clinician Ash",
+"date": "2026-09-29",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A021",
+"clinician": "Clinician Ash",
+"date": "2026-09-29",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A022",
+"clinician": "Clinician Ash",
+"date": "2026-09-29",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A023",
+"clinician": "Clinician Ash",
+"date": "2026-09-29",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A010",
+"clinician": "Clinician Ash",
+"date": "2026-09-30",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A014",
+"clinician": "Clinician Ash",
+"date": "2026-09-30",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A002",
+"clinician": "Clinician Ash",
+"date": "2026-10-01",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A003",
+"clinician": "Clinician Ash",
+"date": "2026-10-01",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A006",
+"clinician": "Clinician Ash",
+"date": "2026-10-01",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A008",
+"clinician": "Clinician Ash",
+"date": "2026-10-01",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A009",
+"clinician": "Clinician Ash",
+"date": "2026-10-01",
+"time": null,
+"status": "Canceled"
+},
+{
+"client": "Test Client A019",
+"clinician": "Clinician Ash",
+"date": "2026-10-01",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A001",
+"clinician": "Clinician Ash",
+"date": "2026-10-02",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A007",
+"clinician": "Clinician Ash",
+"date": "2026-10-02",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A024",
+"clinician": "Clinician Ash",
+"date": "2026-10-02",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A012",
+"clinician": "Clinician Ash",
+"date": "2026-10-06",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A018",
+"clinician": "Clinician Ash",
+"date": "2026-10-06",
+"time": null,
+"status": "Late canceled"
+},
+{
+"client": "Test Client A022",
+"clinician": "Clinician Ash",
+"date": "2026-10-06",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A023",
+"clinician": "Clinician Ash",
+"date": "2026-10-06",
+"time": null,
+"status": "Late canceled"
+},
+{
+"client": "Test Client A010",
+"clinician": "Clinician Ash",
+"date": "2026-10-07",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A014",
+"clinician": "Clinician Ash",
+"date": "2026-10-07",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A002",
+"clinician": "Clinician Ash",
+"date": "2026-10-08",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A006",
+"clinician": "Clinician Ash",
+"date": "2026-10-08",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A008",
+"clinician": "Clinician Ash",
+"date": "2026-10-08",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A009",
+"clinician": "Clinician Ash",
+"date": "2026-10-08",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A015",
+"clinician": "Clinician Ash",
+"date": "2026-10-08",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A019",
+"clinician": "Clinician Ash",
+"date": "2026-10-08",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A026",
+"clinician": "Clinician Ash",
+"date": "2026-10-08",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A007",
+"clinician": "Clinician Ash",
+"date": "2026-10-09",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A011",
+"clinician": "Clinician Ash",
+"date": "2026-10-09",
+"time": null,
+"status": "Late canceled"
+},
+{
+"client": "Test Client A024",
+"clinician": "Clinician Ash",
+"date": "2026-10-09",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A004",
+"clinician": "Clinician Ash",
+"date": "2026-10-12",
+"time": null,
+"status": "Clinician canceled"
+},
+{
+"client": "Test Client A020",
+"clinician": "Clinician Ash",
+"date": "2026-10-12",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A005",
+"clinician": "Clinician Ash",
+"date": "2026-10-13",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A012",
+"clinician": "Clinician Ash",
+"date": "2026-10-13",
+"time": null,
+"status": "Canceled"
+},
+{
+"client": "Test Client A018",
+"clinician": "Clinician Ash",
+"date": "2026-10-13",
+"time": null,
+"status": "Canceled"
+},
+{
+"client": "Test Client A021",
+"clinician": "Clinician Ash",
+"date": "2026-10-13",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A022",
+"clinician": "Clinician Ash",
+"date": "2026-10-13",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A023",
+"clinician": "Clinician Ash",
+"date": "2026-10-13",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A010",
+"clinician": "Clinician Ash",
+"date": "2026-10-14",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A014",
+"clinician": "Clinician Ash",
+"date": "2026-10-14",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A002",
+"clinician": "Clinician Ash",
+"date": "2026-10-15",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A003",
+"clinician": "Clinician Ash",
+"date": "2026-10-15",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A006",
+"clinician": "Clinician Ash",
+"date": "2026-10-15",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A008",
+"clinician": "Clinician Ash",
+"date": "2026-10-15",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A009",
+"clinician": "Clinician Ash",
+"date": "2026-10-15",
+"time": null,
+"status": "Canceled"
+},
+{
+"client": "Test Client A019",
+"clinician": "Clinician Ash",
+"date": "2026-10-15",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A001",
+"clinician": "Clinician Ash",
+"date": "2026-10-16",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A007",
+"clinician": "Clinician Ash",
+"date": "2026-10-16",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A024",
+"clinician": "Clinician Ash",
+"date": "2026-10-16",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A012",
+"clinician": "Clinician Ash",
+"date": "2026-10-20",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A018",
+"clinician": "Clinician Ash",
+"date": "2026-10-20",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A022",
+"clinician": "Clinician Ash",
+"date": "2026-10-20",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A023",
+"clinician": "Clinician Ash",
+"date": "2026-10-20",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A010",
+"clinician": "Clinician Ash",
+"date": "2026-10-21",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A014",
+"clinician": "Clinician Ash",
+"date": "2026-10-21",
+"time": null,
+"status": "Canceled"
+},
+{
+"client": "Test Client A002",
+"clinician": "Clinician Ash",
+"date": "2026-10-22",
+"time": null,
+"status": "Late canceled"
+},
+{
+"client": "Test Client A006",
+"clinician": "Clinician Ash",
+"date": "2026-10-22",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A008",
+"clinician": "Clinician Ash",
+"date": "2026-10-22",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A009",
+"clinician": "Clinician Ash",
+"date": "2026-10-22",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A015",
+"clinician": "Clinician Ash",
+"date": "2026-10-22",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A019",
+"clinician": "Clinician Ash",
+"date": "2026-10-22",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A007",
+"clinician": "Clinician Ash",
+"date": "2026-10-23",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A011",
+"clinician": "Clinician Ash",
+"date": "2026-10-23",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A024",
+"clinician": "Clinician Ash",
+"date": "2026-10-23",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A004",
+"clinician": "Clinician Ash",
+"date": "2026-10-26",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A020",
+"clinician": "Clinician Ash",
+"date": "2026-10-26",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A005",
+"clinician": "Clinician Ash",
+"date": "2026-10-27",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A012",
+"clinician": "Clinician Ash",
+"date": "2026-10-27",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A018",
+"clinician": "Clinician Ash",
+"date": "2026-10-27",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A021",
+"clinician": "Clinician Ash",
+"date": "2026-10-27",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A022",
+"clinician": "Clinician Ash",
+"date": "2026-10-27",
+"time": null,
+"status": "No show"
+},
+{
+"client": "Test Client A023",
+"clinician": "Clinician Ash",
+"date": "2026-10-27",
+"time": null,
+"status": "Canceled"
+},
+{
+"client": "Test Client A010",
+"clinician": "Clinician Ash",
+"date": "2026-10-28",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A014",
+"clinician": "Clinician Ash",
+"date": "2026-10-28",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A002",
+"clinician": "Clinician Ash",
+"date": "2026-10-29",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A003",
+"clinician": "Clinician Ash",
+"date": "2026-10-29",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A006",
+"clinician": "Clinician Ash",
+"date": "2026-10-29",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A008",
+"clinician": "Clinician Ash",
+"date": "2026-10-29",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A009",
+"clinician": "Clinician Ash",
+"date": "2026-10-29",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A019",
+"clinician": "Clinician Ash",
+"date": "2026-10-29",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A001",
+"clinician": "Clinician Ash",
+"date": "2026-10-30",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A007",
+"clinician": "Clinician Ash",
+"date": "2026-10-30",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A024",
+"clinician": "Clinician Ash",
+"date": "2026-10-30",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A027",
+"clinician": "Clinician Ash",
+"date": "2026-10-30",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A012",
+"clinician": "Clinician Ash",
+"date": "2026-11-03",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A018",
+"clinician": "Clinician Ash",
+"date": "2026-11-03",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A022",
+"clinician": "Clinician Ash",
+"date": "2026-11-03",
+"time": null,
+"status": "Late canceled"
+},
+{
+"client": "Test Client A023",
+"clinician": "Clinician Ash",
+"date": "2026-11-03",
+"time": null,
+"status": "Late canceled"
+},
+{
+"client": "Test Client A010",
+"clinician": "Clinician Ash",
+"date": "2026-11-04",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A014",
+"clinician": "Clinician Ash",
+"date": "2026-11-04",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A002",
+"clinician": "Clinician Ash",
+"date": "2026-11-05",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A006",
+"clinician": "Clinician Ash",
+"date": "2026-11-05",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A008",
+"clinician": "Clinician Ash",
+"date": "2026-11-05",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A009",
+"clinician": "Clinician Ash",
+"date": "2026-11-05",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A015",
+"clinician": "Clinician Ash",
+"date": "2026-11-05",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A019",
+"clinician": "Clinician Ash",
+"date": "2026-11-05",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A011",
+"clinician": "Clinician Ash",
+"date": "2026-11-06",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A024",
+"clinician": "Clinician Ash",
+"date": "2026-11-06",
+"time": null,
+"status": "Late canceled"
+},
+{
+"client": "Test Client A027",
+"clinician": "Clinician Ash",
+"date": "2026-11-06",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A004",
+"clinician": "Clinician Ash",
+"date": "2026-11-09",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A020",
+"clinician": "Clinician Ash",
+"date": "2026-11-09",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A005",
+"clinician": "Clinician Ash",
+"date": "2026-11-10",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A012",
+"clinician": "Clinician Ash",
+"date": "2026-11-10",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A018",
+"clinician": "Clinician Ash",
+"date": "2026-11-10",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A021",
+"clinician": "Clinician Ash",
+"date": "2026-11-10",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A022",
+"clinician": "Clinician Ash",
+"date": "2026-11-10",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A023",
+"clinician": "Clinician Ash",
+"date": "2026-11-10",
+"time": null,
+"status": "Canceled"
+},
+{
+"client": "Test Client A010",
+"clinician": "Clinician Ash",
+"date": "2026-11-11",
+"time": null,
+"status": "Clinician canceled"
+},
+{
+"client": "Test Client A014",
+"clinician": "Clinician Ash",
+"date": "2026-11-11",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A002",
+"clinician": "Clinician Ash",
+"date": "2026-11-12",
+"time": null,
+"status": "Late canceled"
+},
+{
+"client": "Test Client A003",
+"clinician": "Clinician Ash",
+"date": "2026-11-12",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A006",
+"clinician": "Clinician Ash",
+"date": "2026-11-12",
+"time": null,
+"status": "No show"
+},
+{
+"client": "Test Client A008",
+"clinician": "Clinician Ash",
+"date": "2026-11-12",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A009",
+"clinician": "Clinician Ash",
+"date": "2026-11-12",
+"time": null,
+"status": "No show"
+},
+{
+"client": "Test Client A019",
+"clinician": "Clinician Ash",
+"date": "2026-11-12",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A001",
+"clinician": "Clinician Ash",
+"date": "2026-11-13",
+"time": null,
+"status": "No show"
+},
+{
+"client": "Test Client A024",
+"clinician": "Clinician Ash",
+"date": "2026-11-13",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A028",
+"clinician": "Clinician Ash",
+"date": "2026-11-16",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A012",
+"clinician": "Clinician Ash",
+"date": "2026-11-17",
+"time": null,
+"status": "No show"
+},
+{
+"client": "Test Client A018",
+"clinician": "Clinician Ash",
+"date": "2026-11-17",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A022",
+"clinician": "Clinician Ash",
+"date": "2026-11-17",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A023",
+"clinician": "Clinician Ash",
+"date": "2026-11-17",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A029",
+"clinician": "Clinician Ash",
+"date": "2026-11-17",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A010",
+"clinician": "Clinician Ash",
+"date": "2026-11-18",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A014",
+"clinician": "Clinician Ash",
+"date": "2026-11-18",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A002",
+"clinician": "Clinician Ash",
+"date": "2026-11-19",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A006",
+"clinician": "Clinician Ash",
+"date": "2026-11-19",
+"time": null,
+"status": "Canceled"
+},
+{
+"client": "Test Client A008",
+"clinician": "Clinician Ash",
+"date": "2026-11-19",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A009",
+"clinician": "Clinician Ash",
+"date": "2026-11-19",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A015",
+"clinician": "Clinician Ash",
+"date": "2026-11-19",
+"time": null,
+"status": "Late canceled"
+},
+{
+"client": "Test Client A019",
+"clinician": "Clinician Ash",
+"date": "2026-11-19",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A011",
+"clinician": "Clinician Ash",
+"date": "2026-11-20",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A024",
+"clinician": "Clinician Ash",
+"date": "2026-11-20",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A004",
+"clinician": "Clinician Ash",
+"date": "2026-11-23",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A020",
+"clinician": "Clinician Ash",
+"date": "2026-11-23",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A028",
+"clinician": "Clinician Ash",
+"date": "2026-11-23",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A005",
+"clinician": "Clinician Ash",
+"date": "2026-11-24",
+"time": null,
+"status": "No show"
+},
+{
+"client": "Test Client A012",
+"clinician": "Clinician Ash",
+"date": "2026-11-24",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A018",
+"clinician": "Clinician Ash",
+"date": "2026-11-24",
+"time": null,
+"status": "Clinician canceled"
+},
+{
+"client": "Test Client A021",
+"clinician": "Clinician Ash",
+"date": "2026-11-24",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A022",
+"clinician": "Clinician Ash",
+"date": "2026-11-24",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A023",
+"clinician": "Clinician Ash",
+"date": "2026-11-24",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A030",
+"clinician": "Clinician Ash",
+"date": "2026-11-24",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A010",
+"clinician": "Clinician Ash",
+"date": "2026-11-25",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A014",
+"clinician": "Clinician Ash",
+"date": "2026-11-25",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A002",
+"clinician": "Clinician Ash",
+"date": "2026-11-26",
+"time": null,
+"status": "Late canceled"
+},
+{
+"client": "Test Client A003",
+"clinician": "Clinician Ash",
+"date": "2026-11-26",
+"time": null,
+"status": "Late canceled"
+},
+{
+"client": "Test Client A006",
+"clinician": "Clinician Ash",
+"date": "2026-11-26",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A008",
+"clinician": "Clinician Ash",
+"date": "2026-11-26",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A009",
+"clinician": "Clinician Ash",
+"date": "2026-11-26",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A019",
+"clinician": "Clinician Ash",
+"date": "2026-11-26",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A032",
+"clinician": "Clinician Ash",
+"date": "2026-11-26",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A001",
+"clinician": "Clinician Ash",
+"date": "2026-11-27",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A024",
+"clinician": "Clinician Ash",
+"date": "2026-11-27",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A028",
+"clinician": "Clinician Ash",
+"date": "2026-11-30",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A012",
+"clinician": "Clinician Ash",
+"date": "2026-12-01",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A018",
+"clinician": "Clinician Ash",
+"date": "2026-12-01",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A022",
+"clinician": "Clinician Ash",
+"date": "2026-12-01",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A023",
+"clinician": "Clinician Ash",
+"date": "2026-12-01",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A029",
+"clinician": "Clinician Ash",
+"date": "2026-12-01",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A030",
+"clinician": "Clinician Ash",
+"date": "2026-12-01",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A033",
+"clinician": "Clinician Ash",
+"date": "2026-12-01",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A010",
+"clinician": "Clinician Ash",
+"date": "2026-12-02",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A014",
+"clinician": "Clinician Ash",
+"date": "2026-12-02",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A002",
+"clinician": "Clinician Ash",
+"date": "2026-12-03",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A006",
+"clinician": "Clinician Ash",
+"date": "2026-12-03",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A008",
+"clinician": "Clinician Ash",
+"date": "2026-12-03",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A009",
+"clinician": "Clinician Ash",
+"date": "2026-12-03",
+"time": null,
+"status": "Late canceled"
+},
+{
+"client": "Test Client A015",
+"clinician": "Clinician Ash",
+"date": "2026-12-03",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A019",
+"clinician": "Clinician Ash",
+"date": "2026-12-03",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A031",
+"clinician": "Clinician Ash",
+"date": "2026-12-03",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A032",
+"clinician": "Clinician Ash",
+"date": "2026-12-03",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A011",
+"clinician": "Clinician Ash",
+"date": "2026-12-04",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A024",
+"clinician": "Clinician Ash",
+"date": "2026-12-04",
+"time": null,
+"status": "No show"
+},
+{
+"client": "Test Client A004",
+"clinician": "Clinician Ash",
+"date": "2026-12-07",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A020",
+"clinician": "Clinician Ash",
+"date": "2026-12-07",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A028",
+"clinician": "Clinician Ash",
+"date": "2026-12-07",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A005",
+"clinician": "Clinician Ash",
+"date": "2026-12-08",
+"time": null,
+"status": "No show"
+},
+{
+"client": "Test Client A012",
+"clinician": "Clinician Ash",
+"date": "2026-12-08",
+"time": null,
+"status": "Late canceled"
+},
+{
+"client": "Test Client A018",
+"clinician": "Clinician Ash",
+"date": "2026-12-08",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A021",
+"clinician": "Clinician Ash",
+"date": "2026-12-08",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A022",
+"clinician": "Clinician Ash",
+"date": "2026-12-08",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A023",
+"clinician": "Clinician Ash",
+"date": "2026-12-08",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A030",
+"clinician": "Clinician Ash",
+"date": "2026-12-08",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A010",
+"clinician": "Clinician Ash",
+"date": "2026-12-09",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A014",
+"clinician": "Clinician Ash",
+"date": "2026-12-09",
+"time": null,
+"status": "Canceled"
+},
+{
+"client": "Test Client A002",
+"clinician": "Clinician Ash",
+"date": "2026-12-10",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A003",
+"clinician": "Clinician Ash",
+"date": "2026-12-10",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A006",
+"clinician": "Clinician Ash",
+"date": "2026-12-10",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A008",
+"clinician": "Clinician Ash",
+"date": "2026-12-10",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A009",
+"clinician": "Clinician Ash",
+"date": "2026-12-10",
+"time": null,
+"status": "Canceled"
+},
+{
+"client": "Test Client A019",
+"clinician": "Clinician Ash",
+"date": "2026-12-10",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A031",
+"clinician": "Clinician Ash",
+"date": "2026-12-10",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A032",
+"clinician": "Clinician Ash",
+"date": "2026-12-10",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A001",
+"clinician": "Clinician Ash",
+"date": "2026-12-11",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A024",
+"clinician": "Clinician Ash",
+"date": "2026-12-11",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A034",
+"clinician": "Clinician Ash",
+"date": "2026-12-11",
+"time": null,
+"status": "Show"
+}
+]

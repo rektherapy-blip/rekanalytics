@@ -1,0 +1,85 @@
+Client,Contact,Age,Date of Birth,Sex,Gender Identity,Race,Relationship Status,Employment Status,Preferred Language,City,ZIP
+Test Client A001,,37,06/25/1989,Male,Non-binary,Black or African American,,Employed,English,Sampletown,00000
+Test Client A002,,40,02/11/1986,Male,Non-binary,Hispanic or Latino,,,English,Oak Hollow,00000
+Test Client A003,,18,10/29/2008,Male,Man,White,Single,Employed,English,Sampletown,00000
+Test Client A004,,36,03/17/1990,Female,Woman,White,Married,Employed,English,Riverside Falls,00000
+Test Client A005,,39,04/23/1987,Female,Woman,White,Partnered,Employed,English,Sampletown,00000
+Test Client A006,,48,09/29/1978,Female,Woman,Hispanic or Latino,,Employed,English,Sampletown,00000
+Test Client A007,,37,04/05/1989,Male,Man,White,Single,Student,English,Cedar Point,00000
+Test Client A008,,,,Male,Man,Two or more races,Partnered,Student,English,Riverside Falls,00000
+Test Client A009,,32,03/27/1994,Female,Woman,White,Married,Student,English,Millbrook,00000
+Test Client A010,,40,12/23/1985,Male,Man,White,,Employed,English,Lakeview,00000
+Test Client A011,,59,01/28/1967,Female,Prefer not to say,White,Single,Employed,English,Sampletown,00000
+Test Client A012,,46,04/21/1980,Male,Man,,Married,Student,Spanish,Millbrook,00000
+Test Client A013,,19,05/22/2007,Female,Woman,White,Married,Student,English,Oak Hollow,00000
+Test Client A014,,29,08/10/1997,Male,Man,White,Married,Student,,Sampletown,00000
+Test Client A015,,39,06/30/1987,Male,Man,White,Single,Retired,English,Millbrook,00000
+Test Client A016,,31,04/14/1995,Female,Woman,White,Partnered,Student,English,Riverside Falls,00000
+Test Client A017,,39,05/07/1987,Female,Woman,,Married,Student,English,Sampletown,00000
+Test Client A018,,31,04/13/1995,Female,Woman,White,Partnered,Student,English,Sampletown,00000
+Test Client A019,,44,08/11/1982,Female,Woman,Black or African American,,Student,English,Sampletown,00000
+Test Client A020,,22,06/10/2004,Male,Man,Hispanic or Latino,Single,Student,English,Sampletown,00000
+Test Client A021,,39,10/12/1987,Female,,White,,Employed,English,Sampletown,00000
+Test Client A022,,47,03/30/1979,Female,Woman,White,Partnered,Retired,English,Riverside Falls,00000
+Test Client A023,,38,12/04/1988,Female,Woman,White,,Retired,English,Sampletown,00000
+Test Client A024,,40,06/14/1986,Female,Woman,Black or African American,Single,Student,English,Sampletown,00000
+Test Client A025,,30,04/03/1996,Female,Woman,White,Partnered,Retired,English,Riverside Falls,00000
+Test Client A026,,28,05/12/1998,Male,Man,White,,Retired,Vietnamese,Sampletown,00000
+Test Client A027,,31,12/18/1994,Female,Woman,Asian,,,English,Sampletown,00000
+Test Client A028,,18,06/14/2008,Male,Man,,,Employed,English,Sampletown,00000
+Test Client A029,,22,12/29/2003,Female,Woman,White,,Employed,Vietnamese,Sampletown,00000
+Test Client A030,,32,03/25/1994,Male,Man,White,Married,Student,English,Sampletown,00000
+Test Client A031,,22,03/28/2004,Male,Man,White,Single,,English,Sampletown,00000
+Test Client A032,,31,07/18/1995,Female,Woman,White,Married,Student,English,Sampletown,00000
+Test Client A033,,47,08/27/1979,Female,Woman,Black or African American,,Student,English,Riverside Falls,00000
+Test Client A034,,18,09/10/2008,Male,Man,White,Married,Retired,English,Millbrook,00000
+Test Client A035,,25,05/01/2001,Male,Man,Black or African American,,Student,English,Cedar Point,00000
+Test Client A036,,57,12/19/1968,Female,Woman,White,,,English,Sampletown,00000
+Test Client A037,,46,05/22/1980,Male,Man,Black or African American,Single,,English,Cedar Point,00000
+Test Client A038,,21,01/26/2005,Male,Man,White,Partnered,,English,Oak Hollow,00000
+Test Client A039,,42,10/14/1984,Male,Man,White,,Student,English,Sampletown,00000
+Test Client A040,,49,07/19/1977,Male,Man,Hispanic or Latino,Married,,English,Lakeview,00000
+Test Client A041,,33,08/19/1993,Male,Man,White,Single,Student,English,Riverside Falls,00000
+Test Client A042,,63,11/16/1963,Female,Prefer not to say,White,,Retired,English,Sampletown,00000
+Test Client A043,,43,04/01/1983,Male,Man,Black or African American,Single,Employed,English,Oak Hollow,00000
+Test Client A044,,49,09/20/1977,Female,Woman,Hispanic or Latino,Partnered,,English,Riverside Falls,00000
+Test Client A045,,18,07/18/2008,Male,Man,White,,Student,English,Millbrook,00000
+Test Client A046,,38,11/27/1988,Female,Woman,Black or African American,Partnered,Employed,English,Oak Hollow,00000
+Test Client A047,,24,02/24/2002,Female,Woman,White,Partnered,Student,English,Oak Hollow,00000
+Test Client A048,,37,01/06/1989,Female,Woman,Hispanic or Latino,Married,,English,Sampletown,00000
+Test Client A049,,32,08/27/1994,Male,Man,White,Partnered,Employed,English,Sampletown,00000
+Test Client A050,,25,10/03/2001,Male,Man,Asian,Married,Student,English,Sampletown,00000
+Test Client A051,,45,11/06/1981,Male,Man,White,,Employed,English,Sampletown,00000
+Test Client A052,,44,05/03/1982,Male,Man,Asian,,Retired,English,Lakeview,00000
+Test Client A053,,18,02/27/2008,Female,Woman,Black or African American,Single,,English,Sampletown,00000
+Test Client A054,,54,02/28/1972,Male,Man,White,Partnered,Employed,English,Oak Hollow,00000
+Test Client A055,,37,04/10/1989,Female,Woman,White,,Retired,English,Sampletown,00000
+Test Client A056,,28,10/02/1998,Female,Woman,White,Single,Student,Spanish,Oak Hollow,00000
+Test Client A057,,47,12/08/1979,Female,Woman,White,Married,Retired,English,Riverside Falls,00000
+Test Client A058,,35,10/07/1991,Female,Woman,White,Married,Student,English,Riverside Falls,00000
+Test Client A059,,37,01/25/1989,Female,Woman,Hispanic or Latino,Partnered,Student,Spanish,Riverside Falls,00000
+Test Client A060,,45,07/27/1981,Male,Man,Black or African American,,Employed,English,Oak Hollow,00000
+Test Client A061,,33,02/09/1993,Female,Woman,White,Single,Retired,English,Sampletown,00000
+Test Client A062,,18,10/18/2008,Female,Woman,Black or African American,Single,Student,English,Riverside Falls,00000
+Test Client A063,,,,Male,Man,Asian,Married,Employed,English,Riverside Falls,00000
+Test Client A064,,,,Female,Woman,Hispanic or Latino,Single,,English,Riverside Falls,00000
+Test Client A065,,24,05/07/2002,Female,Non-binary,Black or African American,,Student,Spanish,Sampletown,00000
+Test Client A066,,30,10/02/1996,Male,Man,Asian,Married,Retired,English,Sampletown,00000
+Test Client A067,,41,07/07/1985,Female,Woman,Hispanic or Latino,Married,Student,English,Millbrook,00000
+Test Client A068,,49,06/09/1977,Female,Non-binary,White,Partnered,Employed,English,Oak Hollow,00000
+Test Client A069,,27,02/08/1999,Female,Woman,White,Partnered,Retired,English,Sampletown,00000
+Test Client A070,,29,03/03/1997,Female,Woman,White,Single,Student,English,Sampletown,00000
+Test Client A071,,28,09/21/1998,Male,Man,Black or African American,Married,Retired,English,Riverside Falls,00000
+Test Client A072,,41,04/28/1985,Female,Woman,White,Partnered,,English,Oak Hollow,00000
+Test Client A073,,27,10/05/1999,Male,Man,White,Married,Employed,English,Sampletown,00000
+Test Client A074,,41,08/03/1985,Female,Woman,White,Partnered,Retired,English,Sampletown,00000
+Test Client A075,,33,01/21/1993,Female,Woman,White,,Retired,English,Sampletown,00000
+Test Client A076,,,,Male,Man,White,,Employed,English,Millbrook,00000
+Test Client A077,,25,09/18/2001,Female,Non-binary,Hispanic or Latino,Single,Employed,Spanish,Riverside Falls,00000
+Test Client A078,,47,10/30/1979,Male,Man,White,Married,Employed,English,Sampletown,00000
+Test Client A079,,19,11/18/2007,Male,Prefer not to say,White,,Employed,English,Sampletown,00000
+Test Client A080,,38,07/14/1988,Male,Man,White,Single,Retired,English,Riverside Falls,00000
+Test Client A081,,38,10/04/1988,Male,Man,Hispanic or Latino,Married,Student,English,Millbrook,00000
+Test Client A082,,31,03/14/1995,Female,Woman,Black or African American,Single,,English,Sampletown,00000
+Test Client A083,,,,Male,Man,Black or African American,Single,,English,Riverside Falls,00000
+Test Client A084,,58,06/21/1968,Female,Woman,Hispanic or Latino,Single,Student,English,Millbrook,00000

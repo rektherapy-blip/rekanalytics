@@ -1,0 +1,92 @@
+/* Practice Insights product page and privacy page. Builds on site.css. */
+.links a[aria-current="page"] { color: var(--ink); text-decoration: underline; text-decoration-color: var(--saffron); text-decoration-thickness: 2px; text-underline-offset: 6px; }
+
+.eyebrow { font-family: var(--display); font-weight: 650; font-size: .85rem; letter-spacing: .1em; text-transform: uppercase; color: var(--teal-deep); }
+
+/* Hero */
+.p-hero { padding: clamp(2.2rem, 5vw, 4.5rem) 0 clamp(3rem, 6vw, 5rem); }
+.p-hero-grid { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.15fr); gap: clamp(1.5rem, 4vw, 3.5rem); align-items: center; }
+.p-hero h1 { font-size: clamp(2.5rem, 4.8vw, 4.2rem); font-variation-settings: 'opsz' 96; line-height: 1.02; letter-spacing: -0.036em; text-wrap: balance; margin-top: .8rem; }
+.p-hero .sub { max-width: 44ch; margin-top: 1.4rem; font-size: 1.2rem; color: var(--muted); }
+.p-hero-actions { display: flex; flex-wrap: wrap; gap: .8rem; margin-top: 2rem; }
+.p-hero-note { margin-top: 1.3rem; font-size: .95rem; color: var(--muted); display: flex; gap: .55rem; align-items: center; }
+.p-hero-note svg { width: 16px; height: 16px; fill: var(--teal); flex: none; }
+.shot { background: var(--white); border: 1px solid var(--line); border-radius: 16px; box-shadow: 0 24px 60px -30px rgba(15, 30, 46, .45); overflow: hidden; }
+.shot img { width: 100%; height: auto; }
+.shot figcaption { font-family: var(--display); font-size: .85rem; color: var(--muted); padding: .6rem .9rem; border-top: 1px solid var(--line); }
+
+/* What you'll see */
+.see-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 1.2rem; margin-top: 2.6rem; }
+.see { background: var(--white); border: 1px solid var(--line); border-radius: 16px; padding: 1.5rem 1.5rem 1.4rem; }
+.see h3 { font-size: 1.35rem; letter-spacing: -0.02em; }
+.see p { margin-top: .5rem; color: var(--muted); }
+.see ul { margin-top: .8rem; display: grid; gap: .35rem; }
+.see li { padding-left: 1.2rem; position: relative; }
+.see li::before { content: ""; position: absolute; left: 0; top: .62em; width: .5rem; height: .5rem; border-radius: 2px; background: var(--teal); }
+.see.alt li::before { background: var(--saffron); }
+.see-shots { display: grid; grid-template-columns: minmax(0, 2fr) minmax(0, 1fr); gap: 1.2rem; margin-top: 1.2rem; align-items: start; }
+
+/* How it works */
+.steps-p { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 1.4rem; margin-top: 2.6rem; counter-reset: step; }
+.steps-p li { counter-increment: step; border-top: 2px solid var(--ink); padding-top: 1rem; }
+.steps-p li::before { content: counter(step); font-family: var(--display); font-weight: 800; font-size: 2.2rem; line-height: 1; color: var(--teal); display: block; margin-bottom: .6rem; }
+.steps-p h3 { font-size: 1.2rem; letter-spacing: -0.015em; }
+.steps-p p { margin-top: .4rem; color: var(--muted); font-size: 1rem; }
+
+/* Files stay with you */
+.private { background: var(--ink); color: var(--paper); }
+.private h2, .private h3 { color: var(--paper); }
+.private .eyebrow { color: var(--saffron); }
+.private .lede { color: rgba(245, 246, 243, .8); }
+.private-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: clamp(1.2rem, 3vw, 2.6rem); margin-top: 2.6rem; }
+.private-grid h3 { font-size: 1.25rem; letter-spacing: -0.015em; }
+.private-grid p { margin-top: .5rem; color: rgba(245, 246, 243, .78); }
+.verify { margin-top: 2.6rem; background: rgba(245, 246, 243, .07); border: 1px solid rgba(245, 246, 243, .18); border-radius: 16px; padding: 1.5rem; }
+.verify h3 { font-size: 1.2rem; }
+.verify ol { margin-top: .7rem; list-style: decimal; padding-left: 1.3rem; display: grid; gap: .45rem; color: rgba(245, 246, 243, .85); }
+.private a { color: var(--saffron); }
+.private .not-legal { margin-top: 1.6rem; font-size: .95rem; color: rgba(245, 246, 243, .7); max-width: 75ch; }
+
+/* Who it's for */
+.who-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 1.2rem; margin-top: 2.6rem; }
+.who { border: 1px solid var(--line); border-radius: 16px; padding: 1.4rem; background: rgba(255, 255, 255, .6); }
+.who h3 { font-size: 1.2rem; }
+.who p { margin-top: .45rem; color: var(--muted); }
+.who-not { margin-top: 1.6rem; color: var(--muted); max-width: 70ch; }
+
+/* Pilot */
+.pilot { background: rgba(221, 231, 227, 0.82); }
+.pilot-grid { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.05fr); gap: clamp(2rem, 6vw, 5rem); align-items: start; }
+.pilot .lede { color: var(--ink); }
+.pilot-list { margin-top: 1.6rem; display: grid; gap: .6rem; }
+.pilot-list li { padding-left: 1.4rem; position: relative; }
+.pilot-list li::before { content: ""; position: absolute; left: 0; top: .55em; width: .65rem; height: .65rem; border-radius: 50%; background: var(--teal); }
+.form { background: var(--white); border-radius: 16px; padding: clamp(1.4rem, 3vw, 2.2rem); border: 1px solid rgba(15, 30, 46, .1); }
+.check { display: flex; gap: .7rem; align-items: flex-start; margin: .4rem 0 1rem; font-size: .98rem; }
+.check input { width: 1.15rem; height: 1.15rem; margin-top: .25rem; accent-color: var(--teal); flex: none; }
+.form-error { display: none; margin-top: 1rem; color: #9A3412; font-family: var(--display); font-weight: 600; }
+.form-error.show, #fsuccess.show { display: block; }
+.hide { display: none !important; }
+
+/* Privacy page */
+.prose { max-width: 760px; }
+.prose h1 { font-size: clamp(2.2rem, 4vw, 3.2rem); letter-spacing: -0.03em; line-height: 1.05; }
+.prose h2 { font-size: 1.5rem; letter-spacing: -0.015em; margin-top: 2.4rem; max-width: none; }
+.prose p, .prose ul { margin-top: .9rem; }
+.prose ul { list-style: disc; padding-left: 1.3rem; }
+.prose li + li { margin-top: .35rem; }
+.prose .updated { color: var(--muted); margin-top: .6rem; font-family: var(--display); font-size: .95rem; }
+.prose a { color: var(--teal-deep); }
+
+.tm { font-size: .88rem; width: 100%; color: rgba(245, 246, 243, .6); }
+
+@media (max-width: 900px) {
+  .p-hero-grid, .pilot-grid { grid-template-columns: 1fr; }
+  .see-grid, .private-grid, .who-grid { grid-template-columns: 1fr; }
+  .steps-p { grid-template-columns: 1fr 1fr; }
+  .see-shots { grid-template-columns: 1fr; }
+}
+@media (max-width: 560px) {
+  .steps-p { grid-template-columns: 1fr; }
+  .frow { grid-template-columns: 1fr; }
+}

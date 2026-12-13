@@ -1,0 +1,3102 @@
+[
+{
+"client": "Test Client A001",
+"clientType": "Adult",
+"added": "2025-09-18",
+"clinician": "Clinician Ash",
+"last": "2026-04-21",
+"next": null,
+"status": "Inactive",
+"payer": "Summit Mutual"
+},
+{
+"client": "Test Client A002",
+"clientType": "Adult",
+"added": "2025-03-20",
+"clinician": "Clinician Ash",
+"last": "2026-06-22",
+"next": null,
+"status": "Inactive",
+"payer": "Lakeshore Care Plan"
+},
+{
+"client": "Test Client A003",
+"clientType": "Adult",
+"added": "2025-10-03",
+"clinician": "Clinician Ash",
+"last": "2026-05-05",
+"next": null,
+"status": "Inactive",
+"payer": "Prairie Benefits"
+},
+{
+"client": "Test Client A004",
+"clientType": "Adult",
+"added": "2025-11-06",
+"clinician": "Clinician Ash",
+"last": "2026-11-20",
+"next": null,
+"status": "Active",
+"payer": "Northwind Health"
+},
+{
+"client": "Test Client A005",
+"clientType": "Adult",
+"added": "2024-12-12",
+"clinician": "Clinician Ash",
+"last": "2026-01-05",
+"next": null,
+"status": "Inactive",
+"payer": "Summit Mutual"
+},
+{
+"client": "Test Client A006",
+"clientType": "Adult",
+"added": "2025-05-31",
+"clinician": "Clinician Ash",
+"last": "2026-11-30",
+"next": null,
+"status": "Active",
+"payer": null
+},
+{
+"client": "Test Client A007",
+"clientType": "Adult",
+"added": "2025-04-19",
+"clinician": "Clinician Ash",
+"last": "2026-12-08",
+"next": null,
+"status": "Active",
+"payer": null
+},
+{
+"client": "Test Client A008",
+"clientType": "Adult",
+"added": "2024-12-27",
+"clinician": "Clinician Ash",
+"last": "2026-06-22",
+"next": null,
+"status": "Inactive",
+"payer": "Northwind Health"
+},
+{
+"client": "Test Client A009",
+"clientType": "Adult",
+"added": "2025-08-11",
+"clinician": "Clinician Ash",
+"last": "2026-05-26",
+"next": null,
+"status": "Inactive",
+"payer": "Summit Mutual"
+},
+{
+"client": "Test Client A010",
+"clientType": "Adult",
+"added": "2025-04-22",
+"clinician": "Clinician Ash",
+"last": "2026-08-13",
+"next": null,
+"status": "Inactive",
+"payer": "Lakeshore Care Plan"
+},
+{
+"client": "Test Client A011",
+"clientType": "Adult",
+"added": "2025-08-12",
+"clinician": "Clinician Ash",
+"last": "2026-09-09",
+"next": null,
+"status": "Inactive",
+"payer": "Prairie Benefits"
+},
+{
+"client": "Test Client A012",
+"clientType": "Adult",
+"added": "2025-05-18",
+"clinician": "Clinician Ash",
+"last": "2026-12-10",
+"next": null,
+"status": "Active",
+"payer": "Northwind Health"
+},
+{
+"client": "Test Client A013",
+"clientType": "Adult",
+"added": "2025-01-12",
+"clinician": "Clinician Ash",
+"last": "2026-12-01",
+"next": null,
+"status": "Active",
+"payer": null
+},
+{
+"client": "Test Client A014",
+"clientType": "Adult",
+"added": "2025-08-13",
+"clinician": "Clinician Ash",
+"last": "2026-05-13",
+"next": null,
+"status": "Inactive",
+"payer": "Lakeshore Care Plan"
+},
+{
+"client": "Test Client A015",
+"clientType": "Adult",
+"added": "2025-06-24",
+"clinician": "Clinician Ash",
+"last": "2026-05-18",
+"next": null,
+"status": "Inactive",
+"payer": "Prairie Benefits"
+},
+{
+"client": "Test Client A016",
+"clientType": "Adult",
+"added": "2025-06-18",
+"clinician": "Clinician Ash",
+"last": "2026-07-08",
+"next": null,
+"status": "Inactive",
+"payer": "Northwind Health"
+},
+{
+"client": "Test Client A017",
+"clientType": "Adult",
+"added": "2024-11-26",
+"clinician": "Clinician Ash",
+"last": "2026-12-10",
+"next": null,
+"status": "Active",
+"payer": null
+},
+{
+"client": "Test Client A018",
+"clientType": "Adult",
+"added": "2025-01-04",
+"clinician": "Clinician Ash",
+"last": "2026-04-15",
+"next": null,
+"status": "Inactive",
+"payer": "Lakeshore Care Plan"
+},
+{
+"client": "Test Client A019",
+"clientType": "Adult",
+"added": "2025-10-04",
+"clinician": "Clinician Ash",
+"last": "2026-05-04",
+"next": null,
+"status": "Inactive",
+"payer": "Prairie Benefits"
+},
+{
+"client": "Test Client A020",
+"clientType": "Adult",
+"added": "2024-12-20",
+"clinician": "Clinician Ash",
+"last": "2026-05-07",
+"next": null,
+"status": "Inactive",
+"payer": null
+},
+{
+"client": "Test Client A021",
+"clientType": "Adult",
+"added": "2024-12-09",
+"clinician": "Clinician Ash",
+"last": "2026-05-08",
+"next": null,
+"status": "Inactive",
+"payer": null
+},
+{
+"client": "Test Client A022",
+"clientType": "Adult",
+"added": "2025-05-22",
+"clinician": "Clinician Ash",
+"last": "2026-03-24",
+"next": null,
+"status": "Inactive",
+"payer": null
+},
+{
+"client": "Test Client A023",
+"clientType": "Adult",
+"added": "2025-06-11",
+"clinician": "Clinician Ash",
+"last": "2026-08-11",
+"next": null,
+"status": "Inactive",
+"payer": null
+},
+{
+"client": "Test Client A024",
+"clientType": "Adult",
+"added": "2025-10-09",
+"clinician": "Clinician Ash",
+"last": "2026-12-07",
+"next": null,
+"status": "Active",
+"payer": null
+},
+{
+"client": "Test Client A025",
+"clientType": "Adult",
+"added": "2025-07-05",
+"clinician": "Clinician Ash",
+"last": "2026-12-08",
+"next": null,
+"status": "Active",
+"payer": null
+},
+{
+"client": "Test Client A026",
+"clientType": "Adult",
+"added": "2024-12-13",
+"clinician": "Clinician Ash",
+"last": "2026-10-05",
+"next": null,
+"status": "Inactive",
+"payer": "Lakeshore Care Plan"
+},
+{
+"client": "Test Client A027",
+"clientType": "Adult",
+"added": "2025-07-05",
+"clinician": "Clinician Ash",
+"last": "2026-03-24",
+"next": null,
+"status": "Inactive",
+"payer": null
+},
+{
+"client": "Test Client A028",
+"clientType": "Adult",
+"added": "2025-12-17",
+"clinician": "Clinician Ash",
+"last": "2025-12-30",
+"next": null,
+"status": "Inactive",
+"payer": null
+},
+{
+"client": "Test Client A029",
+"clientType": "Adult",
+"added": "2025-12-22",
+"clinician": "Clinician Ash",
+"last": "2026-12-10",
+"next": null,
+"status": "Active",
+"payer": "Summit Mutual"
+},
+{
+"client": "Test Client A030",
+"clientType": "Adult",
+"added": "2025-12-20",
+"clinician": "Clinician Ash",
+"last": "2025-12-24",
+"next": null,
+"status": "Inactive",
+"payer": null
+},
+{
+"client": "Test Client A031",
+"clientType": "Adult",
+"added": "2025-12-25",
+"clinician": "Clinician Ash",
+"last": "2026-08-11",
+"next": null,
+"status": "Inactive",
+"payer": "Prairie Benefits"
+},
+{
+"client": "Test Client A032",
+"clientType": "Adult",
+"added": "2025-12-31",
+"clinician": "Clinician Ash",
+"last": "2026-01-14",
+"next": null,
+"status": "Inactive",
+"payer": null
+},
+{
+"client": "Test Client A033",
+"clientType": "Adult",
+"added": "2026-01-08",
+"clinician": "Clinician Ash",
+"last": "2026-12-11",
+"next": null,
+"status": "Active",
+"payer": null
+},
+{
+"client": "Test Client A034",
+"clientType": "Adult",
+"added": "2026-01-03",
+"clinician": "Clinician Ash",
+"last": "2026-12-07",
+"next": null,
+"status": "Active",
+"payer": null
+},
+{
+"client": "Test Client A035",
+"clientType": "Adult",
+"added": "2026-01-12",
+"clinician": "Clinician Ash",
+"last": "2026-12-01",
+"next": null,
+"status": "Active",
+"payer": "Prairie Benefits"
+},
+{
+"client": "Test Client A036",
+"clientType": "Adult",
+"added": "2026-01-30",
+"clinician": "Clinician Ash",
+"last": "2026-04-14",
+"next": null,
+"status": "Inactive",
+"payer": "Northwind Health"
+},
+{
+"client": "Test Client A037",
+"clientType": "Adult",
+"added": "2026-02-05",
+"clinician": "Clinician Ash",
+"last": "2026-02-10",
+"next": null,
+"status": "Inactive",
+"payer": null
+},
+{
+"client": "Test Client A038",
+"clientType": "Adult",
+"added": "2026-02-18",
+"clinician": "Clinician Ash",
+"last": "2026-10-15",
+"next": null,
+"status": "Active",
+"payer": null
+},
+{
+"client": "Test Client A039",
+"clientType": "Adult",
+"added": "2026-02-20",
+"clinician": "Clinician Ash",
+"last": "2026-03-19",
+"next": null,
+"status": "Inactive",
+"payer": "Prairie Benefits"
+},
+{
+"client": "Test Client A040",
+"clientType": "Adult",
+"added": "2026-02-23",
+"clinician": "Clinician Ash",
+"last": "2026-03-17",
+"next": null,
+"status": "Inactive",
+"payer": "Northwind Health"
+},
+{
+"client": "Test Client A041",
+"clientType": "Adult",
+"added": "2026-03-20",
+"clinician": "Clinician Ash",
+"last": "2026-11-17",
+"next": null,
+"status": "Active",
+"payer": "Summit Mutual"
+},
+{
+"client": "Test Client A042",
+"clientType": "Adult",
+"added": "2026-03-27",
+"clinician": "Clinician Ash",
+"last": "2026-05-26",
+"next": null,
+"status": "Inactive",
+"payer": "Lakeshore Care Plan"
+},
+{
+"client": "Test Client A043",
+"clientType": "Adult",
+"added": "2026-04-03",
+"clinician": "Clinician Ash",
+"last": "2026-12-10",
+"next": null,
+"status": "Active",
+"payer": null
+},
+{
+"client": "Test Client A044",
+"clientType": "Adult",
+"added": "2026-04-26",
+"clinician": "Clinician Ash",
+"last": "2026-05-14",
+"next": null,
+"status": "Inactive",
+"payer": "Northwind Health"
+},
+{
+"client": "Test Client A045",
+"clientType": "Adult",
+"added": "2026-05-07",
+"clinician": "Clinician Ash",
+"last": "2026-05-19",
+"next": null,
+"status": "Inactive",
+"payer": null
+},
+{
+"client": "Test Client A046",
+"clientType": "Adult",
+"added": "2026-05-07",
+"clinician": "Clinician Ash",
+"last": "2026-05-07",
+"next": null,
+"status": "Inactive",
+"payer": "Lakeshore Care Plan"
+},
+{
+"client": "Test Client A047",
+"clientType": "Adult",
+"added": "2026-05-11",
+"clinician": "Clinician Ash",
+"last": "2026-12-10",
+"next": null,
+"status": "Active",
+"payer": "Prairie Benefits"
+},
+{
+"client": "Test Client A048",
+"clientType": "Adult",
+"added": "2026-05-28",
+"clinician": "Clinician Ash",
+"last": "2026-12-10",
+"next": null,
+"status": "Active",
+"payer": null
+},
+{
+"client": "Test Client A049",
+"clientType": "Adult",
+"added": "2026-06-07",
+"clinician": "Clinician Ash",
+"last": "2026-07-07",
+"next": null,
+"status": "Inactive",
+"payer": "Summit Mutual"
+},
+{
+"client": "Test Client A050",
+"clientType": "Adult",
+"added": "2026-06-10",
+"clinician": "Clinician Ash",
+"last": "2026-10-19",
+"next": null,
+"status": "Active",
+"payer": null
+},
+{
+"client": "Test Client A051",
+"clientType": "Adult",
+"added": "2026-06-18",
+"clinician": "Clinician Ash",
+"last": "2026-10-06",
+"next": null,
+"status": "Inactive",
+"payer": null
+},
+{
+"client": "Test Client A052",
+"clientType": "Adult",
+"added": "2026-06-28",
+"clinician": "Clinician Ash",
+"last": "2026-06-29",
+"next": null,
+"status": "Inactive",
+"payer": "Northwind Health"
+},
+{
+"client": "Test Client A053",
+"clientType": "Adult",
+"added": "2026-07-06",
+"clinician": "Clinician Ash",
+"last": "2026-09-04",
+"next": null,
+"status": "Inactive",
+"payer": "Summit Mutual"
+},
+{
+"client": "Test Client A054",
+"clientType": "Adult",
+"added": "2026-07-05",
+"clinician": "Clinician Ash",
+"last": "2026-07-08",
+"next": null,
+"status": "Inactive",
+"payer": null
+},
+{
+"client": "Test Client A055",
+"clientType": "Adult",
+"added": "2026-07-05",
+"clinician": "Clinician Ash",
+"last": "2026-12-11",
+"next": null,
+"status": "Active",
+"payer": "Prairie Benefits"
+},
+{
+"client": "Test Client A056",
+"clientType": "Adult",
+"added": "2026-07-22",
+"clinician": "Clinician Ash",
+"last": "2026-08-04",
+"next": null,
+"status": "Inactive",
+"payer": null
+},
+{
+"client": "Test Client A057",
+"clientType": "Adult",
+"added": "2026-07-25",
+"clinician": "Clinician Ash",
+"last": "2026-11-24",
+"next": null,
+"status": "Active",
+"payer": "Summit Mutual"
+},
+{
+"client": "Test Client A058",
+"clientType": "Adult",
+"added": "2026-08-06",
+"clinician": "Clinician Ash",
+"last": "2026-12-10",
+"next": null,
+"status": "Active",
+"payer": null
+},
+{
+"client": "Test Client A059",
+"clientType": "Adult",
+"added": "2026-08-23",
+"clinician": "Clinician Ash",
+"last": "2026-09-16",
+"next": null,
+"status": "Inactive",
+"payer": "Prairie Benefits"
+},
+{
+"client": "Test Client A060",
+"clientType": "Adult",
+"added": "2026-09-01",
+"clinician": "Clinician Ash",
+"last": "2026-12-11",
+"next": null,
+"status": "Active",
+"payer": "Northwind Health"
+},
+{
+"client": "Test Client A061",
+"clientType": "Adult",
+"added": "2026-09-10",
+"clinician": "Clinician Ash",
+"last": "2026-12-08",
+"next": null,
+"status": "Active",
+"payer": "Summit Mutual"
+},
+{
+"client": "Test Client A062",
+"clientType": "Adult",
+"added": "2026-09-20",
+"clinician": "Clinician Ash",
+"last": "2026-11-30",
+"next": null,
+"status": "Active",
+"payer": null
+},
+{
+"client": "Test Client A063",
+"clientType": "Adult",
+"added": "2026-09-25",
+"clinician": "Clinician Ash",
+"last": "2026-12-08",
+"next": null,
+"status": "Active",
+"payer": null
+},
+{
+"client": "Test Client A064",
+"clientType": "Adult",
+"added": "2026-10-05",
+"clinician": "Clinician Ash",
+"last": "2026-12-02",
+"next": null,
+"status": "Active",
+"payer": null
+},
+{
+"client": "Test Client A065",
+"clientType": "Adult",
+"added": "2026-10-13",
+"clinician": "Clinician Ash",
+"last": "2026-11-30",
+"next": null,
+"status": "Active",
+"payer": "Summit Mutual"
+},
+{
+"client": "Test Client A066",
+"clientType": "Adult",
+"added": "2026-10-16",
+"clinician": "Clinician Ash",
+"last": "2026-10-16",
+"next": null,
+"status": "Active",
+"payer": null
+},
+{
+"client": "Test Client A067",
+"clientType": "Adult",
+"added": "2026-10-20",
+"clinician": "Clinician Ash",
+"last": "2026-12-02",
+"next": null,
+"status": "Active",
+"payer": null
+},
+{
+"client": "Test Client A068",
+"clientType": "Adult",
+"added": "2026-10-23",
+"clinician": "Clinician Ash",
+"last": "2026-11-12",
+"next": null,
+"status": "Active",
+"payer": null
+},
+{
+"client": "Test Client A069",
+"clientType": "Adult",
+"added": "2026-10-31",
+"clinician": "Clinician Ash",
+"last": "2026-11-30",
+"next": null,
+"status": "Active",
+"payer": "Summit Mutual"
+},
+{
+"client": "Test Client A070",
+"clientType": "Adult",
+"added": "2026-10-31",
+"clinician": "Clinician Ash",
+"last": "2026-12-07",
+"next": null,
+"status": "Active",
+"payer": "Lakeshore Care Plan"
+},
+{
+"client": "Test Client A071",
+"clientType": "Adult",
+"added": "2026-10-30",
+"clinician": "Clinician Ash",
+"last": "2026-11-16",
+"next": null,
+"status": "Active",
+"payer": null
+},
+{
+"client": "Test Client A072",
+"clientType": "Adult",
+"added": "2026-11-12",
+"clinician": "Clinician Ash",
+"last": "2026-12-08",
+"next": null,
+"status": "Active",
+"payer": "Northwind Health"
+},
+{
+"client": "Test Client A073",
+"clientType": "Adult",
+"added": "2026-11-07",
+"clinician": "Clinician Ash",
+"last": "2026-11-19",
+"next": null,
+"status": "Active",
+"payer": null
+},
+{
+"client": "Test Client A074",
+"clientType": "Adult",
+"added": "2026-11-11",
+"clinician": "Clinician Ash",
+"last": "2026-12-02",
+"next": null,
+"status": "Active",
+"payer": null
+},
+{
+"client": "Test Client A075",
+"clientType": "Adult",
+"added": "2026-11-06",
+"clinician": "Clinician Ash",
+"last": "2026-12-04",
+"next": null,
+"status": "Active",
+"payer": null
+},
+{
+"client": "Test Client A076",
+"clientType": "Adult",
+"added": "2026-11-21",
+"clinician": "Clinician Ash",
+"last": "2026-12-10",
+"next": null,
+"status": "Active",
+"payer": null
+},
+{
+"client": "Test Client A077",
+"clientType": "Adult",
+"added": "2026-11-21",
+"clinician": "Clinician Ash",
+"last": "2026-11-24",
+"next": null,
+"status": "Active",
+"payer": "Summit Mutual"
+},
+{
+"client": "Test Client A078",
+"clientType": "Adult",
+"added": "2026-11-30",
+"clinician": "Clinician Ash",
+"last": "2026-12-01",
+"next": null,
+"status": "Active",
+"payer": null
+},
+{
+"client": "Test Client B079",
+"clientType": "Couple",
+"added": "2025-05-12",
+"clinician": "Clinician Birch",
+"last": "2026-10-13",
+"next": null,
+"status": "Active",
+"payer": null
+},
+{
+"client": "Test Client B080",
+"clientType": "Couple",
+"added": "2024-12-30",
+"clinician": "Clinician Birch",
+"last": "2026-02-25",
+"next": null,
+"status": "Inactive",
+"payer": "Northwind Health"
+},
+{
+"client": "Test Client B081",
+"clientType": "Couple",
+"added": "2024-12-26",
+"clinician": "Clinician Birch",
+"last": "2026-12-10",
+"next": null,
+"status": "Active",
+"payer": null
+},
+{
+"client": "Test Client B082",
+"clientType": "Adult",
+"added": "2024-12-27",
+"clinician": "Clinician Birch",
+"last": "2026-08-07",
+"next": null,
+"status": "Inactive",
+"payer": "Lakeshore Care Plan"
+},
+{
+"client": "Test Client B083",
+"clientType": "Couple",
+"added": "2025-03-18",
+"clinician": "Clinician Birch",
+"last": "2026-05-14",
+"next": null,
+"status": "Inactive",
+"payer": null
+},
+{
+"client": "Test Client B084",
+"clientType": "Adult",
+"added": "2024-11-29",
+"clinician": "Clinician Birch",
+"last": "2026-12-10",
+"next": null,
+"status": "Active",
+"payer": "Northwind Health"
+},
+{
+"client": "Test Client B085",
+"clientType": "Adult",
+"added": "2024-12-05",
+"clinician": "Clinician Birch",
+"last": "2026-12-03",
+"next": null,
+"status": "Active",
+"payer": null
+},
+{
+"client": "Test Client B086",
+"clientType": "Adult",
+"added": "2025-10-07",
+"clinician": "Clinician Birch",
+"last": "2026-03-30",
+"next": null,
+"status": "Inactive",
+"payer": "Lakeshore Care Plan"
+},
+{
+"client": "Test Client B087",
+"clientType": "Couple",
+"added": "2025-09-19",
+"clinician": "Clinician Birch",
+"last": "2026-12-01",
+"next": null,
+"status": "Active",
+"payer": null
+},
+{
+"client": "Test Client B088",
+"clientType": "Adult",
+"added": "2025-06-16",
+"clinician": "Clinician Birch",
+"last": "2026-12-04",
+"next": null,
+"status": "Active",
+"payer": null
+},
+{
+"client": "Test Client B089",
+"clientType": "Adult",
+"added": "2025-09-23",
+"clinician": "Clinician Birch",
+"last": "2026-10-07",
+"next": null,
+"status": "Inactive",
+"payer": "Summit Mutual"
+},
+{
+"client": "Test Client B090",
+"clientType": "Couple",
+"added": "2025-10-22",
+"clinician": "Clinician Birch",
+"last": "2026-12-02",
+"next": null,
+"status": "Active",
+"payer": "Lakeshore Care Plan"
+},
+{
+"client": "Test Client B091",
+"clientType": "Couple",
+"added": "2025-03-16",
+"clinician": "Clinician Birch",
+"last": "2026-12-11",
+"next": null,
+"status": "Active",
+"payer": null
+},
+{
+"client": "Test Client B092",
+"clientType": "Adult",
+"added": "2025-06-04",
+"clinician": "Clinician Birch",
+"last": "2026-04-10",
+"next": null,
+"status": "Inactive",
+"payer": "Northwind Health"
+},
+{
+"client": "Test Client B093",
+"clientType": "Couple",
+"added": "2025-01-12",
+"clinician": "Clinician Birch",
+"last": "2026-01-15",
+"next": null,
+"status": "Inactive",
+"payer": "Summit Mutual"
+},
+{
+"client": "Test Client B094",
+"clientType": "Couple",
+"added": "2025-02-08",
+"clinician": "Clinician Birch",
+"last": "2026-10-21",
+"next": null,
+"status": "Active",
+"payer": "Lakeshore Care Plan"
+},
+{
+"client": "Test Client B095",
+"clientType": "Couple",
+"added": "2025-09-26",
+"clinician": "Clinician Birch",
+"last": "2026-11-24",
+"next": null,
+"status": "Active",
+"payer": null
+},
+{
+"client": "Test Client B096",
+"clientType": "Adult",
+"added": "2025-09-14",
+"clinician": "Clinician Birch",
+"last": "2026-12-11",
+"next": null,
+"status": "Active",
+"payer": "Northwind Health"
+},
+{
+"client": "Test Client B097",
+"clientType": "Adult",
+"added": "2025-01-15",
+"clinician": "Clinician Birch",
+"last": "2026-05-29",
+"next": null,
+"status": "Inactive",
+"payer": "Summit Mutual"
+},
+{
+"client": "Test Client B098",
+"clientType": "Adult",
+"added": "2025-05-08",
+"clinician": "Clinician Birch",
+"last": "2026-02-16",
+"next": null,
+"status": "Inactive",
+"payer": "Lakeshore Care Plan"
+},
+{
+"client": "Test Client B099",
+"clientType": "Couple",
+"added": "2025-01-13",
+"clinician": "Clinician Birch",
+"last": "2026-12-11",
+"next": null,
+"status": "Active",
+"payer": "Prairie Benefits"
+},
+{
+"client": "Test Client B100",
+"clientType": "Adult",
+"added": "2025-07-11",
+"clinician": "Clinician Birch",
+"last": "2026-04-23",
+"next": null,
+"status": "Inactive",
+"payer": "Northwind Health"
+},
+{
+"client": "Test Client B101",
+"clientType": "Couple",
+"added": "2025-12-14",
+"clinician": "Clinician Birch",
+"last": "2026-11-30",
+"next": null,
+"status": "Active",
+"payer": "Summit Mutual"
+},
+{
+"client": "Test Client B102",
+"clientType": "Couple",
+"added": "2025-12-20",
+"clinician": "Clinician Birch",
+"last": "2026-08-12",
+"next": null,
+"status": "Inactive",
+"payer": "Lakeshore Care Plan"
+},
+{
+"client": "Test Client B103",
+"clientType": "Couple",
+"added": "2025-12-29",
+"clinician": "Clinician Birch",
+"last": "2025-12-30",
+"next": null,
+"status": "Inactive",
+"payer": null
+},
+{
+"client": "Test Client B104",
+"clientType": "Adult",
+"added": "2026-01-03",
+"clinician": "Clinician Birch",
+"last": "2026-10-15",
+"next": null,
+"status": "Active",
+"payer": null
+},
+{
+"client": "Test Client B105",
+"clientType": "Couple",
+"added": "2026-01-16",
+"clinician": "Clinician Birch",
+"last": "2026-08-20",
+"next": null,
+"status": "Inactive",
+"payer": "Summit Mutual"
+},
+{
+"client": "Test Client B106",
+"clientType": "Adult",
+"added": "2026-01-18",
+"clinician": "Clinician Birch",
+"last": "2026-03-03",
+"next": null,
+"status": "Inactive",
+"payer": "Lakeshore Care Plan"
+},
+{
+"client": "Test Client B107",
+"clientType": "Adult",
+"added": "2026-01-22",
+"clinician": "Clinician Birch",
+"last": "2026-01-22",
+"next": null,
+"status": "Inactive",
+"payer": null
+},
+{
+"client": "Test Client B108",
+"clientType": "Couple",
+"added": "2026-02-21",
+"clinician": "Clinician Birch",
+"last": "2026-11-26",
+"next": null,
+"status": "Active",
+"payer": "Northwind Health"
+},
+{
+"client": "Test Client B109",
+"clientType": "Adult",
+"added": "2026-02-26",
+"clinician": "Clinician Birch",
+"last": "2026-06-03",
+"next": null,
+"status": "Inactive",
+"payer": "Summit Mutual"
+},
+{
+"client": "Test Client B110",
+"clientType": "Adult",
+"added": "2026-03-17",
+"clinician": "Clinician Birch",
+"last": "2026-12-08",
+"next": null,
+"status": "Active",
+"payer": "Lakeshore Care Plan"
+},
+{
+"client": "Test Client B111",
+"clientType": "Adult",
+"added": "2026-03-18",
+"clinician": "Clinician Birch",
+"last": "2026-12-08",
+"next": null,
+"status": "Active",
+"payer": null
+},
+{
+"client": "Test Client B112",
+"clientType": "Adult",
+"added": "2026-03-21",
+"clinician": "Clinician Birch",
+"last": "2026-12-02",
+"next": null,
+"status": "Active",
+"payer": null
+},
+{
+"client": "Test Client B113",
+"clientType": "Couple",
+"added": "2026-03-21",
+"clinician": "Clinician Birch",
+"last": "2026-05-21",
+"next": null,
+"status": "Inactive",
+"payer": null
+},
+{
+"client": "Test Client B114",
+"clientType": "Couple",
+"added": "2026-04-06",
+"clinician": "Clinician Birch",
+"last": "2026-06-03",
+"next": null,
+"status": "Inactive",
+"payer": "Lakeshore Care Plan"
+},
+{
+"client": "Test Client B115",
+"clientType": "Couple",
+"added": "2026-04-18",
+"clinician": "Clinician Birch",
+"last": "2026-06-01",
+"next": null,
+"status": "Inactive",
+"payer": null
+},
+{
+"client": "Test Client B116",
+"clientType": "Couple",
+"added": "2026-04-19",
+"clinician": "Clinician Birch",
+"last": "2026-10-29",
+"next": null,
+"status": "Active",
+"payer": null
+},
+{
+"client": "Test Client B117",
+"clientType": "Adult",
+"added": "2026-04-21",
+"clinician": "Clinician Birch",
+"last": "2026-12-03",
+"next": null,
+"status": "Active",
+"payer": "Summit Mutual"
+},
+{
+"client": "Test Client B118",
+"clientType": "Couple",
+"added": "2026-04-18",
+"clinician": "Clinician Birch",
+"last": "2026-06-25",
+"next": null,
+"status": "Inactive",
+"payer": "Lakeshore Care Plan"
+},
+{
+"client": "Test Client B119",
+"clientType": "Adult",
+"added": "2026-05-07",
+"clinician": "Clinician Birch",
+"last": "2026-11-10",
+"next": null,
+"status": "Active",
+"payer": "Prairie Benefits"
+},
+{
+"client": "Test Client B120",
+"clientType": "Adult",
+"added": "2026-05-18",
+"clinician": "Clinician Birch",
+"last": "2026-06-22",
+"next": null,
+"status": "Inactive",
+"payer": "Northwind Health"
+},
+{
+"client": "Test Client B121",
+"clientType": "Couple",
+"added": "2026-05-21",
+"clinician": "Clinician Birch",
+"last": "2026-12-03",
+"next": null,
+"status": "Active",
+"payer": "Summit Mutual"
+},
+{
+"client": "Test Client B122",
+"clientType": "Couple",
+"added": "2026-05-29",
+"clinician": "Clinician Birch",
+"last": "2026-11-24",
+"next": null,
+"status": "Active",
+"payer": null
+},
+{
+"client": "Test Client B123",
+"clientType": "Adult",
+"added": "2026-06-05",
+"clinician": "Clinician Birch",
+"last": "2026-06-17",
+"next": null,
+"status": "Inactive",
+"payer": null
+},
+{
+"client": "Test Client B124",
+"clientType": "Couple",
+"added": "2026-06-06",
+"clinician": "Clinician Birch",
+"last": "2026-06-11",
+"next": null,
+"status": "Inactive",
+"payer": "Northwind Health"
+},
+{
+"client": "Test Client B125",
+"clientType": "Couple",
+"added": "2026-06-15",
+"clinician": "Clinician Birch",
+"last": "2026-06-16",
+"next": null,
+"status": "Inactive",
+"payer": "Summit Mutual"
+},
+{
+"client": "Test Client B126",
+"clientType": "Couple",
+"added": "2026-07-08",
+"clinician": "Clinician Birch",
+"last": "2026-12-11",
+"next": null,
+"status": "Active",
+"payer": null
+},
+{
+"client": "Test Client B127",
+"clientType": "Couple",
+"added": "2026-07-05",
+"clinician": "Clinician Birch",
+"last": "2026-12-08",
+"next": null,
+"status": "Active",
+"payer": "Prairie Benefits"
+},
+{
+"client": "Test Client B128",
+"clientType": "Couple",
+"added": "2026-07-14",
+"clinician": "Clinician Birch",
+"last": "2026-11-03",
+"next": null,
+"status": "Active",
+"payer": null
+},
+{
+"client": "Test Client B129",
+"clientType": "Couple",
+"added": "2026-07-16",
+"clinician": "Clinician Birch",
+"last": "2026-12-08",
+"next": null,
+"status": "Active",
+"payer": null
+},
+{
+"client": "Test Client B130",
+"clientType": "Couple",
+"added": "2026-07-13",
+"clinician": "Clinician Birch",
+"last": "2026-12-02",
+"next": null,
+"status": "Active",
+"payer": null
+},
+{
+"client": "Test Client B131",
+"clientType": "Adult",
+"added": "2026-07-22",
+"clinician": "Clinician Birch",
+"last": "2026-12-11",
+"next": null,
+"status": "Active",
+"payer": null
+},
+{
+"client": "Test Client B132",
+"clientType": "Adult",
+"added": "2026-07-24",
+"clinician": "Clinician Birch",
+"last": "2026-10-12",
+"next": null,
+"status": "Active",
+"payer": null
+},
+{
+"client": "Test Client B133",
+"clientType": "Adult",
+"added": "2026-08-05",
+"clinician": "Clinician Birch",
+"last": "2026-12-10",
+"next": null,
+"status": "Active",
+"payer": null
+},
+{
+"client": "Test Client B134",
+"clientType": "Adult",
+"added": "2026-08-10",
+"clinician": "Clinician Birch",
+"last": "2026-12-03",
+"next": null,
+"status": "Active",
+"payer": "Lakeshore Care Plan"
+},
+{
+"client": "Test Client B135",
+"clientType": "Couple",
+"added": "2026-08-13",
+"clinician": "Clinician Birch",
+"last": "2026-08-25",
+"next": null,
+"status": "Inactive",
+"payer": "Prairie Benefits"
+},
+{
+"client": "Test Client B136",
+"clientType": "Couple",
+"added": "2026-08-10",
+"clinician": "Clinician Birch",
+"last": "2026-11-20",
+"next": null,
+"status": "Active",
+"payer": null
+},
+{
+"client": "Test Client B137",
+"clientType": "Adult",
+"added": "2026-08-22",
+"clinician": "Clinician Birch",
+"last": "2026-12-09",
+"next": null,
+"status": "Active",
+"payer": null
+},
+{
+"client": "Test Client B138",
+"clientType": "Adult",
+"added": "2026-08-24",
+"clinician": "Clinician Birch",
+"last": "2026-08-27",
+"next": null,
+"status": "Inactive",
+"payer": null
+},
+{
+"client": "Test Client B139",
+"clientType": "Couple",
+"added": "2026-08-29",
+"clinician": "Clinician Birch",
+"last": "2026-09-15",
+"next": null,
+"status": "Inactive",
+"payer": null
+},
+{
+"client": "Test Client B140",
+"clientType": "Couple",
+"added": "2026-08-30",
+"clinician": "Clinician Birch",
+"last": "2026-11-24",
+"next": null,
+"status": "Active",
+"payer": "Northwind Health"
+},
+{
+"client": "Test Client B141",
+"clientType": "Couple",
+"added": "2026-09-01",
+"clinician": "Clinician Birch",
+"last": "2026-11-12",
+"next": null,
+"status": "Active",
+"payer": "Summit Mutual"
+},
+{
+"client": "Test Client B142",
+"clientType": "Adult",
+"added": "2026-09-04",
+"clinician": "Clinician Birch",
+"last": "2026-10-29",
+"next": null,
+"status": "Active",
+"payer": null
+},
+{
+"client": "Test Client B143",
+"clientType": "Adult",
+"added": "2026-09-15",
+"clinician": "Clinician Birch",
+"last": "2026-12-08",
+"next": null,
+"status": "Active",
+"payer": null
+},
+{
+"client": "Test Client B144",
+"clientType": "Couple",
+"added": "2026-09-21",
+"clinician": "Clinician Birch",
+"last": "2026-10-21",
+"next": null,
+"status": "Active",
+"payer": "Northwind Health"
+},
+{
+"client": "Test Client B145",
+"clientType": "Couple",
+"added": "2026-09-25",
+"clinician": "Clinician Birch",
+"last": "2026-12-10",
+"next": null,
+"status": "Active",
+"payer": "Summit Mutual"
+},
+{
+"client": "Test Client B146",
+"clientType": "Couple",
+"added": "2026-09-29",
+"clinician": "Clinician Birch",
+"last": "2026-12-09",
+"next": null,
+"status": "Active",
+"payer": null
+},
+{
+"client": "Test Client B147",
+"clientType": "Couple",
+"added": "2026-10-09",
+"clinician": "Clinician Birch",
+"last": "2026-11-11",
+"next": null,
+"status": "Active",
+"payer": null
+},
+{
+"client": "Test Client B148",
+"clientType": "Couple",
+"added": "2026-10-16",
+"clinician": "Clinician Birch",
+"last": "2026-12-10",
+"next": null,
+"status": "Active",
+"payer": null
+},
+{
+"client": "Test Client B149",
+"clientType": "Couple",
+"added": "2026-10-19",
+"clinician": "Clinician Birch",
+"last": "2026-12-11",
+"next": null,
+"status": "Active",
+"payer": null
+},
+{
+"client": "Test Client B150",
+"clientType": "Couple",
+"added": "2026-10-26",
+"clinician": "Clinician Birch",
+"last": "2026-10-29",
+"next": null,
+"status": "Active",
+"payer": "Lakeshore Care Plan"
+},
+{
+"client": "Test Client B151",
+"clientType": "Adult",
+"added": "2026-10-28",
+"clinician": "Clinician Birch",
+"last": "2026-11-09",
+"next": null,
+"status": "Active",
+"payer": null
+},
+{
+"client": "Test Client B152",
+"clientType": "Adult",
+"added": "2026-11-05",
+"clinician": "Clinician Birch",
+"last": "2026-12-07",
+"next": null,
+"status": "Active",
+"payer": null
+},
+{
+"client": "Test Client B153",
+"clientType": "Couple",
+"added": "2026-12-02",
+"clinician": "Clinician Birch",
+"last": "2026-12-08",
+"next": null,
+"status": "Active",
+"payer": null
+},
+{
+"client": "Test Client B154",
+"clientType": "Adult",
+"added": "2026-12-06",
+"clinician": "Clinician Birch",
+"last": "2026-12-10",
+"next": null,
+"status": "Active",
+"payer": null
+},
+{
+"client": "Test Client B155",
+"clientType": "Couple",
+"added": "2026-12-13",
+"clinician": "Clinician Birch",
+"last": null,
+"next": null,
+"status": "Prospective",
+"payer": null
+},
+{
+"client": "Test Client C156",
+"clientType": "Adult",
+"added": "2025-07-29",
+"clinician": "Clinician Cedar",
+"last": "2026-01-06",
+"next": null,
+"status": "Inactive",
+"payer": null
+},
+{
+"client": "Test Client C157",
+"clientType": "Adult",
+"added": "2025-07-08",
+"clinician": "Clinician Cedar",
+"last": "2026-06-04",
+"next": null,
+"status": "Inactive",
+"payer": "Summit Mutual"
+},
+{
+"client": "Test Client C158",
+"clientType": "Adult",
+"added": "2025-10-10",
+"clinician": "Clinician Cedar",
+"last": "2026-08-06",
+"next": null,
+"status": "Inactive",
+"payer": null
+},
+{
+"client": "Test Client C159",
+"clientType": "Adult",
+"added": "2025-08-24",
+"clinician": "Clinician Cedar",
+"last": "2026-07-14",
+"next": null,
+"status": "Inactive",
+"payer": "Prairie Benefits"
+},
+{
+"client": "Test Client C160",
+"clientType": "Adult",
+"added": "2025-10-07",
+"clinician": "Clinician Cedar",
+"last": "2026-05-21",
+"next": null,
+"status": "Inactive",
+"payer": "Northwind Health"
+},
+{
+"client": "Test Client C161",
+"clientType": "Adult",
+"added": "2025-11-09",
+"clinician": "Clinician Cedar",
+"last": "2026-01-23",
+"next": null,
+"status": "Inactive",
+"payer": "Summit Mutual"
+},
+{
+"client": "Test Client C162",
+"clientType": "Adult",
+"added": "2025-03-26",
+"clinician": "Clinician Cedar",
+"last": "2026-10-27",
+"next": null,
+"status": "Active",
+"payer": null
+},
+{
+"client": "Test Client C163",
+"clientType": "Adult",
+"added": "2025-10-27",
+"clinician": "Clinician Cedar",
+"last": "2026-10-27",
+"next": null,
+"status": "Active",
+"payer": "Prairie Benefits"
+},
+{
+"client": "Test Client C164",
+"clientType": "Adult",
+"added": "2025-03-29",
+"clinician": "Clinician Cedar",
+"last": "2026-12-02",
+"next": null,
+"status": "Active",
+"payer": "Northwind Health"
+},
+{
+"client": "Test Client C165",
+"clientType": "Adult",
+"added": "2024-12-31",
+"clinician": "Clinician Cedar",
+"last": "2026-03-06",
+"next": null,
+"status": "Inactive",
+"payer": "Summit Mutual"
+},
+{
+"client": "Test Client C166",
+"clientType": "Adult",
+"added": "2024-11-13",
+"clinician": "Clinician Cedar",
+"last": "2026-04-09",
+"next": null,
+"status": "Inactive",
+"payer": "Lakeshore Care Plan"
+},
+{
+"client": "Test Client C167",
+"clientType": "Adult",
+"added": "2025-01-06",
+"clinician": "Clinician Cedar",
+"last": "2026-11-25",
+"next": null,
+"status": "Active",
+"payer": null
+},
+{
+"client": "Test Client C168",
+"clientType": "Adult",
+"added": "2025-10-03",
+"clinician": "Clinician Cedar",
+"last": "2026-07-24",
+"next": null,
+"status": "Inactive",
+"payer": "Northwind Health"
+},
+{
+"client": "Test Client C169",
+"clientType": "Adult",
+"added": "2025-09-14",
+"clinician": "Clinician Cedar",
+"last": "2026-01-15",
+"next": null,
+"status": "Inactive",
+"payer": "Summit Mutual"
+},
+{
+"client": "Test Client C170",
+"clientType": "Adult",
+"added": "2025-08-28",
+"clinician": "Clinician Cedar",
+"last": "2026-08-05",
+"next": null,
+"status": "Inactive",
+"payer": "Lakeshore Care Plan"
+},
+{
+"client": "Test Client C171",
+"clientType": "Adult",
+"added": "2025-08-14",
+"clinician": "Clinician Cedar",
+"last": "2026-12-01",
+"next": null,
+"status": "Active",
+"payer": null
+},
+{
+"client": "Test Client C172",
+"clientType": "Adult",
+"added": "2025-10-21",
+"clinician": "Clinician Cedar",
+"last": "2026-06-17",
+"next": null,
+"status": "Inactive",
+"payer": "Northwind Health"
+},
+{
+"client": "Test Client C173",
+"clientType": "Adult",
+"added": "2025-06-23",
+"clinician": "Clinician Cedar",
+"last": "2026-11-24",
+"next": null,
+"status": "Active",
+"payer": "Summit Mutual"
+},
+{
+"client": "Test Client C174",
+"clientType": "Adult",
+"added": "2025-01-23",
+"clinician": "Clinician Cedar",
+"last": "2026-08-04",
+"next": null,
+"status": "Inactive",
+"payer": "Lakeshore Care Plan"
+},
+{
+"client": "Test Client C175",
+"clientType": "Adult",
+"added": "2025-10-23",
+"clinician": "Clinician Cedar",
+"last": "2026-02-13",
+"next": null,
+"status": "Inactive",
+"payer": "Prairie Benefits"
+},
+{
+"client": "Test Client C176",
+"clientType": "Adult",
+"added": "2025-04-01",
+"clinician": "Clinician Cedar",
+"last": "2026-01-08",
+"next": null,
+"status": "Inactive",
+"payer": "Northwind Health"
+},
+{
+"client": "Test Client C177",
+"clientType": "Adult",
+"added": "2025-09-01",
+"clinician": "Clinician Cedar",
+"last": "2026-02-26",
+"next": null,
+"status": "Inactive",
+"payer": "Summit Mutual"
+},
+{
+"client": "Test Client C178",
+"clientType": "Adult",
+"added": "2025-08-31",
+"clinician": "Clinician Cedar",
+"last": "2026-03-31",
+"next": null,
+"status": "Inactive",
+"payer": null
+},
+{
+"client": "Test Client C179",
+"clientType": "Adult",
+"added": "2025-01-13",
+"clinician": "Clinician Cedar",
+"last": "2026-09-29",
+"next": null,
+"status": "Inactive",
+"payer": "Prairie Benefits"
+},
+{
+"client": "Test Client C180",
+"clientType": "Adult",
+"added": "2025-12-29",
+"clinician": "Clinician Cedar",
+"last": "2026-04-17",
+"next": null,
+"status": "Inactive",
+"payer": "Northwind Health"
+},
+{
+"client": "Test Client C181",
+"clientType": "Adult",
+"added": "2026-01-12",
+"clinician": "Clinician Cedar",
+"last": "2026-01-22",
+"next": null,
+"status": "Inactive",
+"payer": "Summit Mutual"
+},
+{
+"client": "Test Client C182",
+"clientType": "Adult",
+"added": "2026-01-16",
+"clinician": "Clinician Cedar",
+"last": "2026-12-11",
+"next": null,
+"status": "Active",
+"payer": null
+},
+{
+"client": "Test Client C183",
+"clientType": "Adult",
+"added": "2026-01-22",
+"clinician": "Clinician Cedar",
+"last": "2026-09-07",
+"next": null,
+"status": "Inactive",
+"payer": "Prairie Benefits"
+},
+{
+"client": "Test Client C184",
+"clientType": "Adult",
+"added": "2026-01-29",
+"clinician": "Clinician Cedar",
+"last": "2026-03-13",
+"next": null,
+"status": "Inactive",
+"payer": "Northwind Health"
+},
+{
+"client": "Test Client C185",
+"clientType": "Adult",
+"added": "2026-02-01",
+"clinician": "Clinician Cedar",
+"last": "2026-05-15",
+"next": null,
+"status": "Inactive",
+"payer": null
+},
+{
+"client": "Test Client C186",
+"clientType": "Adult",
+"added": "2026-02-14",
+"clinician": "Clinician Cedar",
+"last": "2026-05-01",
+"next": null,
+"status": "Inactive",
+"payer": null
+},
+{
+"client": "Test Client C187",
+"clientType": "Adult",
+"added": "2026-02-18",
+"clinician": "Clinician Cedar",
+"last": "2026-10-30",
+"next": null,
+"status": "Active",
+"payer": "Prairie Benefits"
+},
+{
+"client": "Test Client C188",
+"clientType": "Adult",
+"added": "2026-02-20",
+"clinician": "Clinician Cedar",
+"last": "2026-02-23",
+"next": null,
+"status": "Inactive",
+"payer": null
+},
+{
+"client": "Test Client C189",
+"clientType": "Adult",
+"added": "2026-02-24",
+"clinician": "Clinician Cedar",
+"last": "2026-06-15",
+"next": null,
+"status": "Inactive",
+"payer": null
+},
+{
+"client": "Test Client C190",
+"clientType": "Adult",
+"added": "2026-02-26",
+"clinician": "Clinician Cedar",
+"last": "2026-03-25",
+"next": null,
+"status": "Inactive",
+"payer": null
+},
+{
+"client": "Test Client C191",
+"clientType": "Adult",
+"added": "2026-03-01",
+"clinician": "Clinician Cedar",
+"last": "2026-04-30",
+"next": null,
+"status": "Inactive",
+"payer": null
+},
+{
+"client": "Test Client C192",
+"clientType": "Adult",
+"added": "2026-03-26",
+"clinician": "Clinician Cedar",
+"last": "2026-08-27",
+"next": null,
+"status": "Inactive",
+"payer": "Northwind Health"
+},
+{
+"client": "Test Client C193",
+"clientType": "Adult",
+"added": "2026-03-20",
+"clinician": "Clinician Cedar",
+"last": "2026-10-02",
+"next": null,
+"status": "Inactive",
+"payer": "Summit Mutual"
+},
+{
+"client": "Test Client C194",
+"clientType": "Adult",
+"added": "2026-04-02",
+"clinician": "Clinician Cedar",
+"last": "2026-04-27",
+"next": null,
+"status": "Inactive",
+"payer": null
+},
+{
+"client": "Test Client C195",
+"clientType": "Adult",
+"added": "2026-04-04",
+"clinician": "Clinician Cedar",
+"last": "2026-04-09",
+"next": null,
+"status": "Inactive",
+"payer": null
+},
+{
+"client": "Test Client C196",
+"clientType": "Adult",
+"added": "2026-04-07",
+"clinician": "Clinician Cedar",
+"last": "2026-12-03",
+"next": null,
+"status": "Active",
+"payer": "Northwind Health"
+},
+{
+"client": "Test Client C197",
+"clientType": "Adult",
+"added": "2026-04-05",
+"clinician": "Clinician Cedar",
+"last": "2026-04-08",
+"next": null,
+"status": "Inactive",
+"payer": "Summit Mutual"
+},
+{
+"client": "Test Client C198",
+"clientType": "Adult",
+"added": "2026-04-16",
+"clinician": "Clinician Cedar",
+"last": "2026-05-13",
+"next": null,
+"status": "Inactive",
+"payer": "Lakeshore Care Plan"
+},
+{
+"client": "Test Client C199",
+"clientType": "Adult",
+"added": "2026-04-15",
+"clinician": "Clinician Cedar",
+"last": "2026-04-21",
+"next": null,
+"status": "Inactive",
+"payer": null
+},
+{
+"client": "Test Client C200",
+"clientType": "Adult",
+"added": "2026-04-10",
+"clinician": "Clinician Cedar",
+"last": "2026-10-01",
+"next": null,
+"status": "Inactive",
+"payer": "Northwind Health"
+},
+{
+"client": "Test Client C201",
+"clientType": "Adult",
+"added": "2026-04-17",
+"clinician": "Clinician Cedar",
+"last": "2026-09-14",
+"next": null,
+"status": "Inactive",
+"payer": null
+},
+{
+"client": "Test Client C202",
+"clientType": "Adult",
+"added": "2026-04-24",
+"clinician": "Clinician Cedar",
+"last": "2026-11-12",
+"next": null,
+"status": "Active",
+"payer": "Lakeshore Care Plan"
+},
+{
+"client": "Test Client C203",
+"clientType": "Adult",
+"added": "2026-05-02",
+"clinician": "Clinician Cedar",
+"last": "2026-12-02",
+"next": null,
+"status": "Active",
+"payer": "Prairie Benefits"
+},
+{
+"client": "Test Client C204",
+"clientType": "Adult",
+"added": "2026-05-10",
+"clinician": "Clinician Cedar",
+"last": "2026-12-10",
+"next": null,
+"status": "Active",
+"payer": null
+},
+{
+"client": "Test Client C205",
+"clientType": "Adult",
+"added": "2026-05-13",
+"clinician": "Clinician Cedar",
+"last": "2026-08-10",
+"next": null,
+"status": "Inactive",
+"payer": "Summit Mutual"
+},
+{
+"client": "Test Client C206",
+"clientType": "Adult",
+"added": "2026-05-24",
+"clinician": "Clinician Cedar",
+"last": "2026-06-04",
+"next": null,
+"status": "Inactive",
+"payer": "Lakeshore Care Plan"
+},
+{
+"client": "Test Client C207",
+"clientType": "Adult",
+"added": "2026-05-30",
+"clinician": "Clinician Cedar",
+"last": "2026-09-14",
+"next": null,
+"status": "Inactive",
+"payer": "Prairie Benefits"
+},
+{
+"client": "Test Client C208",
+"clientType": "Adult",
+"added": "2026-05-31",
+"clinician": "Clinician Cedar",
+"last": "2026-12-04",
+"next": null,
+"status": "Active",
+"payer": "Northwind Health"
+},
+{
+"client": "Test Client C209",
+"clientType": "Adult",
+"added": "2026-06-06",
+"clinician": "Clinician Cedar",
+"last": "2026-06-12",
+"next": null,
+"status": "Inactive",
+"payer": "Summit Mutual"
+},
+{
+"client": "Test Client C210",
+"clientType": "Adult",
+"added": "2026-06-12",
+"clinician": "Clinician Cedar",
+"last": "2026-09-03",
+"next": null,
+"status": "Inactive",
+"payer": "Lakeshore Care Plan"
+},
+{
+"client": "Test Client C211",
+"clientType": "Adult",
+"added": "2026-06-29",
+"clinician": "Clinician Cedar",
+"last": "2026-09-15",
+"next": null,
+"status": "Inactive",
+"payer": "Prairie Benefits"
+},
+{
+"client": "Test Client C212",
+"clientType": "Adult",
+"added": "2026-07-15",
+"clinician": "Clinician Cedar",
+"last": "2026-09-10",
+"next": null,
+"status": "Inactive",
+"payer": "Northwind Health"
+},
+{
+"client": "Test Client C213",
+"clientType": "Adult",
+"added": "2026-07-17",
+"clinician": "Clinician Cedar",
+"last": "2026-12-10",
+"next": null,
+"status": "Active",
+"payer": null
+},
+{
+"client": "Test Client C214",
+"clientType": "Adult",
+"added": "2026-07-25",
+"clinician": "Clinician Cedar",
+"last": "2026-12-11",
+"next": null,
+"status": "Active",
+"payer": "Lakeshore Care Plan"
+},
+{
+"client": "Test Client C215",
+"clientType": "Adult",
+"added": "2026-07-24",
+"clinician": "Clinician Cedar",
+"last": "2026-11-05",
+"next": null,
+"status": "Active",
+"payer": null
+},
+{
+"client": "Test Client C216",
+"clientType": "Adult",
+"added": "2026-07-31",
+"clinician": "Clinician Cedar",
+"last": "2026-12-10",
+"next": null,
+"status": "Active",
+"payer": null
+},
+{
+"client": "Test Client C217",
+"clientType": "Adult",
+"added": "2026-08-28",
+"clinician": "Clinician Cedar",
+"last": "2026-08-28",
+"next": null,
+"status": "Inactive",
+"payer": null
+},
+{
+"client": "Test Client C218",
+"clientType": "Adult",
+"added": "2026-09-11",
+"clinician": "Clinician Cedar",
+"last": "2026-12-10",
+"next": null,
+"status": "Active",
+"payer": "Lakeshore Care Plan"
+},
+{
+"client": "Test Client C219",
+"clientType": "Adult",
+"added": "2026-09-17",
+"clinician": "Clinician Cedar",
+"last": "2026-11-18",
+"next": null,
+"status": "Active",
+"payer": null
+},
+{
+"client": "Test Client C220",
+"clientType": "Adult",
+"added": "2026-09-13",
+"clinician": "Clinician Cedar",
+"last": "2026-12-10",
+"next": null,
+"status": "Active",
+"payer": null
+},
+{
+"client": "Test Client C221",
+"clientType": "Adult",
+"added": "2026-09-18",
+"clinician": "Clinician Cedar",
+"last": "2026-12-02",
+"next": null,
+"status": "Active",
+"payer": "Summit Mutual"
+},
+{
+"client": "Test Client C222",
+"clientType": "Adult",
+"added": "2026-09-27",
+"clinician": "Clinician Cedar",
+"last": "2026-12-08",
+"next": null,
+"status": "Active",
+"payer": null
+},
+{
+"client": "Test Client C223",
+"clientType": "Adult",
+"added": "2026-09-25",
+"clinician": "Clinician Cedar",
+"last": "2026-12-04",
+"next": null,
+"status": "Active",
+"payer": "Prairie Benefits"
+},
+{
+"client": "Test Client C224",
+"clientType": "Adult",
+"added": "2026-09-28",
+"clinician": "Clinician Cedar",
+"last": "2026-10-05",
+"next": null,
+"status": "Inactive",
+"payer": "Northwind Health"
+},
+{
+"client": "Test Client C225",
+"clientType": "Adult",
+"added": "2026-10-04",
+"clinician": "Clinician Cedar",
+"last": "2026-10-09",
+"next": null,
+"status": "Inactive",
+"payer": "Summit Mutual"
+},
+{
+"client": "Test Client C226",
+"clientType": "Adult",
+"added": "2026-10-10",
+"clinician": "Clinician Cedar",
+"last": "2026-12-11",
+"next": null,
+"status": "Active",
+"payer": null
+},
+{
+"client": "Test Client C227",
+"clientType": "Adult",
+"added": "2026-10-16",
+"clinician": "Clinician Cedar",
+"last": "2026-10-22",
+"next": null,
+"status": "Active",
+"payer": "Prairie Benefits"
+},
+{
+"client": "Test Client C228",
+"clientType": "Adult",
+"added": "2026-11-16",
+"clinician": "Clinician Cedar",
+"last": "2026-12-04",
+"next": null,
+"status": "Active",
+"payer": "Northwind Health"
+},
+{
+"client": "Test Client C229",
+"clientType": "Adult",
+"added": "2026-11-16",
+"clinician": "Clinician Cedar",
+"last": "2026-12-02",
+"next": null,
+"status": "Active",
+"payer": null
+},
+{
+"client": "Test Client C230",
+"clientType": "Adult",
+"added": "2026-12-08",
+"clinician": "Clinician Cedar",
+"last": "2026-12-08",
+"next": null,
+"status": "Active",
+"payer": "Lakeshore Care Plan"
+},
+{
+"client": "Test Client C231",
+"clientType": "Adult",
+"added": "2026-12-09",
+"clinician": "Clinician Cedar",
+"last": null,
+"next": null,
+"status": "Prospective",
+"payer": null
+},
+{
+"client": "Test Client C232",
+"clientType": "Adult",
+"added": "2026-12-15",
+"clinician": "Clinician Cedar",
+"last": null,
+"next": null,
+"status": "Inactive",
+"payer": "Northwind Health"
+},
+{
+"client": "Test Client D233",
+"clientType": "Adult",
+"added": "2025-01-02",
+"clinician": "Clinician Oak",
+"last": "2026-01-29",
+"next": null,
+"status": "Inactive",
+"payer": "Summit Mutual"
+},
+{
+"client": "Test Client D234",
+"clientType": "Adult",
+"added": "2025-04-22",
+"clinician": "Clinician Oak",
+"last": "2026-11-17",
+"next": null,
+"status": "Active",
+"payer": null
+},
+{
+"client": "Test Client D235",
+"clientType": "Adult",
+"added": "2025-07-11",
+"clinician": "Clinician Oak",
+"last": "2026-01-08",
+"next": null,
+"status": "Inactive",
+"payer": null
+},
+{
+"client": "Test Client D236",
+"clientType": "Adult",
+"added": "2025-03-18",
+"clinician": "Clinician Oak",
+"last": "2026-01-15",
+"next": null,
+"status": "Inactive",
+"payer": "Northwind Health"
+},
+{
+"client": "Test Client D237",
+"clientType": "Adult",
+"added": "2025-08-24",
+"clinician": "Clinician Oak",
+"last": "2025-12-30",
+"next": null,
+"status": "Inactive",
+"payer": null
+},
+{
+"client": "Test Client D238",
+"clientType": "Adult",
+"added": "2025-07-16",
+"clinician": "Clinician Oak",
+"last": "2026-12-08",
+"next": null,
+"status": "Active",
+"payer": "Lakeshore Care Plan"
+},
+{
+"client": "Test Client D239",
+"clientType": "Adult",
+"added": "2024-12-15",
+"clinician": "Clinician Oak",
+"last": "2026-03-24",
+"next": null,
+"status": "Inactive",
+"payer": "Prairie Benefits"
+},
+{
+"client": "Test Client D240",
+"clientType": "Adult",
+"added": "2025-06-12",
+"clinician": "Clinician Oak",
+"last": "2026-07-01",
+"next": null,
+"status": "Inactive",
+"payer": null
+},
+{
+"client": "Test Client D241",
+"clientType": "Adult",
+"added": "2025-02-24",
+"clinician": "Clinician Oak",
+"last": "2026-02-20",
+"next": null,
+"status": "Inactive",
+"payer": "Summit Mutual"
+},
+{
+"client": "Test Client D242",
+"clientType": "Adult",
+"added": "2025-02-15",
+"clinician": "Clinician Oak",
+"last": "2026-12-08",
+"next": null,
+"status": "Active",
+"payer": "Lakeshore Care Plan"
+},
+{
+"client": "Test Client D243",
+"clientType": "Adult",
+"added": "2024-11-17",
+"clinician": "Clinician Oak",
+"last": "2026-12-03",
+"next": null,
+"status": "Active",
+"payer": null
+},
+{
+"client": "Test Client D244",
+"clientType": "Adult",
+"added": "2025-04-26",
+"clinician": "Clinician Oak",
+"last": "2026-01-15",
+"next": null,
+"status": "Inactive",
+"payer": null
+},
+{
+"client": "Test Client D245",
+"clientType": "Adult",
+"added": "2025-05-29",
+"clinician": "Clinician Oak",
+"last": "2026-04-28",
+"next": null,
+"status": "Inactive",
+"payer": null
+},
+{
+"client": "Test Client D246",
+"clientType": "Adult",
+"added": "2024-12-28",
+"clinician": "Clinician Oak",
+"last": "2026-08-06",
+"next": null,
+"status": "Inactive",
+"payer": null
+},
+{
+"client": "Test Client D247",
+"clientType": "Adult",
+"added": "2025-11-07",
+"clinician": "Clinician Oak",
+"last": "2026-12-08",
+"next": null,
+"status": "Active",
+"payer": "Prairie Benefits"
+},
+{
+"client": "Test Client D248",
+"clientType": "Adult",
+"added": "2025-05-10",
+"clinician": "Clinician Oak",
+"last": "2026-12-07",
+"next": null,
+"status": "Active",
+"payer": null
+},
+{
+"client": "Test Client D249",
+"clientType": "Adult",
+"added": "2025-03-22",
+"clinician": "Clinician Oak",
+"last": "2026-09-08",
+"next": null,
+"status": "Inactive",
+"payer": null
+},
+{
+"client": "Test Client D250",
+"clientType": "Adult",
+"added": "2025-04-22",
+"clinician": "Clinician Oak",
+"last": "2026-12-08",
+"next": null,
+"status": "Active",
+"payer": "Lakeshore Care Plan"
+},
+{
+"client": "Test Client D251",
+"clientType": "Adult",
+"added": "2025-03-28",
+"clinician": "Clinician Oak",
+"last": "2026-05-11",
+"next": null,
+"status": "Inactive",
+"payer": null
+},
+{
+"client": "Test Client D252",
+"clientType": "Adult",
+"added": "2025-12-20",
+"clinician": "Clinician Oak",
+"last": "2026-12-10",
+"next": null,
+"status": "Active",
+"payer": null
+},
+{
+"client": "Test Client D253",
+"clientType": "Adult",
+"added": "2025-12-20",
+"clinician": "Clinician Oak",
+"last": "2026-01-20",
+"next": null,
+"status": "Inactive",
+"payer": null
+},
+{
+"client": "Test Client D254",
+"clientType": "Adult",
+"added": "2025-12-29",
+"clinician": "Clinician Oak",
+"last": "2026-12-08",
+"next": null,
+"status": "Active",
+"payer": "Lakeshore Care Plan"
+},
+{
+"client": "Test Client D255",
+"clientType": "Adult",
+"added": "2025-12-26",
+"clinician": "Clinician Oak",
+"last": "2026-03-17",
+"next": null,
+"status": "Inactive",
+"payer": "Prairie Benefits"
+},
+{
+"client": "Test Client D256",
+"clientType": "Adult",
+"added": "2026-01-07",
+"clinician": "Clinician Oak",
+"last": "2026-03-10",
+"next": null,
+"status": "Inactive",
+"payer": null
+},
+{
+"client": "Test Client D257",
+"clientType": "Adult",
+"added": "2026-01-07",
+"clinician": "Clinician Oak",
+"last": "2026-07-09",
+"next": null,
+"status": "Inactive",
+"payer": null
+},
+{
+"client": "Test Client D258",
+"clientType": "Adult",
+"added": "2026-01-15",
+"clinician": "Clinician Oak",
+"last": "2026-01-27",
+"next": null,
+"status": "Inactive",
+"payer": "Lakeshore Care Plan"
+},
+{
+"client": "Test Client D259",
+"clientType": "Adult",
+"added": "2026-01-20",
+"clinician": "Clinician Oak",
+"last": "2026-05-14",
+"next": null,
+"status": "Inactive",
+"payer": "Prairie Benefits"
+},
+{
+"client": "Test Client D260",
+"clientType": "Adult",
+"added": "2026-01-21",
+"clinician": "Clinician Oak",
+"last": "2026-03-12",
+"next": null,
+"status": "Inactive",
+"payer": null
+},
+{
+"client": "Test Client D261",
+"clientType": "Adult",
+"added": "2026-01-26",
+"clinician": "Clinician Oak",
+"last": "2026-04-14",
+"next": null,
+"status": "Inactive",
+"payer": null
+},
+{
+"client": "Test Client D262",
+"clientType": "Adult",
+"added": "2026-02-09",
+"clinician": "Clinician Oak",
+"last": "2026-07-06",
+"next": null,
+"status": "Inactive",
+"payer": "Lakeshore Care Plan"
+},
+{
+"client": "Test Client D263",
+"clientType": "Adult",
+"added": "2026-02-18",
+"clinician": "Clinician Oak",
+"last": "2026-10-02",
+"next": null,
+"status": "Inactive",
+"payer": null
+},
+{
+"client": "Test Client D264",
+"clientType": "Adult",
+"added": "2026-02-18",
+"clinician": "Clinician Oak",
+"last": "2026-12-07",
+"next": null,
+"status": "Active",
+"payer": "Northwind Health"
+},
+{
+"client": "Test Client D265",
+"clientType": "Adult",
+"added": "2026-03-05",
+"clinician": "Clinician Oak",
+"last": "2026-10-01",
+"next": null,
+"status": "Inactive",
+"payer": null
+},
+{
+"client": "Test Client D266",
+"clientType": "Adult",
+"added": "2026-03-02",
+"clinician": "Clinician Oak",
+"last": "2026-12-03",
+"next": null,
+"status": "Active",
+"payer": "Lakeshore Care Plan"
+},
+{
+"client": "Test Client D267",
+"clientType": "Adult",
+"added": "2026-03-03",
+"clinician": "Clinician Oak",
+"last": "2026-05-14",
+"next": null,
+"status": "Inactive",
+"payer": "Prairie Benefits"
+},
+{
+"client": "Test Client D268",
+"clientType": "Adult",
+"added": "2026-03-10",
+"clinician": "Clinician Oak",
+"last": "2026-12-10",
+"next": null,
+"status": "Active",
+"payer": "Northwind Health"
+},
+{
+"client": "Test Client D269",
+"clientType": "Adult",
+"added": "2026-03-07",
+"clinician": "Clinician Oak",
+"last": "2026-09-15",
+"next": null,
+"status": "Inactive",
+"payer": "Summit Mutual"
+},
+{
+"client": "Test Client D270",
+"clientType": "Adult",
+"added": "2026-03-07",
+"clinician": "Clinician Oak",
+"last": "2026-07-16",
+"next": null,
+"status": "Inactive",
+"payer": null
+},
+{
+"client": "Test Client D271",
+"clientType": "Adult",
+"added": "2026-03-15",
+"clinician": "Clinician Oak",
+"last": "2026-03-18",
+"next": null,
+"status": "Inactive",
+"payer": null
+},
+{
+"client": "Test Client D272",
+"clientType": "Adult",
+"added": "2026-03-17",
+"clinician": "Clinician Oak",
+"last": "2026-12-08",
+"next": null,
+"status": "Active",
+"payer": null
+},
+{
+"client": "Test Client D273",
+"clientType": "Adult",
+"added": "2026-03-31",
+"clinician": "Clinician Oak",
+"last": "2026-04-28",
+"next": null,
+"status": "Inactive",
+"payer": "Summit Mutual"
+},
+{
+"client": "Test Client D274",
+"clientType": "Adult",
+"added": "2026-03-28",
+"clinician": "Clinician Oak",
+"last": "2026-12-09",
+"next": null,
+"status": "Active",
+"payer": "Lakeshore Care Plan"
+},
+{
+"client": "Test Client D275",
+"clientType": "Adult",
+"added": "2026-04-07",
+"clinician": "Clinician Oak",
+"last": "2026-12-04",
+"next": null,
+"status": "Active",
+"payer": "Prairie Benefits"
+},
+{
+"client": "Test Client D276",
+"clientType": "Adult",
+"added": "2026-04-22",
+"clinician": "Clinician Oak",
+"last": "2026-12-08",
+"next": null,
+"status": "Active",
+"payer": "Northwind Health"
+},
+{
+"client": "Test Client D277",
+"clientType": "Adult",
+"added": "2026-04-30",
+"clinician": "Clinician Oak",
+"last": "2026-06-30",
+"next": null,
+"status": "Inactive",
+"payer": null
+},
+{
+"client": "Test Client D278",
+"clientType": "Adult",
+"added": "2026-05-02",
+"clinician": "Clinician Oak",
+"last": "2026-05-14",
+"next": null,
+"status": "Inactive",
+"payer": "Lakeshore Care Plan"
+},
+{
+"client": "Test Client D279",
+"clientType": "Adult",
+"added": "2026-05-07",
+"clinician": "Clinician Oak",
+"last": "2026-07-15",
+"next": null,
+"status": "Inactive",
+"payer": "Prairie Benefits"
+},
+{
+"client": "Test Client D280",
+"clientType": "Adult",
+"added": "2026-05-03",
+"clinician": "Clinician Oak",
+"last": "2026-05-07",
+"next": null,
+"status": "Inactive",
+"payer": null
+},
+{
+"client": "Test Client D281",
+"clientType": "Adult",
+"added": "2026-05-10",
+"clinician": "Clinician Oak",
+"last": "2026-08-04",
+"next": null,
+"status": "Inactive",
+"payer": "Summit Mutual"
+},
+{
+"client": "Test Client D282",
+"clientType": "Adult",
+"added": "2026-05-15",
+"clinician": "Clinician Oak",
+"last": "2026-07-29",
+"next": null,
+"status": "Inactive",
+"payer": null
+},
+{
+"client": "Test Client D283",
+"clientType": "Adult",
+"added": "2026-05-26",
+"clinician": "Clinician Oak",
+"last": "2026-12-10",
+"next": null,
+"status": "Active",
+"payer": "Prairie Benefits"
+},
+{
+"client": "Test Client D284",
+"clientType": "Adult",
+"added": "2026-05-26",
+"clinician": "Clinician Oak",
+"last": "2026-06-03",
+"next": null,
+"status": "Inactive",
+"payer": "Northwind Health"
+},
+{
+"client": "Test Client D285",
+"clientType": "Adult",
+"added": "2026-06-08",
+"clinician": "Clinician Oak",
+"last": "2026-06-15",
+"next": null,
+"status": "Inactive",
+"payer": "Summit Mutual"
+},
+{
+"client": "Test Client D286",
+"clientType": "Adult",
+"added": "2026-06-14",
+"clinician": "Clinician Oak",
+"last": "2026-11-05",
+"next": null,
+"status": "Active",
+"payer": "Lakeshore Care Plan"
+},
+{
+"client": "Test Client D287",
+"clientType": "Adult",
+"added": "2026-06-29",
+"clinician": "Clinician Oak",
+"last": "2026-08-25",
+"next": null,
+"status": "Inactive",
+"payer": null
+},
+{
+"client": "Test Client D288",
+"clientType": "Adult",
+"added": "2026-07-06",
+"clinician": "Clinician Oak",
+"last": "2026-12-07",
+"next": null,
+"status": "Active",
+"payer": "Northwind Health"
+},
+{
+"client": "Test Client D289",
+"clientType": "Adult",
+"added": "2026-07-11",
+"clinician": "Clinician Oak",
+"last": "2026-07-17",
+"next": null,
+"status": "Inactive",
+"payer": null
+},
+{
+"client": "Test Client D290",
+"clientType": "Adult",
+"added": "2026-07-24",
+"clinician": "Clinician Oak",
+"last": "2026-07-28",
+"next": null,
+"status": "Inactive",
+"payer": "Lakeshore Care Plan"
+},
+{
+"client": "Test Client D291",
+"clientType": "Adult",
+"added": "2026-08-09",
+"clinician": "Clinician Oak",
+"last": "2026-11-26",
+"next": null,
+"status": "Active",
+"payer": "Prairie Benefits"
+},
+{
+"client": "Test Client D292",
+"clientType": "Adult",
+"added": "2026-08-11",
+"clinician": "Clinician Oak",
+"last": "2026-12-07",
+"next": null,
+"status": "Active",
+"payer": null
+},
+{
+"client": "Test Client D293",
+"clientType": "Adult",
+"added": "2026-08-08",
+"clinician": "Clinician Oak",
+"last": "2026-12-09",
+"next": null,
+"status": "Active",
+"payer": "Summit Mutual"
+},
+{
+"client": "Test Client D294",
+"clientType": "Adult",
+"added": "2026-08-25",
+"clinician": "Clinician Oak",
+"last": "2026-12-10",
+"next": null,
+"status": "Active",
+"payer": null
+},
+{
+"client": "Test Client D295",
+"clientType": "Adult",
+"added": "2026-09-01",
+"clinician": "Clinician Oak",
+"last": "2026-12-04",
+"next": null,
+"status": "Active",
+"payer": null
+},
+{
+"client": "Test Client D296",
+"clientType": "Adult",
+"added": "2026-09-01",
+"clinician": "Clinician Oak",
+"last": "2026-12-09",
+"next": null,
+"status": "Active",
+"payer": "Northwind Health"
+},
+{
+"client": "Test Client D297",
+"clientType": "Adult",
+"added": "2026-09-08",
+"clinician": "Clinician Oak",
+"last": "2026-09-10",
+"next": null,
+"status": "Inactive",
+"payer": null
+},
+{
+"client": "Test Client D298",
+"clientType": "Adult",
+"added": "2026-09-06",
+"clinician": "Clinician Oak",
+"last": "2026-11-03",
+"next": null,
+"status": "Active",
+"payer": "Lakeshore Care Plan"
+},
+{
+"client": "Test Client D299",
+"clientType": "Adult",
+"added": "2026-09-19",
+"clinician": "Clinician Oak",
+"last": "2026-09-21",
+"next": null,
+"status": "Inactive",
+"payer": null
+},
+{
+"client": "Test Client D300",
+"clientType": "Adult",
+"added": "2026-10-06",
+"clinician": "Clinician Oak",
+"last": "2026-12-01",
+"next": null,
+"status": "Active",
+"payer": "Northwind Health"
+},
+{
+"client": "Test Client D301",
+"clientType": "Adult",
+"added": "2026-10-16",
+"clinician": "Clinician Oak",
+"last": "2026-12-08",
+"next": null,
+"status": "Active",
+"payer": null
+},
+{
+"client": "Test Client D302",
+"clientType": "Adult",
+"added": "2026-10-25",
+"clinician": "Clinician Oak",
+"last": "2026-10-28",
+"next": null,
+"status": "Active",
+"payer": "Lakeshore Care Plan"
+},
+{
+"client": "Test Client D303",
+"clientType": "Adult",
+"added": "2026-10-23",
+"clinician": "Clinician Oak",
+"last": "2026-12-08",
+"next": null,
+"status": "Active",
+"payer": "Prairie Benefits"
+},
+{
+"client": "Test Client D304",
+"clientType": "Adult",
+"added": "2026-10-28",
+"clinician": "Clinician Oak",
+"last": "2026-10-29",
+"next": null,
+"status": "Active",
+"payer": "Northwind Health"
+},
+{
+"client": "Test Client D305",
+"clientType": "Adult",
+"added": "2026-10-24",
+"clinician": "Clinician Oak",
+"last": "2026-12-11",
+"next": null,
+"status": "Active",
+"payer": "Summit Mutual"
+},
+{
+"client": "Test Client D306",
+"clientType": "Adult",
+"added": "2026-10-30",
+"clinician": "Clinician Oak",
+"last": "2026-11-26",
+"next": null,
+"status": "Active",
+"payer": "Lakeshore Care Plan"
+},
+{
+"client": "Test Client D307",
+"clientType": "Adult",
+"added": "2026-11-14",
+"clinician": "Clinician Oak",
+"last": "2026-11-30",
+"next": null,
+"status": "Active",
+"payer": "Prairie Benefits"
+},
+{
+"client": "Test Client D308",
+"clientType": "Adult",
+"added": "2026-11-20",
+"clinician": "Clinician Oak",
+"last": "2026-12-07",
+"next": null,
+"status": "Active",
+"payer": null
+},
+{
+"client": "Test Client D309",
+"clientType": "Adult",
+"added": "2026-11-30",
+"clinician": "Clinician Oak",
+"last": "2026-12-10",
+"next": null,
+"status": "Active",
+"payer": null
+},
+{
+"client": "Test Client D310",
+"clientType": "Adult",
+"added": "2026-12-15",
+"clinician": "Clinician Oak",
+"last": null,
+"next": null,
+"status": "Inactive",
+"payer": null
+}
+]
