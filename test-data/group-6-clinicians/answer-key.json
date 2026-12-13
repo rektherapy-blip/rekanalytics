@@ -1,0 +1,639 @@
+{
+ "settings": {
+  "fee": 150.0,
+  "target": 25.0,
+  "lateFee": 75.0
+ },
+ "keys": {
+  "30": {
+   "counts": {
+    "show": 464,
+    "noshow": 27,
+    "late": 29,
+    "canceled": 22,
+    "clinician": 10,
+    "total": 552
+   },
+   "missedRate": 0.10144927536231885,
+   "overallRate": 0.15942028985507245,
+   "noShowRate": 0.04891304347826087,
+   "lostIncome": 4200.0,
+   "clinicianCanceledValue": 1500.0,
+   "topDay": {
+    "day": 3,
+    "missed": 17,
+    "share": 0.30357142857142855
+   },
+   "repeat": {
+    "count": 46,
+    "missed": 116,
+    "lost": 8700.0
+   },
+   "showsByMonth": {
+    "2026-11": 265,
+    "2026-12": 199
+   },
+   "topSlot": {
+    "day": 3,
+    "part": 1,
+    "missed": 7
+   },
+   "capacity": {
+    "showsPerWeek": 108.26666666666667,
+    "targetWeekly": 150.0,
+    "openPerWeek": 41.733333333333334,
+    "openIncomePerMonth": 27126.666666666668,
+    "fillRate": 0.7217777777777777
+   },
+   "caseload": {
+    "newClients": 31,
+    "dropEligible": 1,
+    "dropped": 1,
+    "retEligible": 0,
+    "retained": 0,
+    "dropoffRate": null,
+    "retentionRate": null,
+    "activeClients": 177,
+    "quietCount": 27,
+    "quietMonthlyValue": 8165.999999999998
+   },
+   "income": {
+    "gross": 81367.0,
+    "client": 53965.0,
+    "insurance": 27402.0,
+    "cardFees": 1699.9,
+    "net": 79667.1,
+    "monthCount": 2,
+    "partialMonth": "2026-12",
+    "trend": 0.000348505271142226,
+    "projection3": 195187.0,
+    "grossPerSession": 128.94928684627575
+   },
+   "fees": {
+    "count": 464,
+    "avgFee": 147.72629310344828
+   },
+   "collections": {
+    "clientOwed": 76490,
+    "owingClients": 230,
+    "unbilled": 8615.0,
+    "unbilledClients": 86,
+    "credits": 75.0,
+    "insuranceOwed": 11398
+   },
+   "aging": {
+    "past61": 61465.0,
+    "pastDue": 73440.0,
+    "chaseCount": 215,
+    "total": 76490.0
+   },
+   "byClinician": {
+    "Clinician Ash": {
+     "shows": 88,
+     "missedRate": 0.12727272727272726,
+     "lost": 1050.0,
+     "activeClients": 32
+    },
+    "Clinician Birch": {
+     "shows": 87,
+     "missedRate": 0.09,
+     "lost": 675.0,
+     "activeClients": 34
+    },
+    "Clinician Cedar": {
+     "shows": 82,
+     "missedRate": 0.1414141414141414,
+     "lost": 1050.0,
+     "activeClients": 33
+    },
+    "Clinician Maple": {
+     "shows": 66,
+     "missedRate": 0.06756756756756757,
+     "lost": 375.0,
+     "activeClients": 25
+    },
+    "Clinician Oak": {
+     "shows": 72,
+     "missedRate": 0.058823529411764705,
+     "lost": 375.0,
+     "activeClients": 27
+    },
+    "Clinician Pine": {
+     "shows": 69,
+     "missedRate": 0.10714285714285714,
+     "lost": 675.0,
+     "activeClients": 26
+    }
+   }
+  },
+  "90": {
+   "counts": {
+    "show": 1361,
+    "noshow": 88,
+    "late": 94,
+    "canceled": 75,
+    "clinician": 34,
+    "total": 1652
+   },
+   "missedRate": 0.11016949152542373,
+   "overallRate": 0.1761501210653753,
+   "noShowRate": 0.053268765133171914,
+   "lostIncome": 13650.0,
+   "clinicianCanceledValue": 5100.0,
+   "topDay": {
+    "day": 3,
+    "missed": 48,
+    "share": 0.26373626373626374
+   },
+   "repeat": {
+    "count": 46,
+    "missed": 116,
+    "lost": 8700.0
+   },
+   "showsByMonth": {
+    "2026-09": 269,
+    "2026-10": 461,
+    "2026-11": 432,
+    "2026-12": 199
+   },
+   "topSlot": {
+    "day": 4,
+    "part": 1,
+    "missed": 22
+   },
+   "capacity": {
+    "showsPerWeek": 105.85555555555555,
+    "targetWeekly": 150.0,
+    "openPerWeek": 44.144444444444446,
+    "openIncomePerMonth": 28693.88888888889,
+    "fillRate": 0.7057037037037037
+   },
+   "caseload": {
+    "newClients": 76,
+    "dropEligible": 46,
+    "dropped": 8,
+    "retEligible": 5,
+    "retained": 3,
+    "dropoffRate": 0.17391304347826086,
+    "retentionRate": 0.6,
+    "activeClients": 177,
+    "quietCount": 27,
+    "quietMonthlyValue": 8165.999999999998
+   },
+   "income": {
+    "gross": 214337.0,
+    "client": 145395.0,
+    "insurance": 68942.0,
+    "cardFees": 4579.95,
+    "net": 209757.05,
+    "monthCount": 4,
+    "partialMonth": "2026-12",
+    "trend": 0.000348505271142226,
+    "projection3": 195187.0,
+    "grossPerSession": 138.7294498381877
+   },
+   "fees": {
+    "count": 1361,
+    "avgFee": 147.20793534166054
+   },
+   "collections": {
+    "clientOwed": 76490,
+    "owingClients": 230,
+    "unbilled": 8615.0,
+    "unbilledClients": 86,
+    "credits": 75.0,
+    "insuranceOwed": 11398
+   },
+   "aging": {
+    "past61": 61465.0,
+    "pastDue": 73440.0,
+    "chaseCount": 215,
+    "total": 76490.0
+   },
+   "byClinician": {
+    "Clinician Ash": {
+     "shows": 255,
+     "missedRate": 0.09771986970684039,
+     "lost": 2250.0,
+     "activeClients": 32
+    },
+    "Clinician Birch": {
+     "shows": 258,
+     "missedRate": 0.09090909090909091,
+     "lost": 2100.0,
+     "activeClients": 34
+    },
+    "Clinician Cedar": {
+     "shows": 242,
+     "missedRate": 0.17207792207792208,
+     "lost": 3975.0,
+     "activeClients": 33
+    },
+    "Clinician Maple": {
+     "shows": 189,
+     "missedRate": 0.09333333333333334,
+     "lost": 1575.0,
+     "activeClients": 25
+    },
+    "Clinician Oak": {
+     "shows": 205,
+     "missedRate": 0.1062992125984252,
+     "lost": 2025.0,
+     "activeClients": 27
+    },
+    "Clinician Pine": {
+     "shows": 212,
+     "missedRate": 0.092,
+     "lost": 1725.0,
+     "activeClients": 26
+    }
+   }
+  },
+  "365": {
+   "counts": {
+    "show": 5480,
+    "noshow": 394,
+    "late": 364,
+    "canceled": 371,
+    "clinician": 102,
+    "total": 6711
+   },
+   "missedRate": 0.11294888988228281,
+   "overallRate": 0.18343018924154372,
+   "noShowRate": 0.05870958128445835,
+   "lostIncome": 56850.0,
+   "clinicianCanceledValue": 15300.0,
+   "topDay": {
+    "day": 3,
+    "missed": 239,
+    "share": 0.3153034300791557
+   },
+   "repeat": {
+    "count": 46,
+    "missed": 116,
+    "lost": 8700.0
+   },
+   "showsByMonth": {
+    "2025-12": 265,
+    "2026-01": 457,
+    "2026-02": 445,
+    "2026-03": 485,
+    "2026-04": 473,
+    "2026-05": 410,
+    "2026-06": 476,
+    "2026-07": 492,
+    "2026-08": 432,
+    "2026-09": 453,
+    "2026-10": 461,
+    "2026-11": 432,
+    "2026-12": 199
+   },
+   "topSlot": {
+    "day": 3,
+    "part": 1,
+    "missed": 94
+   },
+   "capacity": {
+    "showsPerWeek": 105.0958904109589,
+    "targetWeekly": 150.0,
+    "openPerWeek": 44.9041095890411,
+    "openIncomePerMonth": 29187.671232876713,
+    "fillRate": 0.7006392694063927
+   },
+   "caseload": {
+    "newClients": 281,
+    "dropEligible": 251,
+    "dropped": 50,
+    "retEligible": 210,
+    "retained": 136,
+    "dropoffRate": 0.199203187250996,
+    "retentionRate": 0.6476190476190476,
+    "activeClients": 177,
+    "quietCount": 27,
+    "quietMonthlyValue": 8165.999999999998
+   },
+   "income": {
+    "gross": 755474.0,
+    "client": 534410.0,
+    "insurance": 221064.0,
+    "cardFees": 16833.920000000002,
+    "net": 738640.08,
+    "monthCount": 13,
+    "partialMonth": "2026-12",
+    "trend": 0.000348505271142226,
+    "projection3": 195187.0,
+    "grossPerSession": 137.86021897810218
+   },
+   "fees": {
+    "count": 5480,
+    "avgFee": 147.17153284671534
+   },
+   "collections": {
+    "clientOwed": 76490,
+    "owingClients": 230,
+    "unbilled": 8615.0,
+    "unbilledClients": 86,
+    "credits": 75.0,
+    "insuranceOwed": 11398
+   },
+   "aging": {
+    "past61": 61465.0,
+    "pastDue": 73440.0,
+    "chaseCount": 215,
+    "total": 76490.0
+   },
+   "byClinician": {
+    "Clinician Ash": {
+     "shows": 1096,
+     "missedRate": 0.10329341317365269,
+     "lost": 10350.0,
+     "activeClients": 32
+    },
+    "Clinician Birch": {
+     "shows": 1099,
+     "missedRate": 0.09818731117824774,
+     "lost": 9750.0,
+     "activeClients": 34
+    },
+    "Clinician Cedar": {
+     "shows": 850,
+     "missedRate": 0.1649954421148587,
+     "lost": 13575.0,
+     "activeClients": 33
+    },
+    "Clinician Maple": {
+     "shows": 666,
+     "missedRate": 0.10173697270471464,
+     "lost": 6150.0,
+     "activeClients": 25
+    },
+    "Clinician Oak": {
+     "shows": 807,
+     "missedRate": 0.10873983739837398,
+     "lost": 8025.0,
+     "activeClients": 27
+    },
+    "Clinician Pine": {
+     "shows": 962,
+     "missedRate": 0.10309278350515463,
+     "lost": 9000.0,
+     "activeClients": 26
+    }
+   }
+  },
+  "all": {
+   "counts": {
+    "show": 5480,
+    "noshow": 394,
+    "late": 364,
+    "canceled": 371,
+    "clinician": 102,
+    "total": 6711
+   },
+   "missedRate": 0.11294888988228281,
+   "overallRate": 0.18343018924154372,
+   "noShowRate": 0.05870958128445835,
+   "lostIncome": 56850.0,
+   "clinicianCanceledValue": 15300.0,
+   "topDay": {
+    "day": 3,
+    "missed": 239,
+    "share": 0.3153034300791557
+   },
+   "repeat": {
+    "count": 46,
+    "missed": 116,
+    "lost": 8700.0
+   },
+   "showsByMonth": {
+    "2025-12": 265,
+    "2026-01": 457,
+    "2026-02": 445,
+    "2026-03": 485,
+    "2026-04": 473,
+    "2026-05": 410,
+    "2026-06": 476,
+    "2026-07": 492,
+    "2026-08": 432,
+    "2026-09": 453,
+    "2026-10": 461,
+    "2026-11": 432,
+    "2026-12": 199
+   },
+   "topSlot": {
+    "day": 3,
+    "part": 1,
+    "missed": 94
+   },
+   "capacity": {
+    "showsPerWeek": 105.0958904109589,
+    "targetWeekly": 150.0,
+    "openPerWeek": 44.9041095890411,
+    "openIncomePerMonth": 29187.671232876713,
+    "fillRate": 0.7006392694063927
+   },
+   "caseload": {
+    "newClients": 281,
+    "dropEligible": 251,
+    "dropped": 50,
+    "retEligible": 210,
+    "retained": 136,
+    "dropoffRate": 0.199203187250996,
+    "retentionRate": 0.6476190476190476,
+    "activeClients": 177,
+    "quietCount": 27,
+    "quietMonthlyValue": 8165.999999999998
+   },
+   "income": {
+    "gross": 755474.0,
+    "client": 534410.0,
+    "insurance": 221064.0,
+    "cardFees": 16833.920000000002,
+    "net": 738640.08,
+    "monthCount": 13,
+    "partialMonth": "2026-12",
+    "trend": 0.000348505271142226,
+    "projection3": 195187.0,
+    "grossPerSession": 137.86021897810218
+   },
+   "fees": {
+    "count": 5480,
+    "avgFee": 147.17153284671534
+   },
+   "collections": {
+    "clientOwed": 76490,
+    "owingClients": 230,
+    "unbilled": 8615.0,
+    "unbilledClients": 86,
+    "credits": 75.0,
+    "insuranceOwed": 11398
+   },
+   "aging": {
+    "past61": 61465.0,
+    "pastDue": 73440.0,
+    "chaseCount": 215,
+    "total": 76490.0
+   },
+   "byClinician": {
+    "Clinician Ash": {
+     "shows": 1096,
+     "missedRate": 0.10329341317365269,
+     "lost": 10350.0,
+     "activeClients": 32
+    },
+    "Clinician Birch": {
+     "shows": 1099,
+     "missedRate": 0.09818731117824774,
+     "lost": 9750.0,
+     "activeClients": 34
+    },
+    "Clinician Cedar": {
+     "shows": 850,
+     "missedRate": 0.1649954421148587,
+     "lost": 13575.0,
+     "activeClients": 33
+    },
+    "Clinician Maple": {
+     "shows": 666,
+     "missedRate": 0.10173697270471464,
+     "lost": 6150.0,
+     "activeClients": 25
+    },
+    "Clinician Oak": {
+     "shows": 807,
+     "missedRate": 0.10873983739837398,
+     "lost": 8025.0,
+     "activeClients": 27
+    },
+    "Clinician Pine": {
+     "shows": 962,
+     "missedRate": 0.10309278350515463,
+     "lost": 9000.0,
+     "activeClients": 26
+    }
+   }
+  },
+  "90|Clinician Birch": {
+   "counts": {
+    "show": 258,
+    "noshow": 17,
+    "late": 11,
+    "canceled": 16,
+    "clinician": 6,
+    "total": 308
+   },
+   "missedRate": 0.09090909090909091,
+   "overallRate": 0.16233766233766234,
+   "noShowRate": 0.05519480519480519,
+   "lostIncome": 2100.0,
+   "clinicianCanceledValue": 900.0,
+   "topDay": {
+    "day": 1,
+    "missed": 11,
+    "share": 0.39285714285714285
+   },
+   "repeat": {
+    "count": 5,
+    "missed": 14,
+    "lost": 1050.0
+   },
+   "showsByMonth": {
+    "2026-09": 53,
+    "2026-10": 89,
+    "2026-11": 82,
+    "2026-12": 34
+   },
+   "topSlot": {
+    "day": 1,
+    "part": 2,
+    "missed": 7
+   },
+   "capacity": {
+    "showsPerWeek": 20.066666666666666,
+    "targetWeekly": 25.0,
+    "openPerWeek": 4.933333333333334,
+    "openIncomePerMonth": 3206.6666666666665,
+    "fillRate": 0.8026666666666666
+   },
+   "caseload": {
+    "newClients": 9,
+    "dropEligible": 3,
+    "dropped": 2,
+    "retEligible": 0,
+    "retained": 0,
+    "dropoffRate": null,
+    "retentionRate": null,
+    "activeClients": 34,
+    "quietCount": 4,
+    "quietMonthlyValue": 1258.5365853658536
+   },
+   "income": {
+    "gross": 214337.0,
+    "client": 145395.0,
+    "insurance": 68942.0,
+    "cardFees": 4579.95,
+    "net": 209757.05,
+    "monthCount": 4,
+    "partialMonth": "2026-12",
+    "trend": 0.000348505271142226,
+    "projection3": 195187.0
+   },
+   "fees": {
+    "count": 258,
+    "avgFee": 153.74031007751938
+   },
+   "collections": {
+    "clientOwed": 13845,
+    "owingClients": 46,
+    "unbilled": 1480.0,
+    "unbilledClients": 13,
+    "credits": 75.0,
+    "insuranceOwed": 1376
+   },
+   "aging": {
+    "past61": 11340.0,
+    "pastDue": 13300.0,
+    "chaseCount": 45,
+    "total": 13845.0
+   },
+   "byClinician": {
+    "Clinician Ash": {
+     "shows": 255,
+     "missedRate": 0.09771986970684039,
+     "lost": 2250.0,
+     "activeClients": 32
+    },
+    "Clinician Birch": {
+     "shows": 258,
+     "missedRate": 0.09090909090909091,
+     "lost": 2100.0,
+     "activeClients": 34
+    },
+    "Clinician Cedar": {
+     "shows": 242,
+     "missedRate": 0.17207792207792208,
+     "lost": 3975.0,
+     "activeClients": 33
+    },
+    "Clinician Maple": {
+     "shows": 189,
+     "missedRate": 0.09333333333333334,
+     "lost": 1575.0,
+     "activeClients": 25
+    },
+    "Clinician Oak": {
+     "shows": 205,
+     "missedRate": 0.1062992125984252,
+     "lost": 2025.0,
+     "activeClients": 27
+    },
+    "Clinician Pine": {
+     "shows": 212,
+     "missedRate": 0.092,
+     "lost": 1725.0,
+     "activeClients": 26
+    }
+   }
+  }
+ }
+}

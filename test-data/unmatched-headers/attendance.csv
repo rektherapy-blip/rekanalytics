@@ -1,0 +1,328 @@
+Patient Full Name,Seen By,Appt Day,Attendance Result
+Test Client A002,Clinician Ash,08/13/2026,Show
+Test Client A006,Clinician Ash,08/13/2026,Show
+Test Client A008,Clinician Ash,08/13/2026,Show
+Test Client A009,Clinician Ash,08/13/2026,Show
+Test Client A013,Clinician Ash,08/13/2026,Show
+Test Client A015,Clinician Ash,08/13/2026,Show
+Test Client A016,Clinician Ash,08/13/2026,Show
+Test Client A019,Clinician Ash,08/13/2026,No show
+Test Client A007,Clinician Ash,08/14/2026,Show
+Test Client A011,Clinician Ash,08/14/2026,Show
+Test Client A004,Clinician Ash,08/17/2026,Late canceled
+Test Client A020,Clinician Ash,08/17/2026,Show
+Test Client A005,Clinician Ash,08/18/2026,Canceled
+Test Client A012,Clinician Ash,08/18/2026,Show
+Test Client A017,Clinician Ash,08/18/2026,Show
+Test Client A018,Clinician Ash,08/18/2026,Show
+Test Client A021,Clinician Ash,08/18/2026,Show
+Test Client A022,Clinician Ash,08/18/2026,Show
+Test Client A010,Clinician Ash,08/19/2026,Show
+Test Client A014,Clinician Ash,08/19/2026,Show
+Test Client A002,Clinician Ash,08/20/2026,Show
+Test Client A003,Clinician Ash,08/20/2026,Show
+Test Client A006,Clinician Ash,08/20/2026,Show
+Test Client A008,Clinician Ash,08/20/2026,Show
+Test Client A009,Clinician Ash,08/20/2026,Canceled
+Test Client A013,Clinician Ash,08/20/2026,Late canceled
+Test Client A016,Clinician Ash,08/20/2026,Show
+Test Client A019,Clinician Ash,08/20/2026,Show
+Test Client A001,Clinician Ash,08/21/2026,Show
+Test Client A007,Clinician Ash,08/21/2026,Show
+Test Client A012,Clinician Ash,08/25/2026,Show
+Test Client A017,Clinician Ash,08/25/2026,No show
+Test Client A018,Clinician Ash,08/25/2026,Show
+Test Client A022,Clinician Ash,08/25/2026,Show
+Test Client A010,Clinician Ash,08/26/2026,Show
+Test Client A014,Clinician Ash,08/26/2026,Show
+Test Client A002,Clinician Ash,08/27/2026,Show
+Test Client A006,Clinician Ash,08/27/2026,Show
+Test Client A008,Clinician Ash,08/27/2026,Show
+Test Client A009,Clinician Ash,08/27/2026,Show
+Test Client A013,Clinician Ash,08/27/2026,Show
+Test Client A015,Clinician Ash,08/27/2026,No show
+Test Client A016,Clinician Ash,08/27/2026,Show
+Test Client A019,Clinician Ash,08/27/2026,Show
+Test Client A007,Clinician Ash,08/28/2026,Show
+Test Client A011,Clinician Ash,08/28/2026,Show
+Test Client A004,Clinician Ash,08/31/2026,Show
+Test Client A020,Clinician Ash,08/31/2026,Show
+Test Client A005,Clinician Ash,09/01/2026,Canceled
+Test Client A012,Clinician Ash,09/01/2026,Show
+Test Client A017,Clinician Ash,09/01/2026,No show
+Test Client A018,Clinician Ash,09/01/2026,Show
+Test Client A021,Clinician Ash,09/01/2026,Show
+Test Client A022,Clinician Ash,09/01/2026,Show
+Test Client A023,Clinician Ash,09/01/2026,Show
+Test Client A010,Clinician Ash,09/02/2026,Canceled
+Test Client A014,Clinician Ash,09/02/2026,Show
+Test Client A002,Clinician Ash,09/03/2026,Clinician canceled
+Test Client A003,Clinician Ash,09/03/2026,Show
+Test Client A006,Clinician Ash,09/03/2026,Show
+Test Client A008,Clinician Ash,09/03/2026,Show
+Test Client A009,Clinician Ash,09/03/2026,Show
+Test Client A013,Clinician Ash,09/03/2026,Show
+Test Client A016,Clinician Ash,09/03/2026,Show
+Test Client A019,Clinician Ash,09/03/2026,Show
+Test Client A001,Clinician Ash,09/04/2026,Show
+Test Client A007,Clinician Ash,09/04/2026,Show
+Test Client A024,Clinician Ash,09/04/2026,Show
+Test Client A012,Clinician Ash,09/08/2026,Show
+Test Client A017,Clinician Ash,09/08/2026,Show
+Test Client A018,Clinician Ash,09/08/2026,No show
+Test Client A022,Clinician Ash,09/08/2026,Show
+Test Client A023,Clinician Ash,09/08/2026,Late canceled
+Test Client A010,Clinician Ash,09/09/2026,Show
+Test Client A014,Clinician Ash,09/09/2026,Show
+Test Client A002,Clinician Ash,09/10/2026,Show
+Test Client A006,Clinician Ash,09/10/2026,Show
+Test Client A008,Clinician Ash,09/10/2026,Show
+Test Client A009,Clinician Ash,09/10/2026,Show
+Test Client A013,Clinician Ash,09/10/2026,Show
+Test Client A015,Clinician Ash,09/10/2026,Show
+Test Client A016,Clinician Ash,09/10/2026,Show
+Test Client A019,Clinician Ash,09/10/2026,Show
+Test Client A007,Clinician Ash,09/11/2026,Late canceled
+Test Client A011,Clinician Ash,09/11/2026,Show
+Test Client A024,Clinician Ash,09/11/2026,Show
+Test Client A004,Clinician Ash,09/14/2026,Show
+Test Client A020,Clinician Ash,09/14/2026,Show
+Test Client A005,Clinician Ash,09/15/2026,Show
+Test Client A012,Clinician Ash,09/15/2026,Show
+Test Client A017,Clinician Ash,09/15/2026,Show
+Test Client A018,Clinician Ash,09/15/2026,Show
+Test Client A021,Clinician Ash,09/15/2026,Late canceled
+Test Client A022,Clinician Ash,09/15/2026,Show
+Test Client A023,Clinician Ash,09/15/2026,No show
+Test Client A025,Clinician Ash,09/15/2026,Show
+Test Client A010,Clinician Ash,09/16/2026,Canceled
+Test Client A014,Clinician Ash,09/16/2026,No show
+Test Client A002,Clinician Ash,09/17/2026,Show
+Test Client A003,Clinician Ash,09/17/2026,Show
+Test Client A006,Clinician Ash,09/17/2026,Late canceled
+Test Client A008,Clinician Ash,09/17/2026,Show
+Test Client A009,Clinician Ash,09/17/2026,Show
+Test Client A019,Clinician Ash,09/17/2026,Show
+Test Client A001,Clinician Ash,09/18/2026,Late canceled
+Test Client A007,Clinician Ash,09/18/2026,Show
+Test Client A024,Clinician Ash,09/18/2026,Show
+Test Client A012,Clinician Ash,09/22/2026,Show
+Test Client A017,Clinician Ash,09/22/2026,Show
+Test Client A018,Clinician Ash,09/22/2026,Show
+Test Client A022,Clinician Ash,09/22/2026,Clinician canceled
+Test Client A023,Clinician Ash,09/22/2026,Show
+Test Client A010,Clinician Ash,09/23/2026,No show
+Test Client A014,Clinician Ash,09/23/2026,Show
+Test Client A002,Clinician Ash,09/24/2026,Show
+Test Client A006,Clinician Ash,09/24/2026,Late canceled
+Test Client A008,Clinician Ash,09/24/2026,Show
+Test Client A009,Clinician Ash,09/24/2026,Show
+Test Client A015,Clinician Ash,09/24/2026,Show
+Test Client A019,Clinician Ash,09/24/2026,Show
+Test Client A026,Clinician Ash,09/24/2026,Show
+Test Client A007,Clinician Ash,09/25/2026,Show
+Test Client A011,Clinician Ash,09/25/2026,Show
+Test Client A024,Clinician Ash,09/25/2026,Show
+Test Client A004,Clinician Ash,09/28/2026,Show
+Test Client A020,Clinician Ash,09/28/2026,Show
+Test Client A005,Clinician Ash,09/29/2026,Show
+Test Client A012,Clinician Ash,09/29/2026,Show
+Test Client A017,Clinician Ash,09/29/2026,Show
+Test Client A018,Clinician Ash,09/29/2026,Show
+Test Client A021,Clinician Ash,09/29/2026,Show
+Test Client A022,Clinician Ash,09/29/2026,Show
+Test Client A023,Clinician Ash,09/29/2026,Show
+Test Client A010,Clinician Ash,09/30/2026,Show
+Test Client A014,Clinician Ash,09/30/2026,Show
+Test Client A002,Clinician Ash,10/01/2026,Show
+Test Client A003,Clinician Ash,10/01/2026,Show
+Test Client A006,Clinician Ash,10/01/2026,Show
+Test Client A008,Clinician Ash,10/01/2026,Show
+Test Client A009,Clinician Ash,10/01/2026,Canceled
+Test Client A019,Clinician Ash,10/01/2026,Show
+Test Client A001,Clinician Ash,10/02/2026,Show
+Test Client A007,Clinician Ash,10/02/2026,Show
+Test Client A024,Clinician Ash,10/02/2026,Show
+Test Client A012,Clinician Ash,10/06/2026,Show
+Test Client A018,Clinician Ash,10/06/2026,Late canceled
+Test Client A022,Clinician Ash,10/06/2026,Show
+Test Client A023,Clinician Ash,10/06/2026,Late canceled
+Test Client A010,Clinician Ash,10/07/2026,Show
+Test Client A014,Clinician Ash,10/07/2026,Show
+Test Client A002,Clinician Ash,10/08/2026,Show
+Test Client A006,Clinician Ash,10/08/2026,Show
+Test Client A008,Clinician Ash,10/08/2026,Show
+Test Client A009,Clinician Ash,10/08/2026,Show
+Test Client A015,Clinician Ash,10/08/2026,Show
+Test Client A019,Clinician Ash,10/08/2026,Show
+Test Client A026,Clinician Ash,10/08/2026,Show
+Test Client A007,Clinician Ash,10/09/2026,Show
+Test Client A011,Clinician Ash,10/09/2026,Late canceled
+Test Client A024,Clinician Ash,10/09/2026,Show
+Test Client A004,Clinician Ash,10/12/2026,Clinician canceled
+Test Client A020,Clinician Ash,10/12/2026,Show
+Test Client A005,Clinician Ash,10/13/2026,Show
+Test Client A012,Clinician Ash,10/13/2026,Canceled
+Test Client A018,Clinician Ash,10/13/2026,Canceled
+Test Client A021,Clinician Ash,10/13/2026,Show
+Test Client A022,Clinician Ash,10/13/2026,Show
+Test Client A023,Clinician Ash,10/13/2026,Show
+Test Client A010,Clinician Ash,10/14/2026,Show
+Test Client A014,Clinician Ash,10/14/2026,Show
+Test Client A002,Clinician Ash,10/15/2026,Show
+Test Client A003,Clinician Ash,10/15/2026,Show
+Test Client A006,Clinician Ash,10/15/2026,Show
+Test Client A008,Clinician Ash,10/15/2026,Show
+Test Client A009,Clinician Ash,10/15/2026,Canceled
+Test Client A019,Clinician Ash,10/15/2026,Show
+Test Client A001,Clinician Ash,10/16/2026,Show
+Test Client A007,Clinician Ash,10/16/2026,Show
+Test Client A024,Clinician Ash,10/16/2026,Show
+Test Client A012,Clinician Ash,10/20/2026,Show
+Test Client A018,Clinician Ash,10/20/2026,Show
+Test Client A022,Clinician Ash,10/20/2026,Show
+Test Client A023,Clinician Ash,10/20/2026,Show
+Test Client A010,Clinician Ash,10/21/2026,Show
+Test Client A014,Clinician Ash,10/21/2026,Canceled
+Test Client A002,Clinician Ash,10/22/2026,Late canceled
+Test Client A006,Clinician Ash,10/22/2026,Show
+Test Client A008,Clinician Ash,10/22/2026,Show
+Test Client A009,Clinician Ash,10/22/2026,Show
+Test Client A015,Clinician Ash,10/22/2026,Show
+Test Client A019,Clinician Ash,10/22/2026,Show
+Test Client A007,Clinician Ash,10/23/2026,Show
+Test Client A011,Clinician Ash,10/23/2026,Show
+Test Client A024,Clinician Ash,10/23/2026,Show
+Test Client A004,Clinician Ash,10/26/2026,Show
+Test Client A020,Clinician Ash,10/26/2026,Show
+Test Client A005,Clinician Ash,10/27/2026,Show
+Test Client A012,Clinician Ash,10/27/2026,Show
+Test Client A018,Clinician Ash,10/27/2026,Show
+Test Client A021,Clinician Ash,10/27/2026,Show
+Test Client A022,Clinician Ash,10/27/2026,No show
+Test Client A023,Clinician Ash,10/27/2026,Canceled
+Test Client A010,Clinician Ash,10/28/2026,Show
+Test Client A014,Clinician Ash,10/28/2026,Show
+Test Client A002,Clinician Ash,10/29/2026,Show
+Test Client A003,Clinician Ash,10/29/2026,Show
+Test Client A006,Clinician Ash,10/29/2026,Show
+Test Client A008,Clinician Ash,10/29/2026,Show
+Test Client A009,Clinician Ash,10/29/2026,Show
+Test Client A019,Clinician Ash,10/29/2026,Show
+Test Client A001,Clinician Ash,10/30/2026,Show
+Test Client A007,Clinician Ash,10/30/2026,Show
+Test Client A024,Clinician Ash,10/30/2026,Show
+Test Client A027,Clinician Ash,10/30/2026,Show
+Test Client A012,Clinician Ash,11/03/2026,Show
+Test Client A018,Clinician Ash,11/03/2026,Show
+Test Client A022,Clinician Ash,11/03/2026,Late canceled
+Test Client A023,Clinician Ash,11/03/2026,Late canceled
+Test Client A010,Clinician Ash,11/04/2026,Show
+Test Client A014,Clinician Ash,11/04/2026,Show
+Test Client A002,Clinician Ash,11/05/2026,Show
+Test Client A006,Clinician Ash,11/05/2026,Show
+Test Client A008,Clinician Ash,11/05/2026,Show
+Test Client A009,Clinician Ash,11/05/2026,Show
+Test Client A015,Clinician Ash,11/05/2026,Show
+Test Client A019,Clinician Ash,11/05/2026,Show
+Test Client A011,Clinician Ash,11/06/2026,Show
+Test Client A024,Clinician Ash,11/06/2026,Late canceled
+Test Client A027,Clinician Ash,11/06/2026,Show
+Test Client A004,Clinician Ash,11/09/2026,Show
+Test Client A020,Clinician Ash,11/09/2026,Show
+Test Client A005,Clinician Ash,11/10/2026,Show
+Test Client A012,Clinician Ash,11/10/2026,Show
+Test Client A018,Clinician Ash,11/10/2026,Show
+Test Client A021,Clinician Ash,11/10/2026,Show
+Test Client A022,Clinician Ash,11/10/2026,Show
+Test Client A023,Clinician Ash,11/10/2026,Canceled
+Test Client A010,Clinician Ash,11/11/2026,Clinician canceled
+Test Client A014,Clinician Ash,11/11/2026,Show
+Test Client A002,Clinician Ash,11/12/2026,Late canceled
+Test Client A003,Clinician Ash,11/12/2026,Show
+Test Client A006,Clinician Ash,11/12/2026,No show
+Test Client A008,Clinician Ash,11/12/2026,Show
+Test Client A009,Clinician Ash,11/12/2026,No show
+Test Client A019,Clinician Ash,11/12/2026,Show
+Test Client A001,Clinician Ash,11/13/2026,No show
+Test Client A024,Clinician Ash,11/13/2026,Show
+Test Client A028,Clinician Ash,11/16/2026,Show
+Test Client A012,Clinician Ash,11/17/2026,No show
+Test Client A018,Clinician Ash,11/17/2026,Show
+Test Client A022,Clinician Ash,11/17/2026,Show
+Test Client A023,Clinician Ash,11/17/2026,Show
+Test Client A029,Clinician Ash,11/17/2026,Show
+Test Client A010,Clinician Ash,11/18/2026,Show
+Test Client A014,Clinician Ash,11/18/2026,Show
+Test Client A002,Clinician Ash,11/19/2026,Show
+Test Client A006,Clinician Ash,11/19/2026,Canceled
+Test Client A008,Clinician Ash,11/19/2026,Show
+Test Client A009,Clinician Ash,11/19/2026,Show
+Test Client A015,Clinician Ash,11/19/2026,Late canceled
+Test Client A019,Clinician Ash,11/19/2026,Show
+Test Client A011,Clinician Ash,11/20/2026,Show
+Test Client A024,Clinician Ash,11/20/2026,Show
+Test Client A004,Clinician Ash,11/23/2026,Show
+Test Client A020,Clinician Ash,11/23/2026,Show
+Test Client A028,Clinician Ash,11/23/2026,Show
+Test Client A005,Clinician Ash,11/24/2026,No show
+Test Client A012,Clinician Ash,11/24/2026,Show
+Test Client A018,Clinician Ash,11/24/2026,Clinician canceled
+Test Client A021,Clinician Ash,11/24/2026,Show
+Test Client A022,Clinician Ash,11/24/2026,Show
+Test Client A023,Clinician Ash,11/24/2026,Show
+Test Client A030,Clinician Ash,11/24/2026,Show
+Test Client A010,Clinician Ash,11/25/2026,Show
+Test Client A014,Clinician Ash,11/25/2026,Show
+Test Client A002,Clinician Ash,11/26/2026,Late canceled
+Test Client A003,Clinician Ash,11/26/2026,Late canceled
+Test Client A006,Clinician Ash,11/26/2026,Show
+Test Client A008,Clinician Ash,11/26/2026,Show
+Test Client A009,Clinician Ash,11/26/2026,Show
+Test Client A019,Clinician Ash,11/26/2026,Show
+Test Client A032,Clinician Ash,11/26/2026,Show
+Test Client A001,Clinician Ash,11/27/2026,Show
+Test Client A024,Clinician Ash,11/27/2026,Show
+Test Client A028,Clinician Ash,11/30/2026,Show
+Test Client A012,Clinician Ash,12/01/2026,Show
+Test Client A018,Clinician Ash,12/01/2026,Show
+Test Client A022,Clinician Ash,12/01/2026,Show
+Test Client A023,Clinician Ash,12/01/2026,Show
+Test Client A029,Clinician Ash,12/01/2026,Show
+Test Client A030,Clinician Ash,12/01/2026,Show
+Test Client A033,Clinician Ash,12/01/2026,Show
+Test Client A010,Clinician Ash,12/02/2026,Show
+Test Client A014,Clinician Ash,12/02/2026,Show
+Test Client A002,Clinician Ash,12/03/2026,Show
+Test Client A006,Clinician Ash,12/03/2026,Show
+Test Client A008,Clinician Ash,12/03/2026,Show
+Test Client A009,Clinician Ash,12/03/2026,Late canceled
+Test Client A015,Clinician Ash,12/03/2026,Show
+Test Client A019,Clinician Ash,12/03/2026,Show
+Test Client A031,Clinician Ash,12/03/2026,Show
+Test Client A032,Clinician Ash,12/03/2026,Show
+Test Client A011,Clinician Ash,12/04/2026,Show
+Test Client A024,Clinician Ash,12/04/2026,No show
+Test Client A004,Clinician Ash,12/07/2026,Show
+Test Client A020,Clinician Ash,12/07/2026,Show
+Test Client A028,Clinician Ash,12/07/2026,Show
+Test Client A005,Clinician Ash,12/08/2026,No show
+Test Client A012,Clinician Ash,12/08/2026,Late canceled
+Test Client A018,Clinician Ash,12/08/2026,Show
+Test Client A021,Clinician Ash,12/08/2026,Show
+Test Client A022,Clinician Ash,12/08/2026,Show
+Test Client A023,Clinician Ash,12/08/2026,Show
+Test Client A030,Clinician Ash,12/08/2026,Show
+Test Client A010,Clinician Ash,12/09/2026,Show
+Test Client A014,Clinician Ash,12/09/2026,Canceled
+Test Client A002,Clinician Ash,12/10/2026,Show
+Test Client A003,Clinician Ash,12/10/2026,Show
+Test Client A006,Clinician Ash,12/10/2026,Show
+Test Client A008,Clinician Ash,12/10/2026,Show
+Test Client A009,Clinician Ash,12/10/2026,Canceled
+Test Client A019,Clinician Ash,12/10/2026,Show
+Test Client A031,Clinician Ash,12/10/2026,Show
+Test Client A032,Clinician Ash,12/10/2026,Show
+Test Client A001,Clinician Ash,12/11/2026,Show
+Test Client A024,Clinician Ash,12/11/2026,Show
+Test Client A034,Clinician Ash,12/11/2026,Show

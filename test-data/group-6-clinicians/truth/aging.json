@@ -1,0 +1,2072 @@
+[
+{
+"client": "Test Client A001",
+"clinician": "Clinician Ash",
+"current": 0.0,
+"past30": 75.0,
+"past60": 150.0,
+"past61": 450.0,
+"total": 675.0
+},
+{
+"client": "Test Client A002",
+"clinician": "Clinician Ash",
+"current": 0.0,
+"past30": 0.0,
+"past60": 0.0,
+"past61": 130.0,
+"total": 130.0
+},
+{
+"client": "Test Client A003",
+"clinician": "Clinician Ash",
+"current": 0.0,
+"past30": 0.0,
+"past60": 75.0,
+"past61": 225.0,
+"total": 300.0
+},
+{
+"client": "Test Client A004",
+"clinician": "Clinician Ash",
+"current": 0.0,
+"past30": 0.0,
+"past60": 0.0,
+"past61": 150.0,
+"total": 150.0
+},
+{
+"client": "Test Client A005",
+"clinician": "Clinician Ash",
+"current": 0.0,
+"past30": 0.0,
+"past60": 0.0,
+"past61": 60.0,
+"total": 60.0
+},
+{
+"client": "Test Client A006",
+"clinician": "Clinician Ash",
+"current": 0.0,
+"past30": 0.0,
+"past60": 0.0,
+"past61": 75.0,
+"total": 75.0
+},
+{
+"client": "Test Client A007",
+"clinician": "Clinician Ash",
+"current": 0.0,
+"past30": 0.0,
+"past60": 0.0,
+"past61": 600.0,
+"total": 600.0
+},
+{
+"client": "Test Client A008",
+"clinician": "Clinician Ash",
+"current": 0.0,
+"past30": 0.0,
+"past60": 0.0,
+"past61": 390.0,
+"total": 390.0
+},
+{
+"client": "Test Client A009",
+"clinician": "Clinician Ash",
+"current": 0.0,
+"past30": 0.0,
+"past60": 0.0,
+"past61": 375.0,
+"total": 375.0
+},
+{
+"client": "Test Client A011",
+"clinician": "Clinician Ash",
+"current": 0.0,
+"past30": 0.0,
+"past60": 0.0,
+"past61": 450.0,
+"total": 450.0
+},
+{
+"client": "Test Client A012",
+"clinician": "Clinician Ash",
+"current": 0.0,
+"past30": 0.0,
+"past60": 0.0,
+"past61": 130.0,
+"total": 130.0
+},
+{
+"client": "Test Client A013",
+"clinician": "Clinician Ash",
+"current": 0.0,
+"past30": 0.0,
+"past60": 0.0,
+"past61": 1050.0,
+"total": 1050.0
+},
+{
+"client": "Test Client A014",
+"clinician": "Clinician Ash",
+"current": 0.0,
+"past30": 150.0,
+"past60": 0.0,
+"past61": 300.0,
+"total": 450.0
+},
+{
+"client": "Test Client A015",
+"clinician": "Clinician Ash",
+"current": 150.0,
+"past30": 150.0,
+"past60": 150.0,
+"past61": 150.0,
+"total": 600.0
+},
+{
+"client": "Test Client A016",
+"clinician": "Clinician Ash",
+"current": 0.0,
+"past30": 150.0,
+"past60": 0.0,
+"past61": 225.0,
+"total": 375.0
+},
+{
+"client": "Test Client A017",
+"clinician": "Clinician Ash",
+"current": 0.0,
+"past30": 0.0,
+"past60": 0.0,
+"past61": 255.0,
+"total": 255.0
+},
+{
+"client": "Test Client A018",
+"clinician": "Clinician Ash",
+"current": 0.0,
+"past30": 130.0,
+"past60": 0.0,
+"past61": 75.0,
+"total": 205.0
+},
+{
+"client": "Test Client A019",
+"clinician": "Clinician Ash",
+"current": 0.0,
+"past30": 0.0,
+"past60": 0.0,
+"past61": 30.0,
+"total": 30.0
+},
+{
+"client": "Test Client A020",
+"clinician": "Clinician Ash",
+"current": 0.0,
+"past30": 0.0,
+"past60": 0.0,
+"past61": 130.0,
+"total": 130.0
+},
+{
+"client": "Test Client A021",
+"clinician": "Clinician Ash",
+"current": 0.0,
+"past30": 0.0,
+"past60": 30.0,
+"past61": 0.0,
+"total": 30.0
+},
+{
+"client": "Test Client A022",
+"clinician": "Clinician Ash",
+"current": 0.0,
+"past30": 0.0,
+"past60": 0.0,
+"past61": 260.0,
+"total": 260.0
+},
+{
+"client": "Test Client A023",
+"clinician": "Clinician Ash",
+"current": 0.0,
+"past30": 0.0,
+"past60": 0.0,
+"past61": 1115.0,
+"total": 1115.0
+},
+{
+"client": "Test Client A024",
+"clinician": "Clinician Ash",
+"current": 105.0,
+"past30": 0.0,
+"past60": 30.0,
+"past61": 150.0,
+"total": 285.0
+},
+{
+"client": "Test Client A027",
+"clinician": "Clinician Ash",
+"current": 150.0,
+"past30": 150.0,
+"past60": 225.0,
+"past61": 1725.0,
+"total": 2250.0
+},
+{
+"client": "Test Client A029",
+"clinician": "Clinician Ash",
+"current": 0.0,
+"past30": 0.0,
+"past60": 0.0,
+"past61": 300.0,
+"total": 300.0
+},
+{
+"client": "Test Client A030",
+"clinician": "Clinician Ash",
+"current": 0.0,
+"past30": 0.0,
+"past60": 0.0,
+"past61": 30.0,
+"total": 30.0
+},
+{
+"client": "Test Client A031",
+"clinician": "Clinician Ash",
+"current": 30.0,
+"past30": 0.0,
+"past60": 0.0,
+"past61": 60.0,
+"total": 90.0
+},
+{
+"client": "Test Client A033",
+"clinician": "Clinician Ash",
+"current": 0.0,
+"past30": 0.0,
+"past60": 0.0,
+"past61": 1215.0,
+"total": 1215.0
+},
+{
+"client": "Test Client A035",
+"clinician": "Clinician Ash",
+"current": 0.0,
+"past30": 0.0,
+"past60": 0.0,
+"past61": 150.0,
+"total": 150.0
+},
+{
+"client": "Test Client A037",
+"clinician": "Clinician Ash",
+"current": 0.0,
+"past30": 0.0,
+"past60": 0.0,
+"past61": 1050.0,
+"total": 1050.0
+},
+{
+"client": "Test Client A038",
+"clinician": "Clinician Ash",
+"current": 0.0,
+"past30": 0.0,
+"past60": 0.0,
+"past61": 30.0,
+"total": 30.0
+},
+{
+"client": "Test Client A041",
+"clinician": "Clinician Ash",
+"current": 0.0,
+"past30": 0.0,
+"past60": 0.0,
+"past61": 390.0,
+"total": 390.0
+},
+{
+"client": "Test Client A043",
+"clinician": "Clinician Ash",
+"current": 0.0,
+"past30": 0.0,
+"past60": 30.0,
+"past61": 180.0,
+"total": 210.0
+},
+{
+"client": "Test Client A044",
+"clinician": "Clinician Ash",
+"current": 0.0,
+"past30": 0.0,
+"past60": 0.0,
+"past61": 90.0,
+"total": 90.0
+},
+{
+"client": "Test Client A045",
+"clinician": "Clinician Ash",
+"current": 0.0,
+"past30": 0.0,
+"past60": 0.0,
+"past61": 225.0,
+"total": 225.0
+},
+{
+"client": "Test Client A046",
+"clinician": "Clinician Ash",
+"current": 0.0,
+"past30": 0.0,
+"past60": 0.0,
+"past61": 150.0,
+"total": 150.0
+},
+{
+"client": "Test Client A047",
+"clinician": "Clinician Ash",
+"current": 0.0,
+"past30": 0.0,
+"past60": 0.0,
+"past61": 390.0,
+"total": 390.0
+},
+{
+"client": "Test Client A050",
+"clinician": "Clinician Ash",
+"current": 0.0,
+"past30": 0.0,
+"past60": 0.0,
+"past61": 30.0,
+"total": 30.0
+},
+{
+"client": "Test Client A053",
+"clinician": "Clinician Ash",
+"current": 0.0,
+"past30": 0.0,
+"past60": 0.0,
+"past61": 475.0,
+"total": 475.0
+},
+{
+"client": "Test Client A054",
+"clinician": "Clinician Ash",
+"current": 0.0,
+"past30": 30.0,
+"past60": 0.0,
+"past61": 0.0,
+"total": 30.0
+},
+{
+"client": "Test Client A057",
+"clinician": "Clinician Ash",
+"current": 105.0,
+"past30": 0.0,
+"past60": 75.0,
+"past61": 30.0,
+"total": 210.0
+},
+{
+"client": "Test Client A063",
+"clinician": "Clinician Ash",
+"current": 0.0,
+"past30": 105.0,
+"past60": 0.0,
+"past61": 0.0,
+"total": 105.0
+},
+{
+"client": "Test Client A067",
+"clinician": "Clinician Ash",
+"current": 300.0,
+"past30": 175.0,
+"past60": 0.0,
+"past61": 0.0,
+"total": 475.0
+},
+{
+"client": "Test Client B071",
+"clinician": "Clinician Birch",
+"current": 0.0,
+"past30": 0.0,
+"past60": 0.0,
+"past61": 150.0,
+"total": 150.0
+},
+{
+"client": "Test Client B072",
+"clinician": "Clinician Birch",
+"current": 0.0,
+"past30": 0.0,
+"past60": 0.0,
+"past61": 150.0,
+"total": 150.0
+},
+{
+"client": "Test Client B073",
+"clinician": "Clinician Birch",
+"current": 0.0,
+"past30": 0.0,
+"past60": 0.0,
+"past61": 315.0,
+"total": 315.0
+},
+{
+"client": "Test Client B074",
+"clinician": "Clinician Birch",
+"current": 0.0,
+"past30": 0.0,
+"past60": 150.0,
+"past61": 450.0,
+"total": 600.0
+},
+{
+"client": "Test Client B075",
+"clinician": "Clinician Birch",
+"current": 0.0,
+"past30": 0.0,
+"past60": 0.0,
+"past61": 130.0,
+"total": 130.0
+},
+{
+"client": "Test Client B076",
+"clinician": "Clinician Birch",
+"current": 0.0,
+"past30": 0.0,
+"past60": 0.0,
+"past61": 160.0,
+"total": 160.0
+},
+{
+"client": "Test Client B077",
+"clinician": "Clinician Birch",
+"current": 0.0,
+"past30": 0.0,
+"past60": 0.0,
+"past61": 375.0,
+"total": 375.0
+},
+{
+"client": "Test Client B078",
+"clinician": "Clinician Birch",
+"current": 0.0,
+"past30": 0.0,
+"past60": 0.0,
+"past61": 450.0,
+"total": 450.0
+},
+{
+"client": "Test Client B079",
+"clinician": "Clinician Birch",
+"current": 0.0,
+"past30": 0.0,
+"past60": 0.0,
+"past61": 800.0,
+"total": 800.0
+},
+{
+"client": "Test Client B081",
+"clinician": "Clinician Birch",
+"current": 0.0,
+"past30": 30.0,
+"past60": 0.0,
+"past61": 105.0,
+"total": 135.0
+},
+{
+"client": "Test Client B082",
+"clinician": "Clinician Birch",
+"current": 0.0,
+"past30": 0.0,
+"past60": 0.0,
+"past61": 30.0,
+"total": 30.0
+},
+{
+"client": "Test Client B083",
+"clinician": "Clinician Birch",
+"current": 0.0,
+"past30": 0.0,
+"past60": 0.0,
+"past61": 1125.0,
+"total": 1125.0
+},
+{
+"client": "Test Client B084",
+"clinician": "Clinician Birch",
+"current": 0.0,
+"past30": 0.0,
+"past60": 0.0,
+"past61": 60.0,
+"total": 60.0
+},
+{
+"client": "Test Client B085",
+"clinician": "Clinician Birch",
+"current": 30.0,
+"past30": 0.0,
+"past60": 30.0,
+"past61": 30.0,
+"total": 90.0
+},
+{
+"client": "Test Client B086",
+"clinician": "Clinician Birch",
+"current": 0.0,
+"past30": 0.0,
+"past60": 0.0,
+"past61": 60.0,
+"total": 60.0
+},
+{
+"client": "Test Client B087",
+"clinician": "Clinician Birch",
+"current": 0.0,
+"past30": 75.0,
+"past60": 0.0,
+"past61": 630.0,
+"total": 705.0
+},
+{
+"client": "Test Client B088",
+"clinician": "Clinician Birch",
+"current": 0.0,
+"past30": 30.0,
+"past60": 105.0,
+"past61": 120.0,
+"total": 255.0
+},
+{
+"client": "Test Client B089",
+"clinician": "Clinician Birch",
+"current": 0.0,
+"past30": 0.0,
+"past60": 0.0,
+"past61": 160.0,
+"total": 160.0
+},
+{
+"client": "Test Client B091",
+"clinician": "Clinician Birch",
+"current": 0.0,
+"past30": 0.0,
+"past60": 75.0,
+"past61": 90.0,
+"total": 165.0
+},
+{
+"client": "Test Client B092",
+"clinician": "Clinician Birch",
+"current": 0.0,
+"past30": 0.0,
+"past60": 0.0,
+"past61": 800.0,
+"total": 800.0
+},
+{
+"client": "Test Client B093",
+"clinician": "Clinician Birch",
+"current": 0.0,
+"past30": 160.0,
+"past60": 160.0,
+"past61": 975.0,
+"total": 1295.0
+},
+{
+"client": "Test Client B096",
+"clinician": "Clinician Birch",
+"current": 0.0,
+"past30": 0.0,
+"past60": 0.0,
+"past61": 30.0,
+"total": 30.0
+},
+{
+"client": "Test Client B097",
+"clinician": "Clinician Birch",
+"current": 160.0,
+"past30": 160.0,
+"past60": 0.0,
+"past61": 975.0,
+"total": 1295.0
+},
+{
+"client": "Test Client B098",
+"clinician": "Clinician Birch",
+"current": 0.0,
+"past30": 0.0,
+"past60": 0.0,
+"past61": 60.0,
+"total": 60.0
+},
+{
+"client": "Test Client B099",
+"clinician": "Clinician Birch",
+"current": 0.0,
+"past30": 0.0,
+"past60": 0.0,
+"past61": 105.0,
+"total": 105.0
+},
+{
+"client": "Test Client B100",
+"clinician": "Clinician Birch",
+"current": 0.0,
+"past30": 0.0,
+"past60": 0.0,
+"past61": 450.0,
+"total": 450.0
+},
+{
+"client": "Test Client B103",
+"clinician": "Clinician Birch",
+"current": 30.0,
+"past30": 0.0,
+"past60": 30.0,
+"past61": 90.0,
+"total": 150.0
+},
+{
+"client": "Test Client B104",
+"clinician": "Clinician Birch",
+"current": 0.0,
+"past30": 0.0,
+"past60": 160.0,
+"past61": 160.0,
+"total": 320.0
+},
+{
+"client": "Test Client B106",
+"clinician": "Clinician Birch",
+"current": 0.0,
+"past30": 0.0,
+"past60": 0.0,
+"past61": 320.0,
+"total": 320.0
+},
+{
+"client": "Test Client B107",
+"clinician": "Clinician Birch",
+"current": 0.0,
+"past30": 0.0,
+"past60": 0.0,
+"past61": 90.0,
+"total": 90.0
+},
+{
+"client": "Test Client B110",
+"clinician": "Clinician Birch",
+"current": 0.0,
+"past30": 0.0,
+"past60": 0.0,
+"past61": 320.0,
+"total": 320.0
+},
+{
+"client": "Test Client B111",
+"clinician": "Clinician Birch",
+"current": 0.0,
+"past30": 0.0,
+"past60": 0.0,
+"past61": 160.0,
+"total": 160.0
+},
+{
+"client": "Test Client B113",
+"clinician": "Clinician Birch",
+"current": 0.0,
+"past30": 60.0,
+"past60": 30.0,
+"past61": 240.0,
+"total": 330.0
+},
+{
+"client": "Test Client B114",
+"clinician": "Clinician Birch",
+"current": 0.0,
+"past30": 0.0,
+"past60": 0.0,
+"past61": 130.0,
+"total": 130.0
+},
+{
+"client": "Test Client B116",
+"clinician": "Clinician Birch",
+"current": 0.0,
+"past30": 0.0,
+"past60": 0.0,
+"past61": 30.0,
+"total": 30.0
+},
+{
+"client": "Test Client B117",
+"clinician": "Clinician Birch",
+"current": 0.0,
+"past30": 0.0,
+"past60": 0.0,
+"past61": 175.0,
+"total": 175.0
+},
+{
+"client": "Test Client B119",
+"clinician": "Clinician Birch",
+"current": 0.0,
+"past30": 0.0,
+"past60": 75.0,
+"past61": 0.0,
+"total": 75.0
+},
+{
+"client": "Test Client B123",
+"clinician": "Clinician Birch",
+"current": 0.0,
+"past30": 320.0,
+"past60": 160.0,
+"past61": 160.0,
+"total": 640.0
+},
+{
+"client": "Test Client B125",
+"clinician": "Clinician Birch",
+"current": 0.0,
+"past30": 0.0,
+"past60": 0.0,
+"past61": 130.0,
+"total": 130.0
+},
+{
+"client": "Test Client B126",
+"clinician": "Clinician Birch",
+"current": 0.0,
+"past30": 0.0,
+"past60": 0.0,
+"past61": 30.0,
+"total": 30.0
+},
+{
+"client": "Test Client B127",
+"clinician": "Clinician Birch",
+"current": 0.0,
+"past30": 0.0,
+"past60": 0.0,
+"past61": 60.0,
+"total": 60.0
+},
+{
+"client": "Test Client B131",
+"clinician": "Clinician Birch",
+"current": 150.0,
+"past30": 0.0,
+"past60": 0.0,
+"past61": 150.0,
+"total": 300.0
+},
+{
+"client": "Test Client B133",
+"clinician": "Clinician Birch",
+"current": 0.0,
+"past30": 0.0,
+"past60": 75.0,
+"past61": 120.0,
+"total": 195.0
+},
+{
+"client": "Test Client B134",
+"clinician": "Clinician Birch",
+"current": 0.0,
+"past30": 0.0,
+"past60": 0.0,
+"past61": 160.0,
+"total": 160.0
+},
+{
+"client": "Test Client B135",
+"clinician": "Clinician Birch",
+"current": 0.0,
+"past30": 0.0,
+"past60": 0.0,
+"past61": 30.0,
+"total": 30.0
+},
+{
+"client": "Test Client B143",
+"clinician": "Clinician Birch",
+"current": 175.0,
+"past30": 75.0,
+"past60": 0.0,
+"past61": 0.0,
+"total": 250.0
+},
+{
+"client": "Test Client C148",
+"clinician": "Clinician Cedar",
+"current": 0.0,
+"past30": 0.0,
+"past60": 0.0,
+"past61": 150.0,
+"total": 150.0
+},
+{
+"client": "Test Client C149",
+"clinician": "Clinician Cedar",
+"current": 0.0,
+"past30": 0.0,
+"past60": 0.0,
+"past61": 30.0,
+"total": 30.0
+},
+{
+"client": "Test Client C150",
+"clinician": "Clinician Cedar",
+"current": 30.0,
+"past30": 75.0,
+"past60": 0.0,
+"past61": 165.0,
+"total": 270.0
+},
+{
+"client": "Test Client C152",
+"clinician": "Clinician Cedar",
+"current": 0.0,
+"past30": 0.0,
+"past60": 0.0,
+"past61": 75.0,
+"total": 75.0
+},
+{
+"client": "Test Client C153",
+"clinician": "Clinician Cedar",
+"current": 0.0,
+"past30": 0.0,
+"past60": 0.0,
+"past61": 975.0,
+"total": 975.0
+},
+{
+"client": "Test Client C154",
+"clinician": "Clinician Cedar",
+"current": 0.0,
+"past30": 0.0,
+"past60": 150.0,
+"past61": 375.0,
+"total": 525.0
+},
+{
+"client": "Test Client C157",
+"clinician": "Clinician Cedar",
+"current": 0.0,
+"past30": 0.0,
+"past60": 0.0,
+"past61": 375.0,
+"total": 375.0
+},
+{
+"client": "Test Client C158",
+"clinician": "Clinician Cedar",
+"current": 0.0,
+"past30": 0.0,
+"past60": 0.0,
+"past61": 130.0,
+"total": 130.0
+},
+{
+"client": "Test Client C160",
+"clinician": "Clinician Cedar",
+"current": 0.0,
+"past30": 0.0,
+"past60": 0.0,
+"past61": 105.0,
+"total": 105.0
+},
+{
+"client": "Test Client C161",
+"clinician": "Clinician Cedar",
+"current": 0.0,
+"past30": 0.0,
+"past60": 0.0,
+"past61": 60.0,
+"total": 60.0
+},
+{
+"client": "Test Client C162",
+"clinician": "Clinician Cedar",
+"current": 0.0,
+"past30": 0.0,
+"past60": 0.0,
+"past61": 30.0,
+"total": 30.0
+},
+{
+"client": "Test Client C163",
+"clinician": "Clinician Cedar",
+"current": 0.0,
+"past30": 0.0,
+"past60": 0.0,
+"past61": 1650.0,
+"total": 1650.0
+},
+{
+"client": "Test Client C167",
+"clinician": "Clinician Cedar",
+"current": 0.0,
+"past30": 0.0,
+"past60": 0.0,
+"past61": 1635.0,
+"total": 1635.0
+},
+{
+"client": "Test Client C168",
+"clinician": "Clinician Cedar",
+"current": 0.0,
+"past30": 0.0,
+"past60": 0.0,
+"past61": 135.0,
+"total": 135.0
+},
+{
+"client": "Test Client C169",
+"clinician": "Clinician Cedar",
+"current": 0.0,
+"past30": 0.0,
+"past60": 260.0,
+"past61": 465.0,
+"total": 725.0
+},
+{
+"client": "Test Client C170",
+"clinician": "Clinician Cedar",
+"current": 0.0,
+"past30": 0.0,
+"past60": 0.0,
+"past61": 130.0,
+"total": 130.0
+},
+{
+"client": "Test Client C171",
+"clinician": "Clinician Cedar",
+"current": 0.0,
+"past30": 0.0,
+"past60": 0.0,
+"past61": 450.0,
+"total": 450.0
+},
+{
+"client": "Test Client C173",
+"clinician": "Clinician Cedar",
+"current": 260.0,
+"past30": 0.0,
+"past60": 75.0,
+"past61": 465.0,
+"total": 800.0
+},
+{
+"client": "Test Client C177",
+"clinician": "Clinician Cedar",
+"current": 60.0,
+"past30": 30.0,
+"past60": 0.0,
+"past61": 210.0,
+"total": 300.0
+},
+{
+"client": "Test Client C180",
+"clinician": "Clinician Cedar",
+"current": 0.0,
+"past30": 0.0,
+"past60": 0.0,
+"past61": 300.0,
+"total": 300.0
+},
+{
+"client": "Test Client C182",
+"clinician": "Clinician Cedar",
+"current": 0.0,
+"past30": 0.0,
+"past60": 0.0,
+"past61": 30.0,
+"total": 30.0
+},
+{
+"client": "Test Client C184",
+"clinician": "Clinician Cedar",
+"current": 0.0,
+"past30": 0.0,
+"past60": 0.0,
+"past61": 175.0,
+"total": 175.0
+},
+{
+"client": "Test Client C185",
+"clinician": "Clinician Cedar",
+"current": 0.0,
+"past30": 0.0,
+"past60": 0.0,
+"past61": 105.0,
+"total": 105.0
+},
+{
+"client": "Test Client C186",
+"clinician": "Clinician Cedar",
+"current": 0.0,
+"past30": 0.0,
+"past60": 0.0,
+"past61": 150.0,
+"total": 150.0
+},
+{
+"client": "Test Client C187",
+"clinician": "Clinician Cedar",
+"current": 75.0,
+"past30": 75.0,
+"past60": 90.0,
+"past61": 240.0,
+"total": 480.0
+},
+{
+"client": "Test Client C190",
+"clinician": "Clinician Cedar",
+"current": 30.0,
+"past30": 75.0,
+"past60": 0.0,
+"past61": 60.0,
+"total": 165.0
+},
+{
+"client": "Test Client C191",
+"clinician": "Clinician Cedar",
+"current": 0.0,
+"past30": 0.0,
+"past60": 0.0,
+"past61": 30.0,
+"total": 30.0
+},
+{
+"client": "Test Client C193",
+"clinician": "Clinician Cedar",
+"current": 0.0,
+"past30": 260.0,
+"past60": 130.0,
+"past61": 595.0,
+"total": 985.0
+},
+{
+"client": "Test Client C194",
+"clinician": "Clinician Cedar",
+"current": 0.0,
+"past30": 0.0,
+"past60": 30.0,
+"past61": 0.0,
+"total": 30.0
+},
+{
+"client": "Test Client C195",
+"clinician": "Clinician Cedar",
+"current": 0.0,
+"past30": 0.0,
+"past60": 130.0,
+"past61": 175.0,
+"total": 305.0
+},
+{
+"client": "Test Client C197",
+"clinician": "Clinician Cedar",
+"current": 0.0,
+"past30": 0.0,
+"past60": 0.0,
+"past61": 60.0,
+"total": 60.0
+},
+{
+"client": "Test Client C202",
+"clinician": "Clinician Cedar",
+"current": 0.0,
+"past30": 0.0,
+"past60": 0.0,
+"past61": 30.0,
+"total": 30.0
+},
+{
+"client": "Test Client C203",
+"clinician": "Clinician Cedar",
+"current": 0.0,
+"past30": 0.0,
+"past60": 0.0,
+"past61": 30.0,
+"total": 30.0
+},
+{
+"client": "Test Client C204",
+"clinician": "Clinician Cedar",
+"current": 0.0,
+"past30": 0.0,
+"past60": 0.0,
+"past61": 150.0,
+"total": 150.0
+},
+{
+"client": "Test Client C207",
+"clinician": "Clinician Cedar",
+"current": 0.0,
+"past30": 0.0,
+"past60": 105.0,
+"past61": 0.0,
+"total": 105.0
+},
+{
+"client": "Test Client C210",
+"clinician": "Clinician Cedar",
+"current": 0.0,
+"past30": 0.0,
+"past60": 150.0,
+"past61": 0.0,
+"total": 150.0
+},
+{
+"client": "Test Client C213",
+"clinician": "Clinician Cedar",
+"current": 75.0,
+"past30": 105.0,
+"past60": 30.0,
+"past61": 0.0,
+"total": 210.0
+},
+{
+"client": "Test Client C214",
+"clinician": "Clinician Cedar",
+"current": 0.0,
+"past30": 30.0,
+"past60": 0.0,
+"past61": 0.0,
+"total": 30.0
+},
+{
+"client": "Test Client C215",
+"clinician": "Clinician Cedar",
+"current": 0.0,
+"past30": 150.0,
+"past60": 0.0,
+"past61": 0.0,
+"total": 150.0
+},
+{
+"client": "Test Client C217",
+"clinician": "Clinician Cedar",
+"current": 75.0,
+"past30": 400.0,
+"past60": 0.0,
+"past61": 0.0,
+"total": 475.0
+},
+{
+"client": "Test Client D227",
+"clinician": "Clinician Maple",
+"current": 0.0,
+"past30": 0.0,
+"past60": 0.0,
+"past61": 60.0,
+"total": 60.0
+},
+{
+"client": "Test Client D228",
+"clinician": "Clinician Maple",
+"current": 0.0,
+"past30": 0.0,
+"past60": 0.0,
+"past61": 225.0,
+"total": 225.0
+},
+{
+"client": "Test Client D229",
+"clinician": "Clinician Maple",
+"current": 0.0,
+"past30": 0.0,
+"past60": 30.0,
+"past61": 30.0,
+"total": 60.0
+},
+{
+"client": "Test Client D235",
+"clinician": "Clinician Maple",
+"current": 0.0,
+"past30": 0.0,
+"past60": 0.0,
+"past61": 450.0,
+"total": 450.0
+},
+{
+"client": "Test Client D237",
+"clinician": "Clinician Maple",
+"current": 150.0,
+"past30": 450.0,
+"past60": 75.0,
+"past61": 1650.0,
+"total": 2325.0
+},
+{
+"client": "Test Client D238",
+"clinician": "Clinician Maple",
+"current": 0.0,
+"past30": 0.0,
+"past60": 0.0,
+"past61": 150.0,
+"total": 150.0
+},
+{
+"client": "Test Client D242",
+"clinician": "Clinician Maple",
+"current": 0.0,
+"past30": 0.0,
+"past60": 0.0,
+"past61": 150.0,
+"total": 150.0
+},
+{
+"client": "Test Client D243",
+"clinician": "Clinician Maple",
+"current": 0.0,
+"past30": 300.0,
+"past60": 150.0,
+"past61": 1500.0,
+"total": 1950.0
+},
+{
+"client": "Test Client D244",
+"clinician": "Clinician Maple",
+"current": 0.0,
+"past30": 0.0,
+"past60": 0.0,
+"past61": 130.0,
+"total": 130.0
+},
+{
+"client": "Test Client D245",
+"clinician": "Clinician Maple",
+"current": 0.0,
+"past30": 0.0,
+"past60": 0.0,
+"past61": 450.0,
+"total": 450.0
+},
+{
+"client": "Test Client D246",
+"clinician": "Clinician Maple",
+"current": 0.0,
+"past30": 0.0,
+"past60": 0.0,
+"past61": 325.0,
+"total": 325.0
+},
+{
+"client": "Test Client D247",
+"clinician": "Clinician Maple",
+"current": 0.0,
+"past30": 0.0,
+"past60": 0.0,
+"past61": 450.0,
+"total": 450.0
+},
+{
+"client": "Test Client D250",
+"clinician": "Clinician Maple",
+"current": 0.0,
+"past30": 0.0,
+"past60": 0.0,
+"past61": 30.0,
+"total": 30.0
+},
+{
+"client": "Test Client D251",
+"clinician": "Clinician Maple",
+"current": 0.0,
+"past30": 0.0,
+"past60": 0.0,
+"past61": 30.0,
+"total": 30.0
+},
+{
+"client": "Test Client D252",
+"clinician": "Clinician Maple",
+"current": 0.0,
+"past30": 0.0,
+"past60": 0.0,
+"past61": 150.0,
+"total": 150.0
+},
+{
+"client": "Test Client D254",
+"clinician": "Clinician Maple",
+"current": 0.0,
+"past30": 0.0,
+"past60": 0.0,
+"past61": 30.0,
+"total": 30.0
+},
+{
+"client": "Test Client D257",
+"clinician": "Clinician Maple",
+"current": 130.0,
+"past30": 390.0,
+"past60": 390.0,
+"past61": 595.0,
+"total": 1505.0
+},
+{
+"client": "Test Client D261",
+"clinician": "Clinician Maple",
+"current": 0.0,
+"past30": 0.0,
+"past60": 75.0,
+"past61": 300.0,
+"total": 375.0
+},
+{
+"client": "Test Client D263",
+"clinician": "Clinician Maple",
+"current": 0.0,
+"past30": 0.0,
+"past60": 0.0,
+"past61": 150.0,
+"total": 150.0
+},
+{
+"client": "Test Client D264",
+"clinician": "Clinician Maple",
+"current": 0.0,
+"past30": 130.0,
+"past60": 0.0,
+"past61": 175.0,
+"total": 305.0
+},
+{
+"client": "Test Client D267",
+"clinician": "Clinician Maple",
+"current": 30.0,
+"past30": 105.0,
+"past60": 75.0,
+"past61": 0.0,
+"total": 210.0
+},
+{
+"client": "Test Client D270",
+"clinician": "Clinician Maple",
+"current": 0.0,
+"past30": 0.0,
+"past60": 0.0,
+"past61": 30.0,
+"total": 30.0
+},
+{
+"client": "Test Client D273",
+"clinician": "Clinician Maple",
+"current": 0.0,
+"past30": 0.0,
+"past60": 60.0,
+"past61": 0.0,
+"total": 60.0
+},
+{
+"client": "Test Client D275",
+"clinician": "Clinician Maple",
+"current": 130.0,
+"past30": 130.0,
+"past60": 0.0,
+"past61": 0.0,
+"total": 260.0
+},
+{
+"client": "Test Client D277",
+"clinician": "Clinician Maple",
+"current": 0.0,
+"past30": 150.0,
+"past60": 0.0,
+"past61": 0.0,
+"total": 150.0
+},
+{
+"client": "Test Client D283",
+"clinician": "Clinician Maple",
+"current": 30.0,
+"past30": 0.0,
+"past60": 0.0,
+"past61": 0.0,
+"total": 30.0
+},
+{
+"client": "Test Client E287",
+"clinician": "Clinician Oak",
+"current": 0.0,
+"past30": 0.0,
+"past60": 0.0,
+"past61": 60.0,
+"total": 60.0
+},
+{
+"client": "Test Client E288",
+"clinician": "Clinician Oak",
+"current": 0.0,
+"past30": 0.0,
+"past60": 0.0,
+"past61": 150.0,
+"total": 150.0
+},
+{
+"client": "Test Client E290",
+"clinician": "Clinician Oak",
+"current": 0.0,
+"past30": 0.0,
+"past60": 0.0,
+"past61": 165.0,
+"total": 165.0
+},
+{
+"client": "Test Client E291",
+"clinician": "Clinician Oak",
+"current": 0.0,
+"past30": 0.0,
+"past60": 0.0,
+"past61": 260.0,
+"total": 260.0
+},
+{
+"client": "Test Client E293",
+"clinician": "Clinician Oak",
+"current": 0.0,
+"past30": 0.0,
+"past60": 0.0,
+"past61": 600.0,
+"total": 600.0
+},
+{
+"client": "Test Client E294",
+"clinician": "Clinician Oak",
+"current": 0.0,
+"past30": 0.0,
+"past60": 0.0,
+"past61": 75.0,
+"total": 75.0
+},
+{
+"client": "Test Client E295",
+"clinician": "Clinician Oak",
+"current": 0.0,
+"past30": 0.0,
+"past60": 0.0,
+"past61": 450.0,
+"total": 450.0
+},
+{
+"client": "Test Client E296",
+"clinician": "Clinician Oak",
+"current": 0.0,
+"past30": 0.0,
+"past60": 0.0,
+"past61": 150.0,
+"total": 150.0
+},
+{
+"client": "Test Client E297",
+"clinician": "Clinician Oak",
+"current": 0.0,
+"past30": 0.0,
+"past60": 0.0,
+"past61": 180.0,
+"total": 180.0
+},
+{
+"client": "Test Client E298",
+"clinician": "Clinician Oak",
+"current": 0.0,
+"past30": 0.0,
+"past60": 0.0,
+"past61": 150.0,
+"total": 150.0
+},
+{
+"client": "Test Client E299",
+"clinician": "Clinician Oak",
+"current": 0.0,
+"past30": 0.0,
+"past60": 0.0,
+"past61": 450.0,
+"total": 450.0
+},
+{
+"client": "Test Client E300",
+"clinician": "Clinician Oak",
+"current": 0.0,
+"past30": 0.0,
+"past60": 0.0,
+"past61": 900.0,
+"total": 900.0
+},
+{
+"client": "Test Client E302",
+"clinician": "Clinician Oak",
+"current": 0.0,
+"past30": 0.0,
+"past60": 0.0,
+"past61": 225.0,
+"total": 225.0
+},
+{
+"client": "Test Client E303",
+"clinician": "Clinician Oak",
+"current": 0.0,
+"past30": 0.0,
+"past60": 0.0,
+"past61": 120.0,
+"total": 120.0
+},
+{
+"client": "Test Client E304",
+"clinician": "Clinician Oak",
+"current": 0.0,
+"past30": 150.0,
+"past60": 75.0,
+"past61": 300.0,
+"total": 525.0
+},
+{
+"client": "Test Client E305",
+"clinician": "Clinician Oak",
+"current": 0.0,
+"past30": 0.0,
+"past60": 0.0,
+"past61": 130.0,
+"total": 130.0
+},
+{
+"client": "Test Client E306",
+"clinician": "Clinician Oak",
+"current": 0.0,
+"past30": 0.0,
+"past60": 0.0,
+"past61": 30.0,
+"total": 30.0
+},
+{
+"client": "Test Client E307",
+"clinician": "Clinician Oak",
+"current": 0.0,
+"past30": 0.0,
+"past60": 0.0,
+"past61": 30.0,
+"total": 30.0
+},
+{
+"client": "Test Client E308",
+"clinician": "Clinician Oak",
+"current": 0.0,
+"past30": 0.0,
+"past60": 300.0,
+"past61": 150.0,
+"total": 450.0
+},
+{
+"client": "Test Client E309",
+"clinician": "Clinician Oak",
+"current": 0.0,
+"past30": 0.0,
+"past60": 0.0,
+"past61": 60.0,
+"total": 60.0
+},
+{
+"client": "Test Client E311",
+"clinician": "Clinician Oak",
+"current": 0.0,
+"past30": 0.0,
+"past60": 0.0,
+"past61": 60.0,
+"total": 60.0
+},
+{
+"client": "Test Client E313",
+"clinician": "Clinician Oak",
+"current": 0.0,
+"past30": 0.0,
+"past60": 0.0,
+"past61": 165.0,
+"total": 165.0
+},
+{
+"client": "Test Client E317",
+"clinician": "Clinician Oak",
+"current": 0.0,
+"past30": 0.0,
+"past60": 0.0,
+"past61": 75.0,
+"total": 75.0
+},
+{
+"client": "Test Client E318",
+"clinician": "Clinician Oak",
+"current": 0.0,
+"past30": 130.0,
+"past60": 0.0,
+"past61": 0.0,
+"total": 130.0
+},
+{
+"client": "Test Client E319",
+"clinician": "Clinician Oak",
+"current": 0.0,
+"past30": 0.0,
+"past60": 0.0,
+"past61": 150.0,
+"total": 150.0
+},
+{
+"client": "Test Client E320",
+"clinician": "Clinician Oak",
+"current": 0.0,
+"past30": 0.0,
+"past60": 0.0,
+"past61": 75.0,
+"total": 75.0
+},
+{
+"client": "Test Client E321",
+"clinician": "Clinician Oak",
+"current": 130.0,
+"past30": 0.0,
+"past60": 0.0,
+"past61": 0.0,
+"total": 130.0
+},
+{
+"client": "Test Client E323",
+"clinician": "Clinician Oak",
+"current": 0.0,
+"past30": 150.0,
+"past60": 150.0,
+"past61": 1950.0,
+"total": 2250.0
+},
+{
+"client": "Test Client E328",
+"clinician": "Clinician Oak",
+"current": 0.0,
+"past30": 0.0,
+"past60": 0.0,
+"past61": 60.0,
+"total": 60.0
+},
+{
+"client": "Test Client E333",
+"clinician": "Clinician Oak",
+"current": 0.0,
+"past30": 0.0,
+"past60": 0.0,
+"past61": 90.0,
+"total": 90.0
+},
+{
+"client": "Test Client E336",
+"clinician": "Clinician Oak",
+"current": 0.0,
+"past30": 0.0,
+"past60": 150.0,
+"past61": 175.0,
+"total": 325.0
+},
+{
+"client": "Test Client E337",
+"clinician": "Clinician Oak",
+"current": 0.0,
+"past30": 150.0,
+"past60": 0.0,
+"past61": 400.0,
+"total": 550.0
+},
+{
+"client": "Test Client E343",
+"clinician": "Clinician Oak",
+"current": 0.0,
+"past30": 300.0,
+"past60": 450.0,
+"past61": 300.0,
+"total": 1050.0
+},
+{
+"client": "Test Client E346",
+"clinician": "Clinician Oak",
+"current": 0.0,
+"past30": 30.0,
+"past60": 0.0,
+"past61": 0.0,
+"total": 30.0
+},
+{
+"client": "Test Client E347",
+"clinician": "Clinician Oak",
+"current": 0.0,
+"past30": 30.0,
+"past60": 0.0,
+"past61": 0.0,
+"total": 30.0
+},
+{
+"client": "Test Client F357",
+"clinician": "Clinician Pine",
+"current": 0.0,
+"past30": 0.0,
+"past60": 0.0,
+"past61": 1050.0,
+"total": 1050.0
+},
+{
+"client": "Test Client F358",
+"clinician": "Clinician Pine",
+"current": 0.0,
+"past30": 0.0,
+"past60": 0.0,
+"past61": 30.0,
+"total": 30.0
+},
+{
+"client": "Test Client F359",
+"clinician": "Clinician Pine",
+"current": 0.0,
+"past30": 0.0,
+"past60": 0.0,
+"past61": 165.0,
+"total": 165.0
+},
+{
+"client": "Test Client F361",
+"clinician": "Clinician Pine",
+"current": 0.0,
+"past30": 0.0,
+"past60": 0.0,
+"past61": 120.0,
+"total": 120.0
+},
+{
+"client": "Test Client F362",
+"clinician": "Clinician Pine",
+"current": 0.0,
+"past30": 0.0,
+"past60": 0.0,
+"past61": 130.0,
+"total": 130.0
+},
+{
+"client": "Test Client F363",
+"clinician": "Clinician Pine",
+"current": 0.0,
+"past30": 0.0,
+"past60": 0.0,
+"past61": 90.0,
+"total": 90.0
+},
+{
+"client": "Test Client F364",
+"clinician": "Clinician Pine",
+"current": 0.0,
+"past30": 0.0,
+"past60": 0.0,
+"past61": 675.0,
+"total": 675.0
+},
+{
+"client": "Test Client F365",
+"clinician": "Clinician Pine",
+"current": 0.0,
+"past30": 0.0,
+"past60": 150.0,
+"past61": 450.0,
+"total": 600.0
+},
+{
+"client": "Test Client F367",
+"clinician": "Clinician Pine",
+"current": 0.0,
+"past30": 0.0,
+"past60": 0.0,
+"past61": 600.0,
+"total": 600.0
+},
+{
+"client": "Test Client F369",
+"clinician": "Clinician Pine",
+"current": 0.0,
+"past30": 0.0,
+"past60": 0.0,
+"past61": 30.0,
+"total": 30.0
+},
+{
+"client": "Test Client F372",
+"clinician": "Clinician Pine",
+"current": 0.0,
+"past30": 0.0,
+"past60": 0.0,
+"past61": 450.0,
+"total": 450.0
+},
+{
+"client": "Test Client F373",
+"clinician": "Clinician Pine",
+"current": 0.0,
+"past30": 0.0,
+"past60": 0.0,
+"past61": 1050.0,
+"total": 1050.0
+},
+{
+"client": "Test Client F375",
+"clinician": "Clinician Pine",
+"current": 0.0,
+"past30": 0.0,
+"past60": 0.0,
+"past61": 75.0,
+"total": 75.0
+},
+{
+"client": "Test Client F377",
+"clinician": "Clinician Pine",
+"current": 0.0,
+"past30": 0.0,
+"past60": 0.0,
+"past61": 1950.0,
+"total": 1950.0
+},
+{
+"client": "Test Client F378",
+"clinician": "Clinician Pine",
+"current": 0.0,
+"past30": 0.0,
+"past60": 0.0,
+"past61": 75.0,
+"total": 75.0
+},
+{
+"client": "Test Client F380",
+"clinician": "Clinician Pine",
+"current": 0.0,
+"past30": 0.0,
+"past60": 0.0,
+"past61": 225.0,
+"total": 225.0
+},
+{
+"client": "Test Client F381",
+"clinician": "Clinician Pine",
+"current": 0.0,
+"past30": 0.0,
+"past60": 0.0,
+"past61": 225.0,
+"total": 225.0
+},
+{
+"client": "Test Client F382",
+"clinician": "Clinician Pine",
+"current": 0.0,
+"past30": 0.0,
+"past60": 0.0,
+"past61": 150.0,
+"total": 150.0
+},
+{
+"client": "Test Client F383",
+"clinician": "Clinician Pine",
+"current": 0.0,
+"past30": 0.0,
+"past60": 0.0,
+"past61": 750.0,
+"total": 750.0
+},
+{
+"client": "Test Client F385",
+"clinician": "Clinician Pine",
+"current": 0.0,
+"past30": 0.0,
+"past60": 0.0,
+"past61": 450.0,
+"total": 450.0
+},
+{
+"client": "Test Client F388",
+"clinician": "Clinician Pine",
+"current": 0.0,
+"past30": 0.0,
+"past60": 0.0,
+"past61": 105.0,
+"total": 105.0
+},
+{
+"client": "Test Client F389",
+"clinician": "Clinician Pine",
+"current": 0.0,
+"past30": 0.0,
+"past60": 0.0,
+"past61": 175.0,
+"total": 175.0
+},
+{
+"client": "Test Client F390",
+"clinician": "Clinician Pine",
+"current": 0.0,
+"past30": 0.0,
+"past60": 150.0,
+"past61": 150.0,
+"total": 300.0
+},
+{
+"client": "Test Client F391",
+"clinician": "Clinician Pine",
+"current": 0.0,
+"past30": 0.0,
+"past60": 0.0,
+"past61": 30.0,
+"total": 30.0
+},
+{
+"client": "Test Client F392",
+"clinician": "Clinician Pine",
+"current": 0.0,
+"past30": 0.0,
+"past60": 0.0,
+"past61": 30.0,
+"total": 30.0
+},
+{
+"client": "Test Client F393",
+"clinician": "Clinician Pine",
+"current": 75.0,
+"past30": 0.0,
+"past60": 150.0,
+"past61": 775.0,
+"total": 1000.0
+},
+{
+"client": "Test Client F394",
+"clinician": "Clinician Pine",
+"current": 0.0,
+"past30": 0.0,
+"past60": 0.0,
+"past61": 175.0,
+"total": 175.0
+},
+{
+"client": "Test Client F397",
+"clinician": "Clinician Pine",
+"current": 0.0,
+"past30": 0.0,
+"past60": 0.0,
+"past61": 255.0,
+"total": 255.0
+},
+{
+"client": "Test Client F401",
+"clinician": "Clinician Pine",
+"current": 0.0,
+"past30": 0.0,
+"past60": 0.0,
+"past61": 300.0,
+"total": 300.0
+},
+{
+"client": "Test Client F404",
+"clinician": "Clinician Pine",
+"current": 0.0,
+"past30": 0.0,
+"past60": 0.0,
+"past61": 75.0,
+"total": 75.0
+},
+{
+"client": "Test Client F405",
+"clinician": "Clinician Pine",
+"current": 0.0,
+"past30": 0.0,
+"past60": 0.0,
+"past61": 30.0,
+"total": 30.0
+},
+{
+"client": "Test Client F406",
+"clinician": "Clinician Pine",
+"current": 0.0,
+"past30": 0.0,
+"past60": 0.0,
+"past61": 60.0,
+"total": 60.0
+},
+{
+"client": "Test Client F407",
+"clinician": "Clinician Pine",
+"current": 30.0,
+"past30": 0.0,
+"past60": 30.0,
+"past61": 180.0,
+"total": 240.0
+},
+{
+"client": "Test Client F408",
+"clinician": "Clinician Pine",
+"current": 0.0,
+"past30": 0.0,
+"past60": 0.0,
+"past61": 30.0,
+"total": 30.0
+},
+{
+"client": "Test Client F412",
+"clinician": "Clinician Pine",
+"current": 0.0,
+"past30": 0.0,
+"past60": 0.0,
+"past61": 130.0,
+"total": 130.0
+},
+{
+"client": "Test Client F413",
+"clinician": "Clinician Pine",
+"current": 150.0,
+"past30": 0.0,
+"past60": 150.0,
+"past61": 450.0,
+"total": 750.0
+},
+{
+"client": "Test Client F417",
+"clinician": "Clinician Pine",
+"current": 130.0,
+"past30": 390.0,
+"past60": 130.0,
+"past61": 175.0,
+"total": 825.0
+},
+{
+"client": "Test Client F421",
+"clinician": "Clinician Pine",
+"current": 0.0,
+"past30": 0.0,
+"past60": 0.0,
+"past61": 30.0,
+"total": 30.0
+},
+{
+"client": "Test Client F422",
+"clinician": "Clinician Pine",
+"current": 75.0,
+"past30": 0.0,
+"past60": 0.0,
+"past61": 0.0,
+"total": 75.0
+},
+{
+"client": "Test Client F423",
+"clinician": "Clinician Pine",
+"current": 0.0,
+"past30": 30.0,
+"past60": 30.0,
+"past61": 0.0,
+"total": 60.0
+}
+]

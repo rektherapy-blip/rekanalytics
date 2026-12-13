@@ -1,0 +1,345 @@
+{
+ "settings": {
+  "fee": 150.0,
+  "target": 25.0,
+  "lateFee": 75.0
+ },
+ "keys": {
+  "30": {
+   "counts": {
+    "show": 93,
+    "noshow": 4,
+    "late": 6,
+    "canceled": 9,
+    "clinician": 3,
+    "total": 115
+   },
+   "missedRate": 0.08695652173913043,
+   "overallRate": 0.19130434782608696,
+   "noShowRate": 0.034782608695652174,
+   "lostIncome": 750.0,
+   "clinicianCanceledValue": 450.0,
+   "topDay": {
+    "day": 1,
+    "missed": 3,
+    "share": 0.3
+   },
+   "repeat": {
+    "count": 8,
+    "missed": 18,
+    "lost": 1350.0
+   },
+   "showsByMonth": {
+    "2026-11": 59,
+    "2026-12": 34
+   },
+   "capacity": {
+    "showsPerWeek": 21.7,
+    "targetWeekly": 25.0,
+    "openPerWeek": 3.3000000000000007,
+    "openIncomePerMonth": 2145.0000000000005,
+    "fillRate": 0.868
+   },
+   "caseload": {
+    "newClients": 2,
+    "dropEligible": 0,
+    "dropped": 0,
+    "retEligible": 0,
+    "retained": 0,
+    "dropoffRate": null,
+    "retentionRate": null,
+    "activeClients": 33,
+    "quietCount": 9,
+    "quietMonthlyValue": 2836.9565217391305
+   },
+   "income": {
+    "gross": 16601.0,
+    "client": 12015.0,
+    "insurance": 4586.0,
+    "cardFees": 378.46999999999997,
+    "net": 16222.53,
+    "monthCount": 2,
+    "partialMonth": "2026-12",
+    "trend": 0.21842672086885295,
+    "projection3": 40163.0,
+    "grossPerSession": 126.72519083969466
+   },
+   "fees": {
+    "count": 93,
+    "avgFee": 144.94623655913978
+   },
+   "collections": {
+    "clientOwed": 16890,
+    "owingClients": 48,
+    "unbilled": 1295.0,
+    "unbilledClients": 13,
+    "credits": 75.0,
+    "insuranceOwed": 708
+   },
+   "aging": {
+    "past61": 13405.0,
+    "pastDue": 16290.0,
+    "chaseCount": 44,
+    "total": 16890.0
+   }
+  },
+  "90": {
+   "counts": {
+    "show": 290,
+    "noshow": 17,
+    "late": 16,
+    "canceled": 27,
+    "clinician": 8,
+    "total": 358
+   },
+   "missedRate": 0.09217877094972067,
+   "overallRate": 0.18994413407821228,
+   "noShowRate": 0.04748603351955307,
+   "lostIncome": 2475.0,
+   "clinicianCanceledValue": 1200.0,
+   "topDay": {
+    "day": 1,
+    "missed": 10,
+    "share": 0.30303030303030304
+   },
+   "repeat": {
+    "count": 8,
+    "missed": 18,
+    "lost": 1350.0
+   },
+   "showsByMonth": {
+    "2026-09": 50,
+    "2026-10": 109,
+    "2026-11": 97,
+    "2026-12": 34
+   },
+   "capacity": {
+    "showsPerWeek": 22.555555555555554,
+    "targetWeekly": 25.0,
+    "openPerWeek": 2.4444444444444464,
+    "openIncomePerMonth": 1588.8888888888903,
+    "fillRate": 0.9022222222222221
+   },
+   "caseload": {
+    "newClients": 13,
+    "dropEligible": 11,
+    "dropped": 1,
+    "retEligible": 0,
+    "retained": 0,
+    "dropoffRate": 0.09090909090909091,
+    "retentionRate": null,
+    "activeClients": 33,
+    "quietCount": 9,
+    "quietMonthlyValue": 2836.9565217391305
+   },
+   "income": {
+    "gross": 43363.0,
+    "client": 32105.0,
+    "insurance": 11258.0,
+    "cardFees": 1011.3,
+    "net": 42351.7,
+    "monthCount": 4,
+    "partialMonth": "2026-12",
+    "trend": 0.21842672086885295,
+    "projection3": 40163.0,
+    "grossPerSession": 134.25077399380805
+   },
+   "fees": {
+    "count": 290,
+    "avgFee": 144.63793103448276
+   },
+   "collections": {
+    "clientOwed": 16890,
+    "owingClients": 48,
+    "unbilled": 1295.0,
+    "unbilledClients": 13,
+    "credits": 75.0,
+    "insuranceOwed": 708
+   },
+   "aging": {
+    "past61": 13405.0,
+    "pastDue": 16290.0,
+    "chaseCount": 44,
+    "total": 16890.0
+   }
+  },
+  "365": {
+   "counts": {
+    "show": 1042,
+    "noshow": 73,
+    "late": 82,
+    "canceled": 76,
+    "clinician": 23,
+    "total": 1296
+   },
+   "missedRate": 0.11959876543209877,
+   "overallRate": 0.19598765432098766,
+   "noShowRate": 0.05632716049382716,
+   "lostIncome": 11625.0,
+   "clinicianCanceledValue": 3450.0,
+   "topDay": {
+    "day": 1,
+    "missed": 44,
+    "share": 0.2838709677419355
+   },
+   "repeat": {
+    "count": 8,
+    "missed": 18,
+    "lost": 1350.0
+   },
+   "showsByMonth": {
+    "2025-12": 52,
+    "2026-01": 100,
+    "2026-02": 80,
+    "2026-03": 83,
+    "2026-04": 80,
+    "2026-05": 75,
+    "2026-06": 77,
+    "2026-07": 85,
+    "2026-08": 87,
+    "2026-09": 83,
+    "2026-10": 109,
+    "2026-11": 97,
+    "2026-12": 34
+   },
+   "capacity": {
+    "showsPerWeek": 19.983561643835614,
+    "targetWeekly": 25.0,
+    "openPerWeek": 5.016438356164386,
+    "openIncomePerMonth": 3260.6849315068507,
+    "fillRate": 0.7993424657534246
+   },
+   "caseload": {
+    "newClients": 52,
+    "dropEligible": 50,
+    "dropped": 5,
+    "retEligible": 39,
+    "retained": 29,
+    "dropoffRate": 0.1,
+    "retentionRate": 0.7435897435897436,
+    "activeClients": 33,
+    "quietCount": 9,
+    "quietMonthlyValue": 2836.9565217391305
+   },
+   "income": {
+    "gross": 139501.0,
+    "client": 105225.0,
+    "insurance": 34276.0,
+    "cardFees": 3314.59,
+    "net": 136186.41,
+    "monthCount": 13,
+    "partialMonth": "2026-12",
+    "trend": 0.21842672086885295,
+    "projection3": 40163.0,
+    "grossPerSession": 133.87811900191937
+   },
+   "fees": {
+    "count": 1042,
+    "avgFee": 143.78119001919387
+   },
+   "collections": {
+    "clientOwed": 16890,
+    "owingClients": 48,
+    "unbilled": 1295.0,
+    "unbilledClients": 13,
+    "credits": 75.0,
+    "insuranceOwed": 708
+   },
+   "aging": {
+    "past61": 13405.0,
+    "pastDue": 16290.0,
+    "chaseCount": 44,
+    "total": 16890.0
+   }
+  },
+  "all": {
+   "counts": {
+    "show": 1042,
+    "noshow": 73,
+    "late": 82,
+    "canceled": 76,
+    "clinician": 23,
+    "total": 1296
+   },
+   "missedRate": 0.11959876543209877,
+   "overallRate": 0.19598765432098766,
+   "noShowRate": 0.05632716049382716,
+   "lostIncome": 11625.0,
+   "clinicianCanceledValue": 3450.0,
+   "topDay": {
+    "day": 1,
+    "missed": 44,
+    "share": 0.2838709677419355
+   },
+   "repeat": {
+    "count": 8,
+    "missed": 18,
+    "lost": 1350.0
+   },
+   "showsByMonth": {
+    "2025-12": 52,
+    "2026-01": 100,
+    "2026-02": 80,
+    "2026-03": 83,
+    "2026-04": 80,
+    "2026-05": 75,
+    "2026-06": 77,
+    "2026-07": 85,
+    "2026-08": 87,
+    "2026-09": 83,
+    "2026-10": 109,
+    "2026-11": 97,
+    "2026-12": 34
+   },
+   "capacity": {
+    "showsPerWeek": 19.983561643835614,
+    "targetWeekly": 25.0,
+    "openPerWeek": 5.016438356164386,
+    "openIncomePerMonth": 3260.6849315068507,
+    "fillRate": 0.7993424657534246
+   },
+   "caseload": {
+    "newClients": 52,
+    "dropEligible": 50,
+    "dropped": 5,
+    "retEligible": 39,
+    "retained": 29,
+    "dropoffRate": 0.1,
+    "retentionRate": 0.7435897435897436,
+    "activeClients": 33,
+    "quietCount": 9,
+    "quietMonthlyValue": 2836.9565217391305
+   },
+   "income": {
+    "gross": 139501.0,
+    "client": 105225.0,
+    "insurance": 34276.0,
+    "cardFees": 3314.59,
+    "net": 136186.41,
+    "monthCount": 13,
+    "partialMonth": "2026-12",
+    "trend": 0.21842672086885295,
+    "projection3": 40163.0,
+    "grossPerSession": 133.87811900191937
+   },
+   "fees": {
+    "count": 1042,
+    "avgFee": 143.78119001919387
+   },
+   "collections": {
+    "clientOwed": 16890,
+    "owingClients": 48,
+    "unbilled": 1295.0,
+    "unbilledClients": 13,
+    "credits": 75.0,
+    "insuranceOwed": 708
+   },
+   "aging": {
+    "past61": 13405.0,
+    "pastDue": 16290.0,
+    "chaseCount": 44,
+    "total": 16890.0
+   }
+  }
+ }
+}

@@ -1,0 +1,209 @@
+{
+ "settings": {
+  "fee": 150.0,
+  "target": 25.0,
+  "lateFee": 75.0
+ },
+ "keys": {
+  "30": {
+   "counts": {
+    "show": 71,
+    "noshow": 7,
+    "late": 6,
+    "canceled": 3,
+    "clinician": 1,
+    "total": 88
+   },
+   "missedRate": 0.14772727272727273,
+   "overallRate": 0.19318181818181818,
+   "noShowRate": 0.07954545454545454,
+   "lostIncome": 975.0,
+   "clinicianCanceledValue": 150.0,
+   "topDay": {
+    "day": 3,
+    "missed": 7,
+    "share": 0.5384615384615384
+   },
+   "repeat": {
+    "count": 9,
+    "missed": 21,
+    "lost": 1575.0
+   },
+   "showsByMonth": {
+    "2026-11": 35,
+    "2026-12": 36
+   },
+   "capacity": {
+    "showsPerWeek": 16.566666666666666,
+    "targetWeekly": 25.0,
+    "openPerWeek": 8.433333333333334,
+    "openIncomePerMonth": 5481.666666666667,
+    "fillRate": 0.6626666666666666
+   },
+   "caseload": {
+    "newClients": 7,
+    "dropEligible": 0,
+    "dropped": 0,
+    "retEligible": 0,
+    "retained": 0,
+    "dropoffRate": null,
+    "retentionRate": null,
+    "activeClients": 26,
+    "quietCount": 2,
+    "quietMonthlyValue": 618.75
+   }
+  },
+  "90": {
+   "counts": {
+    "show": 198,
+    "noshow": 11,
+    "late": 17,
+    "canceled": 11,
+    "clinician": 4,
+    "total": 241
+   },
+   "missedRate": 0.11618257261410789,
+   "overallRate": 0.17842323651452283,
+   "noShowRate": 0.04564315352697095,
+   "lostIncome": 2100.0,
+   "clinicianCanceledValue": 600.0,
+   "topDay": {
+    "day": 1,
+    "missed": 11,
+    "share": 0.39285714285714285
+   },
+   "repeat": {
+    "count": 9,
+    "missed": 21,
+    "lost": 1575.0
+   },
+   "showsByMonth": {
+    "2026-09": 40,
+    "2026-10": 67,
+    "2026-11": 55,
+    "2026-12": 36
+   },
+   "capacity": {
+    "showsPerWeek": 15.399999999999999,
+    "targetWeekly": 25.0,
+    "openPerWeek": 9.600000000000001,
+    "openIncomePerMonth": 6240.000000000001,
+    "fillRate": 0.616
+   },
+   "caseload": {
+    "newClients": 11,
+    "dropEligible": 4,
+    "dropped": 1,
+    "retEligible": 2,
+    "retained": 1,
+    "dropoffRate": null,
+    "retentionRate": null,
+    "activeClients": 26,
+    "quietCount": 2,
+    "quietMonthlyValue": 618.75
+   }
+  },
+  "365": {
+   "counts": {
+    "show": 270,
+    "noshow": 16,
+    "late": 21,
+    "canceled": 15,
+    "clinician": 5,
+    "total": 327
+   },
+   "missedRate": 0.11314984709480122,
+   "overallRate": 0.1743119266055046,
+   "noShowRate": 0.04892966360856269,
+   "lostIncome": 2775.0,
+   "clinicianCanceledValue": 750.0,
+   "topDay": {
+    "day": 1,
+    "missed": 15,
+    "share": 0.40540540540540543
+   },
+   "repeat": {
+    "count": 9,
+    "missed": 21,
+    "lost": 1575.0
+   },
+   "showsByMonth": {
+    "2026-08": 41,
+    "2026-09": 71,
+    "2026-10": 67,
+    "2026-11": 55,
+    "2026-12": 36
+   },
+   "capacity": {
+    "showsPerWeek": 15.619834710743802,
+    "targetWeekly": 25.0,
+    "openPerWeek": 9.380165289256198,
+    "openIncomePerMonth": 6097.107438016527,
+    "fillRate": 0.6247933884297521
+   },
+   "caseload": {
+    "newClients": 11,
+    "dropEligible": 4,
+    "dropped": 1,
+    "retEligible": 2,
+    "retained": 1,
+    "dropoffRate": null,
+    "retentionRate": null,
+    "activeClients": 26,
+    "quietCount": 2,
+    "quietMonthlyValue": 618.75
+   }
+  },
+  "all": {
+   "counts": {
+    "show": 270,
+    "noshow": 16,
+    "late": 21,
+    "canceled": 15,
+    "clinician": 5,
+    "total": 327
+   },
+   "missedRate": 0.11314984709480122,
+   "overallRate": 0.1743119266055046,
+   "noShowRate": 0.04892966360856269,
+   "lostIncome": 2775.0,
+   "clinicianCanceledValue": 750.0,
+   "topDay": {
+    "day": 1,
+    "missed": 15,
+    "share": 0.40540540540540543
+   },
+   "repeat": {
+    "count": 9,
+    "missed": 21,
+    "lost": 1575.0
+   },
+   "showsByMonth": {
+    "2026-08": 41,
+    "2026-09": 71,
+    "2026-10": 67,
+    "2026-11": 55,
+    "2026-12": 36
+   },
+   "capacity": {
+    "showsPerWeek": 15.619834710743802,
+    "targetWeekly": 25.0,
+    "openPerWeek": 9.380165289256198,
+    "openIncomePerMonth": 6097.107438016527,
+    "fillRate": 0.6247933884297521
+   },
+   "caseload": {
+    "newClients": 11,
+    "dropEligible": 4,
+    "dropped": 1,
+    "retEligible": 2,
+    "retained": 1,
+    "dropoffRate": null,
+    "retentionRate": null,
+    "activeClients": 26,
+    "quietCount": 2,
+    "quietMonthlyValue": 618.75
+   }
+  }
+ }
+}

@@ -1,0 +1,19 @@
+{
+  "name": "practice-insights-tools",
+  "private": true,
+  "description": "Developer tooling for Practice Insights: tests, test data and screenshots. Never deployed.",
+  "type": "module",
+  "scripts": {
+    "test": "node --test unit/*.test.mjs",
+    "test:browser": "node browser/run.mjs"
+  },
+  "dependencies": {
+    "@fontsource-variable/bricolage-grotesque": "^5.3.2",
+    "@fontsource-variable/source-serif-4": "^5.3.2",
+    "papaparse": "^5.7.1",
+    "playwright": "^1.66.0"
+  },
+  "devDependencies": {
+    "@sparticuz/chromium": "^158.0.1"
+  }
+}

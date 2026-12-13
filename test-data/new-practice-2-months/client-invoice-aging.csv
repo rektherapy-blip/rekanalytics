@@ -1,0 +1,6 @@
+Client,Current,1 - 30 days past due,31 - 60 days past due,61+ days past due,Total balance
+Test Client A002,--,$150.00,--,--,$150.00
+Test Client A003,--,$300.00,$175.00,--,$475.00
+Test Client A005,--,$150.00,--,--,$150.00
+Test Client A007,--,$30.00,--,--,$30.00
+Test Client A013,$150.00,--,--,--,$150.00

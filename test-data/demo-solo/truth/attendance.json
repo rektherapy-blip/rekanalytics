@@ -1,0 +1,9074 @@
+[
+{
+"client": "Test Client A005",
+"clinician": "Your practice",
+"date": "2025-12-12",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A008",
+"clinician": "Your practice",
+"date": "2025-12-12",
+"time": null,
+"status": "Late canceled"
+},
+{
+"client": "Test Client A009",
+"clinician": "Your practice",
+"date": "2025-12-12",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A014",
+"clinician": "Your practice",
+"date": "2025-12-12",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A018",
+"clinician": "Your practice",
+"date": "2025-12-12",
+"time": null,
+"status": "Clinician canceled"
+},
+{
+"client": "Test Client A025",
+"clinician": "Your practice",
+"date": "2025-12-12",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A002",
+"clinician": "Your practice",
+"date": "2025-12-15",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A004",
+"clinician": "Your practice",
+"date": "2025-12-15",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A006",
+"clinician": "Your practice",
+"date": "2025-12-15",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A007",
+"clinician": "Your practice",
+"date": "2025-12-15",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A020",
+"clinician": "Your practice",
+"date": "2025-12-15",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A021",
+"clinician": "Your practice",
+"date": "2025-12-15",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A013",
+"clinician": "Your practice",
+"date": "2025-12-16",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A017",
+"clinician": "Your practice",
+"date": "2025-12-16",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A024",
+"clinician": "Your practice",
+"date": "2025-12-16",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A012",
+"clinician": "Your practice",
+"date": "2025-12-17",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A003",
+"clinician": "Your practice",
+"date": "2025-12-18",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A016",
+"clinician": "Your practice",
+"date": "2025-12-18",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A022",
+"clinician": "Your practice",
+"date": "2025-12-18",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A023",
+"clinician": "Your practice",
+"date": "2025-12-18",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A026",
+"clinician": "Your practice",
+"date": "2025-12-18",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A027",
+"clinician": "Your practice",
+"date": "2025-12-18",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A028",
+"clinician": "Your practice",
+"date": "2025-12-18",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A005",
+"clinician": "Your practice",
+"date": "2025-12-19",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A008",
+"clinician": "Your practice",
+"date": "2025-12-19",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A009",
+"clinician": "Your practice",
+"date": "2025-12-19",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A018",
+"clinician": "Your practice",
+"date": "2025-12-19",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A025",
+"clinician": "Your practice",
+"date": "2025-12-19",
+"time": null,
+"status": "Canceled"
+},
+{
+"client": "Test Client A002",
+"clinician": "Your practice",
+"date": "2025-12-22",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A004",
+"clinician": "Your practice",
+"date": "2025-12-22",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A007",
+"clinician": "Your practice",
+"date": "2025-12-22",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A010",
+"clinician": "Your practice",
+"date": "2025-12-22",
+"time": null,
+"status": "Canceled"
+},
+{
+"client": "Test Client A020",
+"clinician": "Your practice",
+"date": "2025-12-22",
+"time": null,
+"status": "No show"
+},
+{
+"client": "Test Client A011",
+"clinician": "Your practice",
+"date": "2025-12-23",
+"time": null,
+"status": "No show"
+},
+{
+"client": "Test Client A013",
+"clinician": "Your practice",
+"date": "2025-12-23",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A015",
+"clinician": "Your practice",
+"date": "2025-12-23",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A017",
+"clinician": "Your practice",
+"date": "2025-12-23",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A019",
+"clinician": "Your practice",
+"date": "2025-12-23",
+"time": null,
+"status": "Late canceled"
+},
+{
+"client": "Test Client A024",
+"clinician": "Your practice",
+"date": "2025-12-23",
+"time": null,
+"status": "Late canceled"
+},
+{
+"client": "Test Client A012",
+"clinician": "Your practice",
+"date": "2025-12-24",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A001",
+"clinician": "Your practice",
+"date": "2025-12-25",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A003",
+"clinician": "Your practice",
+"date": "2025-12-25",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A016",
+"clinician": "Your practice",
+"date": "2025-12-25",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A022",
+"clinician": "Your practice",
+"date": "2025-12-25",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A026",
+"clinician": "Your practice",
+"date": "2025-12-25",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A027",
+"clinician": "Your practice",
+"date": "2025-12-25",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A028",
+"clinician": "Your practice",
+"date": "2025-12-25",
+"time": null,
+"status": "Late canceled"
+},
+{
+"client": "Test Client A005",
+"clinician": "Your practice",
+"date": "2025-12-26",
+"time": null,
+"status": "Canceled"
+},
+{
+"client": "Test Client A008",
+"clinician": "Your practice",
+"date": "2025-12-26",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A009",
+"clinician": "Your practice",
+"date": "2025-12-26",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A014",
+"clinician": "Your practice",
+"date": "2025-12-26",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A018",
+"clinician": "Your practice",
+"date": "2025-12-26",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A025",
+"clinician": "Your practice",
+"date": "2025-12-26",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A002",
+"clinician": "Your practice",
+"date": "2025-12-29",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A004",
+"clinician": "Your practice",
+"date": "2025-12-29",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A006",
+"clinician": "Your practice",
+"date": "2025-12-29",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A007",
+"clinician": "Your practice",
+"date": "2025-12-29",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A020",
+"clinician": "Your practice",
+"date": "2025-12-29",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A021",
+"clinician": "Your practice",
+"date": "2025-12-29",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A013",
+"clinician": "Your practice",
+"date": "2025-12-30",
+"time": null,
+"status": "Late canceled"
+},
+{
+"client": "Test Client A017",
+"clinician": "Your practice",
+"date": "2025-12-30",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A024",
+"clinician": "Your practice",
+"date": "2025-12-30",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A012",
+"clinician": "Your practice",
+"date": "2025-12-31",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A003",
+"clinician": "Your practice",
+"date": "2026-01-01",
+"time": null,
+"status": "Canceled"
+},
+{
+"client": "Test Client A016",
+"clinician": "Your practice",
+"date": "2026-01-01",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A022",
+"clinician": "Your practice",
+"date": "2026-01-01",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A023",
+"clinician": "Your practice",
+"date": "2026-01-01",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A026",
+"clinician": "Your practice",
+"date": "2026-01-01",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A027",
+"clinician": "Your practice",
+"date": "2026-01-01",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A028",
+"clinician": "Your practice",
+"date": "2026-01-01",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A029",
+"clinician": "Your practice",
+"date": "2026-01-01",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A005",
+"clinician": "Your practice",
+"date": "2026-01-02",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A008",
+"clinician": "Your practice",
+"date": "2026-01-02",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A009",
+"clinician": "Your practice",
+"date": "2026-01-02",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A018",
+"clinician": "Your practice",
+"date": "2026-01-02",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A025",
+"clinician": "Your practice",
+"date": "2026-01-02",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A002",
+"clinician": "Your practice",
+"date": "2026-01-05",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A004",
+"clinician": "Your practice",
+"date": "2026-01-05",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A007",
+"clinician": "Your practice",
+"date": "2026-01-05",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A010",
+"clinician": "Your practice",
+"date": "2026-01-05",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A020",
+"clinician": "Your practice",
+"date": "2026-01-05",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A030",
+"clinician": "Your practice",
+"date": "2026-01-05",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A011",
+"clinician": "Your practice",
+"date": "2026-01-06",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A013",
+"clinician": "Your practice",
+"date": "2026-01-06",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A015",
+"clinician": "Your practice",
+"date": "2026-01-06",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A019",
+"clinician": "Your practice",
+"date": "2026-01-06",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A024",
+"clinician": "Your practice",
+"date": "2026-01-06",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A031",
+"clinician": "Your practice",
+"date": "2026-01-06",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A012",
+"clinician": "Your practice",
+"date": "2026-01-07",
+"time": null,
+"status": "No show"
+},
+{
+"client": "Test Client A001",
+"clinician": "Your practice",
+"date": "2026-01-08",
+"time": null,
+"status": "Canceled"
+},
+{
+"client": "Test Client A003",
+"clinician": "Your practice",
+"date": "2026-01-08",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A016",
+"clinician": "Your practice",
+"date": "2026-01-08",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A022",
+"clinician": "Your practice",
+"date": "2026-01-08",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A026",
+"clinician": "Your practice",
+"date": "2026-01-08",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A027",
+"clinician": "Your practice",
+"date": "2026-01-08",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A028",
+"clinician": "Your practice",
+"date": "2026-01-08",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A029",
+"clinician": "Your practice",
+"date": "2026-01-08",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A005",
+"clinician": "Your practice",
+"date": "2026-01-09",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A008",
+"clinician": "Your practice",
+"date": "2026-01-09",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A009",
+"clinician": "Your practice",
+"date": "2026-01-09",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A014",
+"clinician": "Your practice",
+"date": "2026-01-09",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A018",
+"clinician": "Your practice",
+"date": "2026-01-09",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A025",
+"clinician": "Your practice",
+"date": "2026-01-09",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A002",
+"clinician": "Your practice",
+"date": "2026-01-12",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A004",
+"clinician": "Your practice",
+"date": "2026-01-12",
+"time": null,
+"status": "Canceled"
+},
+{
+"client": "Test Client A006",
+"clinician": "Your practice",
+"date": "2026-01-12",
+"time": null,
+"status": "No show"
+},
+{
+"client": "Test Client A007",
+"clinician": "Your practice",
+"date": "2026-01-12",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A020",
+"clinician": "Your practice",
+"date": "2026-01-12",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A021",
+"clinician": "Your practice",
+"date": "2026-01-12",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A030",
+"clinician": "Your practice",
+"date": "2026-01-12",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A013",
+"clinician": "Your practice",
+"date": "2026-01-13",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A024",
+"clinician": "Your practice",
+"date": "2026-01-13",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A031",
+"clinician": "Your practice",
+"date": "2026-01-13",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A032",
+"clinician": "Your practice",
+"date": "2026-01-13",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A012",
+"clinician": "Your practice",
+"date": "2026-01-14",
+"time": null,
+"status": "Clinician canceled"
+},
+{
+"client": "Test Client A003",
+"clinician": "Your practice",
+"date": "2026-01-15",
+"time": null,
+"status": "No show"
+},
+{
+"client": "Test Client A016",
+"clinician": "Your practice",
+"date": "2026-01-15",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A022",
+"clinician": "Your practice",
+"date": "2026-01-15",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A023",
+"clinician": "Your practice",
+"date": "2026-01-15",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A026",
+"clinician": "Your practice",
+"date": "2026-01-15",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A027",
+"clinician": "Your practice",
+"date": "2026-01-15",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A028",
+"clinician": "Your practice",
+"date": "2026-01-15",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A029",
+"clinician": "Your practice",
+"date": "2026-01-15",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A005",
+"clinician": "Your practice",
+"date": "2026-01-16",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A008",
+"clinician": "Your practice",
+"date": "2026-01-16",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A009",
+"clinician": "Your practice",
+"date": "2026-01-16",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A018",
+"clinician": "Your practice",
+"date": "2026-01-16",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A025",
+"clinician": "Your practice",
+"date": "2026-01-16",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A002",
+"clinician": "Your practice",
+"date": "2026-01-19",
+"time": null,
+"status": "Late canceled"
+},
+{
+"client": "Test Client A004",
+"clinician": "Your practice",
+"date": "2026-01-19",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A007",
+"clinician": "Your practice",
+"date": "2026-01-19",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A010",
+"clinician": "Your practice",
+"date": "2026-01-19",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A020",
+"clinician": "Your practice",
+"date": "2026-01-19",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A011",
+"clinician": "Your practice",
+"date": "2026-01-20",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A013",
+"clinician": "Your practice",
+"date": "2026-01-20",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A015",
+"clinician": "Your practice",
+"date": "2026-01-20",
+"time": null,
+"status": "Late canceled"
+},
+{
+"client": "Test Client A019",
+"clinician": "Your practice",
+"date": "2026-01-20",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A024",
+"clinician": "Your practice",
+"date": "2026-01-20",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A031",
+"clinician": "Your practice",
+"date": "2026-01-20",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A012",
+"clinician": "Your practice",
+"date": "2026-01-21",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A001",
+"clinician": "Your practice",
+"date": "2026-01-22",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A003",
+"clinician": "Your practice",
+"date": "2026-01-22",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A016",
+"clinician": "Your practice",
+"date": "2026-01-22",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A022",
+"clinician": "Your practice",
+"date": "2026-01-22",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A026",
+"clinician": "Your practice",
+"date": "2026-01-22",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A027",
+"clinician": "Your practice",
+"date": "2026-01-22",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A028",
+"clinician": "Your practice",
+"date": "2026-01-22",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A029",
+"clinician": "Your practice",
+"date": "2026-01-22",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A005",
+"clinician": "Your practice",
+"date": "2026-01-23",
+"time": null,
+"status": "Clinician canceled"
+},
+{
+"client": "Test Client A008",
+"clinician": "Your practice",
+"date": "2026-01-23",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A009",
+"clinician": "Your practice",
+"date": "2026-01-23",
+"time": null,
+"status": "Late canceled"
+},
+{
+"client": "Test Client A014",
+"clinician": "Your practice",
+"date": "2026-01-23",
+"time": null,
+"status": "Late canceled"
+},
+{
+"client": "Test Client A018",
+"clinician": "Your practice",
+"date": "2026-01-23",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A025",
+"clinician": "Your practice",
+"date": "2026-01-23",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A002",
+"clinician": "Your practice",
+"date": "2026-01-26",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A004",
+"clinician": "Your practice",
+"date": "2026-01-26",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A006",
+"clinician": "Your practice",
+"date": "2026-01-26",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A007",
+"clinician": "Your practice",
+"date": "2026-01-26",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A020",
+"clinician": "Your practice",
+"date": "2026-01-26",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A021",
+"clinician": "Your practice",
+"date": "2026-01-26",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A013",
+"clinician": "Your practice",
+"date": "2026-01-27",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A024",
+"clinician": "Your practice",
+"date": "2026-01-27",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A031",
+"clinician": "Your practice",
+"date": "2026-01-27",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A032",
+"clinician": "Your practice",
+"date": "2026-01-27",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A012",
+"clinician": "Your practice",
+"date": "2026-01-28",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A003",
+"clinician": "Your practice",
+"date": "2026-01-29",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A016",
+"clinician": "Your practice",
+"date": "2026-01-29",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A022",
+"clinician": "Your practice",
+"date": "2026-01-29",
+"time": null,
+"status": "No show"
+},
+{
+"client": "Test Client A023",
+"clinician": "Your practice",
+"date": "2026-01-29",
+"time": null,
+"status": "Late canceled"
+},
+{
+"client": "Test Client A026",
+"clinician": "Your practice",
+"date": "2026-01-29",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A027",
+"clinician": "Your practice",
+"date": "2026-01-29",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A028",
+"clinician": "Your practice",
+"date": "2026-01-29",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A029",
+"clinician": "Your practice",
+"date": "2026-01-29",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A005",
+"clinician": "Your practice",
+"date": "2026-01-30",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A008",
+"clinician": "Your practice",
+"date": "2026-01-30",
+"time": null,
+"status": "Clinician canceled"
+},
+{
+"client": "Test Client A009",
+"clinician": "Your practice",
+"date": "2026-01-30",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A018",
+"clinician": "Your practice",
+"date": "2026-01-30",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A025",
+"clinician": "Your practice",
+"date": "2026-01-30",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A002",
+"clinician": "Your practice",
+"date": "2026-02-02",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A007",
+"clinician": "Your practice",
+"date": "2026-02-02",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A010",
+"clinician": "Your practice",
+"date": "2026-02-02",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A020",
+"clinician": "Your practice",
+"date": "2026-02-02",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A011",
+"clinician": "Your practice",
+"date": "2026-02-03",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A013",
+"clinician": "Your practice",
+"date": "2026-02-03",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A015",
+"clinician": "Your practice",
+"date": "2026-02-03",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A019",
+"clinician": "Your practice",
+"date": "2026-02-03",
+"time": null,
+"status": "No show"
+},
+{
+"client": "Test Client A024",
+"clinician": "Your practice",
+"date": "2026-02-03",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A034",
+"clinician": "Your practice",
+"date": "2026-02-03",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A012",
+"clinician": "Your practice",
+"date": "2026-02-04",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A033",
+"clinician": "Your practice",
+"date": "2026-02-04",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A001",
+"clinician": "Your practice",
+"date": "2026-02-05",
+"time": null,
+"status": "Clinician canceled"
+},
+{
+"client": "Test Client A003",
+"clinician": "Your practice",
+"date": "2026-02-05",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A016",
+"clinician": "Your practice",
+"date": "2026-02-05",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A022",
+"clinician": "Your practice",
+"date": "2026-02-05",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A026",
+"clinician": "Your practice",
+"date": "2026-02-05",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A027",
+"clinician": "Your practice",
+"date": "2026-02-05",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A028",
+"clinician": "Your practice",
+"date": "2026-02-05",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A029",
+"clinician": "Your practice",
+"date": "2026-02-05",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A005",
+"clinician": "Your practice",
+"date": "2026-02-06",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A008",
+"clinician": "Your practice",
+"date": "2026-02-06",
+"time": null,
+"status": "Canceled"
+},
+{
+"client": "Test Client A009",
+"clinician": "Your practice",
+"date": "2026-02-06",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A014",
+"clinician": "Your practice",
+"date": "2026-02-06",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A018",
+"clinician": "Your practice",
+"date": "2026-02-06",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A025",
+"clinician": "Your practice",
+"date": "2026-02-06",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A002",
+"clinician": "Your practice",
+"date": "2026-02-09",
+"time": null,
+"status": "Late canceled"
+},
+{
+"client": "Test Client A006",
+"clinician": "Your practice",
+"date": "2026-02-09",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A007",
+"clinician": "Your practice",
+"date": "2026-02-09",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A020",
+"clinician": "Your practice",
+"date": "2026-02-09",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A013",
+"clinician": "Your practice",
+"date": "2026-02-10",
+"time": null,
+"status": "Canceled"
+},
+{
+"client": "Test Client A032",
+"clinician": "Your practice",
+"date": "2026-02-10",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A034",
+"clinician": "Your practice",
+"date": "2026-02-10",
+"time": null,
+"status": "Late canceled"
+},
+{
+"client": "Test Client A012",
+"clinician": "Your practice",
+"date": "2026-02-11",
+"time": null,
+"status": "Late canceled"
+},
+{
+"client": "Test Client A035",
+"clinician": "Your practice",
+"date": "2026-02-11",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A003",
+"clinician": "Your practice",
+"date": "2026-02-12",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A016",
+"clinician": "Your practice",
+"date": "2026-02-12",
+"time": null,
+"status": "No show"
+},
+{
+"client": "Test Client A022",
+"clinician": "Your practice",
+"date": "2026-02-12",
+"time": null,
+"status": "Clinician canceled"
+},
+{
+"client": "Test Client A023",
+"clinician": "Your practice",
+"date": "2026-02-12",
+"time": null,
+"status": "Canceled"
+},
+{
+"client": "Test Client A026",
+"clinician": "Your practice",
+"date": "2026-02-12",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A027",
+"clinician": "Your practice",
+"date": "2026-02-12",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A028",
+"clinician": "Your practice",
+"date": "2026-02-12",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A029",
+"clinician": "Your practice",
+"date": "2026-02-12",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A005",
+"clinician": "Your practice",
+"date": "2026-02-13",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A008",
+"clinician": "Your practice",
+"date": "2026-02-13",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A009",
+"clinician": "Your practice",
+"date": "2026-02-13",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A018",
+"clinician": "Your practice",
+"date": "2026-02-13",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A025",
+"clinician": "Your practice",
+"date": "2026-02-13",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A002",
+"clinician": "Your practice",
+"date": "2026-02-16",
+"time": null,
+"status": "No show"
+},
+{
+"client": "Test Client A007",
+"clinician": "Your practice",
+"date": "2026-02-16",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A010",
+"clinician": "Your practice",
+"date": "2026-02-16",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A020",
+"clinician": "Your practice",
+"date": "2026-02-16",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A011",
+"clinician": "Your practice",
+"date": "2026-02-17",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A013",
+"clinician": "Your practice",
+"date": "2026-02-17",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A015",
+"clinician": "Your practice",
+"date": "2026-02-17",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A019",
+"clinician": "Your practice",
+"date": "2026-02-17",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A034",
+"clinician": "Your practice",
+"date": "2026-02-17",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A012",
+"clinician": "Your practice",
+"date": "2026-02-18",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A033",
+"clinician": "Your practice",
+"date": "2026-02-18",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A035",
+"clinician": "Your practice",
+"date": "2026-02-18",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A001",
+"clinician": "Your practice",
+"date": "2026-02-19",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A003",
+"clinician": "Your practice",
+"date": "2026-02-19",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A016",
+"clinician": "Your practice",
+"date": "2026-02-19",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A022",
+"clinician": "Your practice",
+"date": "2026-02-19",
+"time": null,
+"status": "No show"
+},
+{
+"client": "Test Client A026",
+"clinician": "Your practice",
+"date": "2026-02-19",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A027",
+"clinician": "Your practice",
+"date": "2026-02-19",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A028",
+"clinician": "Your practice",
+"date": "2026-02-19",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A029",
+"clinician": "Your practice",
+"date": "2026-02-19",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A005",
+"clinician": "Your practice",
+"date": "2026-02-20",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A008",
+"clinician": "Your practice",
+"date": "2026-02-20",
+"time": null,
+"status": "Late canceled"
+},
+{
+"client": "Test Client A009",
+"clinician": "Your practice",
+"date": "2026-02-20",
+"time": null,
+"status": "Canceled"
+},
+{
+"client": "Test Client A014",
+"clinician": "Your practice",
+"date": "2026-02-20",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A018",
+"clinician": "Your practice",
+"date": "2026-02-20",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A002",
+"clinician": "Your practice",
+"date": "2026-02-23",
+"time": null,
+"status": "Canceled"
+},
+{
+"client": "Test Client A006",
+"clinician": "Your practice",
+"date": "2026-02-23",
+"time": null,
+"status": "Late canceled"
+},
+{
+"client": "Test Client A007",
+"clinician": "Your practice",
+"date": "2026-02-23",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A020",
+"clinician": "Your practice",
+"date": "2026-02-23",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A036",
+"clinician": "Your practice",
+"date": "2026-02-23",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A013",
+"clinician": "Your practice",
+"date": "2026-02-24",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A032",
+"clinician": "Your practice",
+"date": "2026-02-24",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A034",
+"clinician": "Your practice",
+"date": "2026-02-24",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A037",
+"clinician": "Your practice",
+"date": "2026-02-24",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A039",
+"clinician": "Your practice",
+"date": "2026-02-24",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A012",
+"clinician": "Your practice",
+"date": "2026-02-25",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A035",
+"clinician": "Your practice",
+"date": "2026-02-25",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A003",
+"clinician": "Your practice",
+"date": "2026-02-26",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A016",
+"clinician": "Your practice",
+"date": "2026-02-26",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A022",
+"clinician": "Your practice",
+"date": "2026-02-26",
+"time": null,
+"status": "Canceled"
+},
+{
+"client": "Test Client A023",
+"clinician": "Your practice",
+"date": "2026-02-26",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A026",
+"clinician": "Your practice",
+"date": "2026-02-26",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A027",
+"clinician": "Your practice",
+"date": "2026-02-26",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A028",
+"clinician": "Your practice",
+"date": "2026-02-26",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A029",
+"clinician": "Your practice",
+"date": "2026-02-26",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A005",
+"clinician": "Your practice",
+"date": "2026-02-27",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A008",
+"clinician": "Your practice",
+"date": "2026-02-27",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A009",
+"clinician": "Your practice",
+"date": "2026-02-27",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A018",
+"clinician": "Your practice",
+"date": "2026-02-27",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A038",
+"clinician": "Your practice",
+"date": "2026-02-27",
+"time": null,
+"status": "Late canceled"
+},
+{
+"client": "Test Client A002",
+"clinician": "Your practice",
+"date": "2026-03-02",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A007",
+"clinician": "Your practice",
+"date": "2026-03-02",
+"time": null,
+"status": "No show"
+},
+{
+"client": "Test Client A010",
+"clinician": "Your practice",
+"date": "2026-03-02",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A020",
+"clinician": "Your practice",
+"date": "2026-03-02",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A036",
+"clinician": "Your practice",
+"date": "2026-03-02",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A011",
+"clinician": "Your practice",
+"date": "2026-03-03",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A013",
+"clinician": "Your practice",
+"date": "2026-03-03",
+"time": null,
+"status": "Late canceled"
+},
+{
+"client": "Test Client A015",
+"clinician": "Your practice",
+"date": "2026-03-03",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A019",
+"clinician": "Your practice",
+"date": "2026-03-03",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A034",
+"clinician": "Your practice",
+"date": "2026-03-03",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A037",
+"clinician": "Your practice",
+"date": "2026-03-03",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A042",
+"clinician": "Your practice",
+"date": "2026-03-03",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A012",
+"clinician": "Your practice",
+"date": "2026-03-04",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A033",
+"clinician": "Your practice",
+"date": "2026-03-04",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A035",
+"clinician": "Your practice",
+"date": "2026-03-04",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A041",
+"clinician": "Your practice",
+"date": "2026-03-04",
+"time": null,
+"status": "No show"
+},
+{
+"client": "Test Client A001",
+"clinician": "Your practice",
+"date": "2026-03-05",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A003",
+"clinician": "Your practice",
+"date": "2026-03-05",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A016",
+"clinician": "Your practice",
+"date": "2026-03-05",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A022",
+"clinician": "Your practice",
+"date": "2026-03-05",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A026",
+"clinician": "Your practice",
+"date": "2026-03-05",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A027",
+"clinician": "Your practice",
+"date": "2026-03-05",
+"time": null,
+"status": "No show"
+},
+{
+"client": "Test Client A028",
+"clinician": "Your practice",
+"date": "2026-03-05",
+"time": null,
+"status": "Canceled"
+},
+{
+"client": "Test Client A029",
+"clinician": "Your practice",
+"date": "2026-03-05",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A005",
+"clinician": "Your practice",
+"date": "2026-03-06",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A014",
+"clinician": "Your practice",
+"date": "2026-03-06",
+"time": null,
+"status": "Late canceled"
+},
+{
+"client": "Test Client A018",
+"clinician": "Your practice",
+"date": "2026-03-06",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A002",
+"clinician": "Your practice",
+"date": "2026-03-09",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A006",
+"clinician": "Your practice",
+"date": "2026-03-09",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A007",
+"clinician": "Your practice",
+"date": "2026-03-09",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A020",
+"clinician": "Your practice",
+"date": "2026-03-09",
+"time": null,
+"status": "Late canceled"
+},
+{
+"client": "Test Client A036",
+"clinician": "Your practice",
+"date": "2026-03-09",
+"time": null,
+"status": "Late canceled"
+},
+{
+"client": "Test Client A013",
+"clinician": "Your practice",
+"date": "2026-03-10",
+"time": null,
+"status": "No show"
+},
+{
+"client": "Test Client A034",
+"clinician": "Your practice",
+"date": "2026-03-10",
+"time": null,
+"status": "Canceled"
+},
+{
+"client": "Test Client A042",
+"clinician": "Your practice",
+"date": "2026-03-10",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A012",
+"clinician": "Your practice",
+"date": "2026-03-11",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A035",
+"clinician": "Your practice",
+"date": "2026-03-11",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A040",
+"clinician": "Your practice",
+"date": "2026-03-11",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A003",
+"clinician": "Your practice",
+"date": "2026-03-12",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A016",
+"clinician": "Your practice",
+"date": "2026-03-12",
+"time": null,
+"status": "Late canceled"
+},
+{
+"client": "Test Client A022",
+"clinician": "Your practice",
+"date": "2026-03-12",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A023",
+"clinician": "Your practice",
+"date": "2026-03-12",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A027",
+"clinician": "Your practice",
+"date": "2026-03-12",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A028",
+"clinician": "Your practice",
+"date": "2026-03-12",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A029",
+"clinician": "Your practice",
+"date": "2026-03-12",
+"time": null,
+"status": "Clinician canceled"
+},
+{
+"client": "Test Client A005",
+"clinician": "Your practice",
+"date": "2026-03-13",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A018",
+"clinician": "Your practice",
+"date": "2026-03-13",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A038",
+"clinician": "Your practice",
+"date": "2026-03-13",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A002",
+"clinician": "Your practice",
+"date": "2026-03-16",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A007",
+"clinician": "Your practice",
+"date": "2026-03-16",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A010",
+"clinician": "Your practice",
+"date": "2026-03-16",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A020",
+"clinician": "Your practice",
+"date": "2026-03-16",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A036",
+"clinician": "Your practice",
+"date": "2026-03-16",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A011",
+"clinician": "Your practice",
+"date": "2026-03-17",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A013",
+"clinician": "Your practice",
+"date": "2026-03-17",
+"time": null,
+"status": "Late canceled"
+},
+{
+"client": "Test Client A015",
+"clinician": "Your practice",
+"date": "2026-03-17",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A019",
+"clinician": "Your practice",
+"date": "2026-03-17",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A034",
+"clinician": "Your practice",
+"date": "2026-03-17",
+"time": null,
+"status": "Late canceled"
+},
+{
+"client": "Test Client A042",
+"clinician": "Your practice",
+"date": "2026-03-17",
+"time": null,
+"status": "Late canceled"
+},
+{
+"client": "Test Client A012",
+"clinician": "Your practice",
+"date": "2026-03-18",
+"time": null,
+"status": "Late canceled"
+},
+{
+"client": "Test Client A033",
+"clinician": "Your practice",
+"date": "2026-03-18",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A035",
+"clinician": "Your practice",
+"date": "2026-03-18",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A040",
+"clinician": "Your practice",
+"date": "2026-03-18",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A041",
+"clinician": "Your practice",
+"date": "2026-03-18",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A001",
+"clinician": "Your practice",
+"date": "2026-03-19",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A003",
+"clinician": "Your practice",
+"date": "2026-03-19",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A016",
+"clinician": "Your practice",
+"date": "2026-03-19",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A022",
+"clinician": "Your practice",
+"date": "2026-03-19",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A027",
+"clinician": "Your practice",
+"date": "2026-03-19",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A028",
+"clinician": "Your practice",
+"date": "2026-03-19",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A029",
+"clinician": "Your practice",
+"date": "2026-03-19",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A005",
+"clinician": "Your practice",
+"date": "2026-03-20",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A014",
+"clinician": "Your practice",
+"date": "2026-03-20",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A018",
+"clinician": "Your practice",
+"date": "2026-03-20",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A002",
+"clinician": "Your practice",
+"date": "2026-03-23",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A006",
+"clinician": "Your practice",
+"date": "2026-03-23",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A007",
+"clinician": "Your practice",
+"date": "2026-03-23",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A020",
+"clinician": "Your practice",
+"date": "2026-03-23",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A036",
+"clinician": "Your practice",
+"date": "2026-03-23",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A013",
+"clinician": "Your practice",
+"date": "2026-03-24",
+"time": null,
+"status": "No show"
+},
+{
+"client": "Test Client A034",
+"clinician": "Your practice",
+"date": "2026-03-24",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A042",
+"clinician": "Your practice",
+"date": "2026-03-24",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A012",
+"clinician": "Your practice",
+"date": "2026-03-25",
+"time": null,
+"status": "No show"
+},
+{
+"client": "Test Client A035",
+"clinician": "Your practice",
+"date": "2026-03-25",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A040",
+"clinician": "Your practice",
+"date": "2026-03-25",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A003",
+"clinician": "Your practice",
+"date": "2026-03-26",
+"time": null,
+"status": "Canceled"
+},
+{
+"client": "Test Client A016",
+"clinician": "Your practice",
+"date": "2026-03-26",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A022",
+"clinician": "Your practice",
+"date": "2026-03-26",
+"time": null,
+"status": "Late canceled"
+},
+{
+"client": "Test Client A023",
+"clinician": "Your practice",
+"date": "2026-03-26",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A027",
+"clinician": "Your practice",
+"date": "2026-03-26",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A028",
+"clinician": "Your practice",
+"date": "2026-03-26",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A029",
+"clinician": "Your practice",
+"date": "2026-03-26",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A018",
+"clinician": "Your practice",
+"date": "2026-03-27",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A038",
+"clinician": "Your practice",
+"date": "2026-03-27",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A002",
+"clinician": "Your practice",
+"date": "2026-03-30",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A007",
+"clinician": "Your practice",
+"date": "2026-03-30",
+"time": null,
+"status": "Clinician canceled"
+},
+{
+"client": "Test Client A010",
+"clinician": "Your practice",
+"date": "2026-03-30",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A020",
+"clinician": "Your practice",
+"date": "2026-03-30",
+"time": null,
+"status": "No show"
+},
+{
+"client": "Test Client A011",
+"clinician": "Your practice",
+"date": "2026-03-31",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A013",
+"clinician": "Your practice",
+"date": "2026-03-31",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A015",
+"clinician": "Your practice",
+"date": "2026-03-31",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A019",
+"clinician": "Your practice",
+"date": "2026-03-31",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A034",
+"clinician": "Your practice",
+"date": "2026-03-31",
+"time": null,
+"status": "Canceled"
+},
+{
+"client": "Test Client A042",
+"clinician": "Your practice",
+"date": "2026-03-31",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A043",
+"clinician": "Your practice",
+"date": "2026-03-31",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A044",
+"clinician": "Your practice",
+"date": "2026-03-31",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A012",
+"clinician": "Your practice",
+"date": "2026-04-01",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A033",
+"clinician": "Your practice",
+"date": "2026-04-01",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A035",
+"clinician": "Your practice",
+"date": "2026-04-01",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A040",
+"clinician": "Your practice",
+"date": "2026-04-01",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A001",
+"clinician": "Your practice",
+"date": "2026-04-02",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A003",
+"clinician": "Your practice",
+"date": "2026-04-02",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A016",
+"clinician": "Your practice",
+"date": "2026-04-02",
+"time": null,
+"status": "No show"
+},
+{
+"client": "Test Client A022",
+"clinician": "Your practice",
+"date": "2026-04-02",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A027",
+"clinician": "Your practice",
+"date": "2026-04-02",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A028",
+"clinician": "Your practice",
+"date": "2026-04-02",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A029",
+"clinician": "Your practice",
+"date": "2026-04-02",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A018",
+"clinician": "Your practice",
+"date": "2026-04-03",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A002",
+"clinician": "Your practice",
+"date": "2026-04-06",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A006",
+"clinician": "Your practice",
+"date": "2026-04-06",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A007",
+"clinician": "Your practice",
+"date": "2026-04-06",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A020",
+"clinician": "Your practice",
+"date": "2026-04-06",
+"time": null,
+"status": "Late canceled"
+},
+{
+"client": "Test Client A013",
+"clinician": "Your practice",
+"date": "2026-04-07",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A034",
+"clinician": "Your practice",
+"date": "2026-04-07",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A042",
+"clinician": "Your practice",
+"date": "2026-04-07",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A044",
+"clinician": "Your practice",
+"date": "2026-04-07",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A045",
+"clinician": "Your practice",
+"date": "2026-04-07",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A012",
+"clinician": "Your practice",
+"date": "2026-04-08",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A035",
+"clinician": "Your practice",
+"date": "2026-04-08",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A040",
+"clinician": "Your practice",
+"date": "2026-04-08",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A003",
+"clinician": "Your practice",
+"date": "2026-04-09",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A016",
+"clinician": "Your practice",
+"date": "2026-04-09",
+"time": null,
+"status": "No show"
+},
+{
+"client": "Test Client A022",
+"clinician": "Your practice",
+"date": "2026-04-09",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A023",
+"clinician": "Your practice",
+"date": "2026-04-09",
+"time": null,
+"status": "Canceled"
+},
+{
+"client": "Test Client A027",
+"clinician": "Your practice",
+"date": "2026-04-09",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A028",
+"clinician": "Your practice",
+"date": "2026-04-09",
+"time": null,
+"status": "No show"
+},
+{
+"client": "Test Client A029",
+"clinician": "Your practice",
+"date": "2026-04-09",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A018",
+"clinician": "Your practice",
+"date": "2026-04-10",
+"time": null,
+"status": "Late canceled"
+},
+{
+"client": "Test Client A002",
+"clinician": "Your practice",
+"date": "2026-04-13",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A007",
+"clinician": "Your practice",
+"date": "2026-04-13",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A010",
+"clinician": "Your practice",
+"date": "2026-04-13",
+"time": null,
+"status": "No show"
+},
+{
+"client": "Test Client A020",
+"clinician": "Your practice",
+"date": "2026-04-13",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A011",
+"clinician": "Your practice",
+"date": "2026-04-14",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A013",
+"clinician": "Your practice",
+"date": "2026-04-14",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A015",
+"clinician": "Your practice",
+"date": "2026-04-14",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A019",
+"clinician": "Your practice",
+"date": "2026-04-14",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A042",
+"clinician": "Your practice",
+"date": "2026-04-14",
+"time": null,
+"status": "No show"
+},
+{
+"client": "Test Client A043",
+"clinician": "Your practice",
+"date": "2026-04-14",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A044",
+"clinician": "Your practice",
+"date": "2026-04-14",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A012",
+"clinician": "Your practice",
+"date": "2026-04-15",
+"time": null,
+"status": "Clinician canceled"
+},
+{
+"client": "Test Client A033",
+"clinician": "Your practice",
+"date": "2026-04-15",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A035",
+"clinician": "Your practice",
+"date": "2026-04-15",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A040",
+"clinician": "Your practice",
+"date": "2026-04-15",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A001",
+"clinician": "Your practice",
+"date": "2026-04-16",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A003",
+"clinician": "Your practice",
+"date": "2026-04-16",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A016",
+"clinician": "Your practice",
+"date": "2026-04-16",
+"time": null,
+"status": "Canceled"
+},
+{
+"client": "Test Client A022",
+"clinician": "Your practice",
+"date": "2026-04-16",
+"time": null,
+"status": "No show"
+},
+{
+"client": "Test Client A027",
+"clinician": "Your practice",
+"date": "2026-04-16",
+"time": null,
+"status": "Late canceled"
+},
+{
+"client": "Test Client A028",
+"clinician": "Your practice",
+"date": "2026-04-16",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A029",
+"clinician": "Your practice",
+"date": "2026-04-16",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A018",
+"clinician": "Your practice",
+"date": "2026-04-17",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A002",
+"clinician": "Your practice",
+"date": "2026-04-20",
+"time": null,
+"status": "Late canceled"
+},
+{
+"client": "Test Client A006",
+"clinician": "Your practice",
+"date": "2026-04-20",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A007",
+"clinician": "Your practice",
+"date": "2026-04-20",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A020",
+"clinician": "Your practice",
+"date": "2026-04-20",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A013",
+"clinician": "Your practice",
+"date": "2026-04-21",
+"time": null,
+"status": "Late canceled"
+},
+{
+"client": "Test Client A042",
+"clinician": "Your practice",
+"date": "2026-04-21",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A044",
+"clinician": "Your practice",
+"date": "2026-04-21",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A045",
+"clinician": "Your practice",
+"date": "2026-04-21",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A046",
+"clinician": "Your practice",
+"date": "2026-04-21",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A047",
+"clinician": "Your practice",
+"date": "2026-04-21",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A012",
+"clinician": "Your practice",
+"date": "2026-04-22",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A035",
+"clinician": "Your practice",
+"date": "2026-04-22",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A040",
+"clinician": "Your practice",
+"date": "2026-04-22",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A003",
+"clinician": "Your practice",
+"date": "2026-04-23",
+"time": null,
+"status": "Late canceled"
+},
+{
+"client": "Test Client A016",
+"clinician": "Your practice",
+"date": "2026-04-23",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A022",
+"clinician": "Your practice",
+"date": "2026-04-23",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A023",
+"clinician": "Your practice",
+"date": "2026-04-23",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A027",
+"clinician": "Your practice",
+"date": "2026-04-23",
+"time": null,
+"status": "No show"
+},
+{
+"client": "Test Client A028",
+"clinician": "Your practice",
+"date": "2026-04-23",
+"time": null,
+"status": "Canceled"
+},
+{
+"client": "Test Client A029",
+"clinician": "Your practice",
+"date": "2026-04-23",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A018",
+"clinician": "Your practice",
+"date": "2026-04-24",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A002",
+"clinician": "Your practice",
+"date": "2026-04-27",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A007",
+"clinician": "Your practice",
+"date": "2026-04-27",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A010",
+"clinician": "Your practice",
+"date": "2026-04-27",
+"time": null,
+"status": "Late canceled"
+},
+{
+"client": "Test Client A020",
+"clinician": "Your practice",
+"date": "2026-04-27",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A011",
+"clinician": "Your practice",
+"date": "2026-04-28",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A013",
+"clinician": "Your practice",
+"date": "2026-04-28",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A015",
+"clinician": "Your practice",
+"date": "2026-04-28",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A019",
+"clinician": "Your practice",
+"date": "2026-04-28",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A042",
+"clinician": "Your practice",
+"date": "2026-04-28",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A043",
+"clinician": "Your practice",
+"date": "2026-04-28",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A044",
+"clinician": "Your practice",
+"date": "2026-04-28",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A047",
+"clinician": "Your practice",
+"date": "2026-04-28",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A012",
+"clinician": "Your practice",
+"date": "2026-04-29",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A033",
+"clinician": "Your practice",
+"date": "2026-04-29",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A035",
+"clinician": "Your practice",
+"date": "2026-04-29",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A040",
+"clinician": "Your practice",
+"date": "2026-04-29",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A001",
+"clinician": "Your practice",
+"date": "2026-04-30",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A003",
+"clinician": "Your practice",
+"date": "2026-04-30",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A016",
+"clinician": "Your practice",
+"date": "2026-04-30",
+"time": null,
+"status": "Late canceled"
+},
+{
+"client": "Test Client A022",
+"clinician": "Your practice",
+"date": "2026-04-30",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A027",
+"clinician": "Your practice",
+"date": "2026-04-30",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A028",
+"clinician": "Your practice",
+"date": "2026-04-30",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A029",
+"clinician": "Your practice",
+"date": "2026-04-30",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A018",
+"clinician": "Your practice",
+"date": "2026-05-01",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A006",
+"clinician": "Your practice",
+"date": "2026-05-04",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A007",
+"clinician": "Your practice",
+"date": "2026-05-04",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A020",
+"clinician": "Your practice",
+"date": "2026-05-04",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A013",
+"clinician": "Your practice",
+"date": "2026-05-05",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A042",
+"clinician": "Your practice",
+"date": "2026-05-05",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A044",
+"clinician": "Your practice",
+"date": "2026-05-05",
+"time": null,
+"status": "Late canceled"
+},
+{
+"client": "Test Client A045",
+"clinician": "Your practice",
+"date": "2026-05-05",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A046",
+"clinician": "Your practice",
+"date": "2026-05-05",
+"time": null,
+"status": "Late canceled"
+},
+{
+"client": "Test Client A047",
+"clinician": "Your practice",
+"date": "2026-05-05",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A012",
+"clinician": "Your practice",
+"date": "2026-05-06",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A035",
+"clinician": "Your practice",
+"date": "2026-05-06",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A040",
+"clinician": "Your practice",
+"date": "2026-05-06",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A049",
+"clinician": "Your practice",
+"date": "2026-05-06",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A003",
+"clinician": "Your practice",
+"date": "2026-05-07",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A016",
+"clinician": "Your practice",
+"date": "2026-05-07",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A022",
+"clinician": "Your practice",
+"date": "2026-05-07",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A023",
+"clinician": "Your practice",
+"date": "2026-05-07",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A027",
+"clinician": "Your practice",
+"date": "2026-05-07",
+"time": null,
+"status": "No show"
+},
+{
+"client": "Test Client A028",
+"clinician": "Your practice",
+"date": "2026-05-07",
+"time": null,
+"status": "Canceled"
+},
+{
+"client": "Test Client A029",
+"clinician": "Your practice",
+"date": "2026-05-07",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A018",
+"clinician": "Your practice",
+"date": "2026-05-08",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A007",
+"clinician": "Your practice",
+"date": "2026-05-11",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A010",
+"clinician": "Your practice",
+"date": "2026-05-11",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A020",
+"clinician": "Your practice",
+"date": "2026-05-11",
+"time": null,
+"status": "No show"
+},
+{
+"client": "Test Client A048",
+"clinician": "Your practice",
+"date": "2026-05-11",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A011",
+"clinician": "Your practice",
+"date": "2026-05-12",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A013",
+"clinician": "Your practice",
+"date": "2026-05-12",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A015",
+"clinician": "Your practice",
+"date": "2026-05-12",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A042",
+"clinician": "Your practice",
+"date": "2026-05-12",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A043",
+"clinician": "Your practice",
+"date": "2026-05-12",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A044",
+"clinician": "Your practice",
+"date": "2026-05-12",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A047",
+"clinician": "Your practice",
+"date": "2026-05-12",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A012",
+"clinician": "Your practice",
+"date": "2026-05-13",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A033",
+"clinician": "Your practice",
+"date": "2026-05-13",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A040",
+"clinician": "Your practice",
+"date": "2026-05-13",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A001",
+"clinician": "Your practice",
+"date": "2026-05-14",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A003",
+"clinician": "Your practice",
+"date": "2026-05-14",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A016",
+"clinician": "Your practice",
+"date": "2026-05-14",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A022",
+"clinician": "Your practice",
+"date": "2026-05-14",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A027",
+"clinician": "Your practice",
+"date": "2026-05-14",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A028",
+"clinician": "Your practice",
+"date": "2026-05-14",
+"time": null,
+"status": "Late canceled"
+},
+{
+"client": "Test Client A029",
+"clinician": "Your practice",
+"date": "2026-05-14",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A018",
+"clinician": "Your practice",
+"date": "2026-05-15",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A050",
+"clinician": "Your practice",
+"date": "2026-05-15",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A051",
+"clinician": "Your practice",
+"date": "2026-05-15",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A006",
+"clinician": "Your practice",
+"date": "2026-05-18",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A020",
+"clinician": "Your practice",
+"date": "2026-05-18",
+"time": null,
+"status": "No show"
+},
+{
+"client": "Test Client A048",
+"clinician": "Your practice",
+"date": "2026-05-18",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A013",
+"clinician": "Your practice",
+"date": "2026-05-19",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A042",
+"clinician": "Your practice",
+"date": "2026-05-19",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A044",
+"clinician": "Your practice",
+"date": "2026-05-19",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A045",
+"clinician": "Your practice",
+"date": "2026-05-19",
+"time": null,
+"status": "Late canceled"
+},
+{
+"client": "Test Client A046",
+"clinician": "Your practice",
+"date": "2026-05-19",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A047",
+"clinician": "Your practice",
+"date": "2026-05-19",
+"time": null,
+"status": "Late canceled"
+},
+{
+"client": "Test Client A012",
+"clinician": "Your practice",
+"date": "2026-05-20",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A040",
+"clinician": "Your practice",
+"date": "2026-05-20",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A003",
+"clinician": "Your practice",
+"date": "2026-05-21",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A016",
+"clinician": "Your practice",
+"date": "2026-05-21",
+"time": null,
+"status": "Late canceled"
+},
+{
+"client": "Test Client A022",
+"clinician": "Your practice",
+"date": "2026-05-21",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A023",
+"clinician": "Your practice",
+"date": "2026-05-21",
+"time": null,
+"status": "Late canceled"
+},
+{
+"client": "Test Client A027",
+"clinician": "Your practice",
+"date": "2026-05-21",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A028",
+"clinician": "Your practice",
+"date": "2026-05-21",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A029",
+"clinician": "Your practice",
+"date": "2026-05-21",
+"time": null,
+"status": "Late canceled"
+},
+{
+"client": "Test Client A018",
+"clinician": "Your practice",
+"date": "2026-05-22",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A051",
+"clinician": "Your practice",
+"date": "2026-05-22",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A052",
+"clinician": "Your practice",
+"date": "2026-05-22",
+"time": null,
+"status": "No show"
+},
+{
+"client": "Test Client A010",
+"clinician": "Your practice",
+"date": "2026-05-25",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A020",
+"clinician": "Your practice",
+"date": "2026-05-25",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A048",
+"clinician": "Your practice",
+"date": "2026-05-25",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A011",
+"clinician": "Your practice",
+"date": "2026-05-26",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A013",
+"clinician": "Your practice",
+"date": "2026-05-26",
+"time": null,
+"status": "Clinician canceled"
+},
+{
+"client": "Test Client A015",
+"clinician": "Your practice",
+"date": "2026-05-26",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A042",
+"clinician": "Your practice",
+"date": "2026-05-26",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A043",
+"clinician": "Your practice",
+"date": "2026-05-26",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A044",
+"clinician": "Your practice",
+"date": "2026-05-26",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A047",
+"clinician": "Your practice",
+"date": "2026-05-26",
+"time": null,
+"status": "Late canceled"
+},
+{
+"client": "Test Client A053",
+"clinician": "Your practice",
+"date": "2026-05-26",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A012",
+"clinician": "Your practice",
+"date": "2026-05-27",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A033",
+"clinician": "Your practice",
+"date": "2026-05-27",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A040",
+"clinician": "Your practice",
+"date": "2026-05-27",
+"time": null,
+"status": "Late canceled"
+},
+{
+"client": "Test Client A001",
+"clinician": "Your practice",
+"date": "2026-05-28",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A003",
+"clinician": "Your practice",
+"date": "2026-05-28",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A016",
+"clinician": "Your practice",
+"date": "2026-05-28",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A022",
+"clinician": "Your practice",
+"date": "2026-05-28",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A027",
+"clinician": "Your practice",
+"date": "2026-05-28",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A028",
+"clinician": "Your practice",
+"date": "2026-05-28",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A029",
+"clinician": "Your practice",
+"date": "2026-05-28",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A054",
+"clinician": "Your practice",
+"date": "2026-05-28",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A018",
+"clinician": "Your practice",
+"date": "2026-05-29",
+"time": null,
+"status": "No show"
+},
+{
+"client": "Test Client A050",
+"clinician": "Your practice",
+"date": "2026-05-29",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A051",
+"clinician": "Your practice",
+"date": "2026-05-29",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A052",
+"clinician": "Your practice",
+"date": "2026-05-29",
+"time": null,
+"status": "Late canceled"
+},
+{
+"client": "Test Client A006",
+"clinician": "Your practice",
+"date": "2026-06-01",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A020",
+"clinician": "Your practice",
+"date": "2026-06-01",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A048",
+"clinician": "Your practice",
+"date": "2026-06-01",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A013",
+"clinician": "Your practice",
+"date": "2026-06-02",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A042",
+"clinician": "Your practice",
+"date": "2026-06-02",
+"time": null,
+"status": "Canceled"
+},
+{
+"client": "Test Client A045",
+"clinician": "Your practice",
+"date": "2026-06-02",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A046",
+"clinician": "Your practice",
+"date": "2026-06-02",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A047",
+"clinician": "Your practice",
+"date": "2026-06-02",
+"time": null,
+"status": "No show"
+},
+{
+"client": "Test Client A053",
+"clinician": "Your practice",
+"date": "2026-06-02",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A012",
+"clinician": "Your practice",
+"date": "2026-06-03",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A040",
+"clinician": "Your practice",
+"date": "2026-06-03",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A003",
+"clinician": "Your practice",
+"date": "2026-06-04",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A016",
+"clinician": "Your practice",
+"date": "2026-06-04",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A022",
+"clinician": "Your practice",
+"date": "2026-06-04",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A023",
+"clinician": "Your practice",
+"date": "2026-06-04",
+"time": null,
+"status": "Canceled"
+},
+{
+"client": "Test Client A027",
+"clinician": "Your practice",
+"date": "2026-06-04",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A028",
+"clinician": "Your practice",
+"date": "2026-06-04",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A029",
+"clinician": "Your practice",
+"date": "2026-06-04",
+"time": null,
+"status": "No show"
+},
+{
+"client": "Test Client A018",
+"clinician": "Your practice",
+"date": "2026-06-05",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A051",
+"clinician": "Your practice",
+"date": "2026-06-05",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A052",
+"clinician": "Your practice",
+"date": "2026-06-05",
+"time": null,
+"status": "Late canceled"
+},
+{
+"client": "Test Client A010",
+"clinician": "Your practice",
+"date": "2026-06-08",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A020",
+"clinician": "Your practice",
+"date": "2026-06-08",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A048",
+"clinician": "Your practice",
+"date": "2026-06-08",
+"time": null,
+"status": "Late canceled"
+},
+{
+"client": "Test Client A011",
+"clinician": "Your practice",
+"date": "2026-06-09",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A013",
+"clinician": "Your practice",
+"date": "2026-06-09",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A015",
+"clinician": "Your practice",
+"date": "2026-06-09",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A042",
+"clinician": "Your practice",
+"date": "2026-06-09",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A043",
+"clinician": "Your practice",
+"date": "2026-06-09",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A047",
+"clinician": "Your practice",
+"date": "2026-06-09",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A053",
+"clinician": "Your practice",
+"date": "2026-06-09",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A012",
+"clinician": "Your practice",
+"date": "2026-06-10",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A033",
+"clinician": "Your practice",
+"date": "2026-06-10",
+"time": null,
+"status": "Late canceled"
+},
+{
+"client": "Test Client A040",
+"clinician": "Your practice",
+"date": "2026-06-10",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A001",
+"clinician": "Your practice",
+"date": "2026-06-11",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A003",
+"clinician": "Your practice",
+"date": "2026-06-11",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A016",
+"clinician": "Your practice",
+"date": "2026-06-11",
+"time": null,
+"status": "No show"
+},
+{
+"client": "Test Client A022",
+"clinician": "Your practice",
+"date": "2026-06-11",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A027",
+"clinician": "Your practice",
+"date": "2026-06-11",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A028",
+"clinician": "Your practice",
+"date": "2026-06-11",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A029",
+"clinician": "Your practice",
+"date": "2026-06-11",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A054",
+"clinician": "Your practice",
+"date": "2026-06-11",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A018",
+"clinician": "Your practice",
+"date": "2026-06-12",
+"time": null,
+"status": "Late canceled"
+},
+{
+"client": "Test Client A050",
+"clinician": "Your practice",
+"date": "2026-06-12",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A051",
+"clinician": "Your practice",
+"date": "2026-06-12",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A052",
+"clinician": "Your practice",
+"date": "2026-06-12",
+"time": null,
+"status": "Canceled"
+},
+{
+"client": "Test Client A006",
+"clinician": "Your practice",
+"date": "2026-06-15",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A020",
+"clinician": "Your practice",
+"date": "2026-06-15",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A048",
+"clinician": "Your practice",
+"date": "2026-06-15",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A013",
+"clinician": "Your practice",
+"date": "2026-06-16",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A042",
+"clinician": "Your practice",
+"date": "2026-06-16",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A046",
+"clinician": "Your practice",
+"date": "2026-06-16",
+"time": null,
+"status": "No show"
+},
+{
+"client": "Test Client A047",
+"clinician": "Your practice",
+"date": "2026-06-16",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A053",
+"clinician": "Your practice",
+"date": "2026-06-16",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A040",
+"clinician": "Your practice",
+"date": "2026-06-17",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A003",
+"clinician": "Your practice",
+"date": "2026-06-18",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A016",
+"clinician": "Your practice",
+"date": "2026-06-18",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A023",
+"clinician": "Your practice",
+"date": "2026-06-18",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A027",
+"clinician": "Your practice",
+"date": "2026-06-18",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A028",
+"clinician": "Your practice",
+"date": "2026-06-18",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A029",
+"clinician": "Your practice",
+"date": "2026-06-18",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A018",
+"clinician": "Your practice",
+"date": "2026-06-19",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A051",
+"clinician": "Your practice",
+"date": "2026-06-19",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A052",
+"clinician": "Your practice",
+"date": "2026-06-19",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A010",
+"clinician": "Your practice",
+"date": "2026-06-22",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A020",
+"clinician": "Your practice",
+"date": "2026-06-22",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A048",
+"clinician": "Your practice",
+"date": "2026-06-22",
+"time": null,
+"status": "Late canceled"
+},
+{
+"client": "Test Client A011",
+"clinician": "Your practice",
+"date": "2026-06-23",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A013",
+"clinician": "Your practice",
+"date": "2026-06-23",
+"time": null,
+"status": "Canceled"
+},
+{
+"client": "Test Client A015",
+"clinician": "Your practice",
+"date": "2026-06-23",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A042",
+"clinician": "Your practice",
+"date": "2026-06-23",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A043",
+"clinician": "Your practice",
+"date": "2026-06-23",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A047",
+"clinician": "Your practice",
+"date": "2026-06-23",
+"time": null,
+"status": "Late canceled"
+},
+{
+"client": "Test Client A053",
+"clinician": "Your practice",
+"date": "2026-06-23",
+"time": null,
+"status": "No show"
+},
+{
+"client": "Test Client A055",
+"clinician": "Your practice",
+"date": "2026-06-23",
+"time": null,
+"status": "No show"
+},
+{
+"client": "Test Client A033",
+"clinician": "Your practice",
+"date": "2026-06-24",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A040",
+"clinician": "Your practice",
+"date": "2026-06-24",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A001",
+"clinician": "Your practice",
+"date": "2026-06-25",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A003",
+"clinician": "Your practice",
+"date": "2026-06-25",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A016",
+"clinician": "Your practice",
+"date": "2026-06-25",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A027",
+"clinician": "Your practice",
+"date": "2026-06-25",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A028",
+"clinician": "Your practice",
+"date": "2026-06-25",
+"time": null,
+"status": "Late canceled"
+},
+{
+"client": "Test Client A029",
+"clinician": "Your practice",
+"date": "2026-06-25",
+"time": null,
+"status": "No show"
+},
+{
+"client": "Test Client A054",
+"clinician": "Your practice",
+"date": "2026-06-25",
+"time": null,
+"status": "Canceled"
+},
+{
+"client": "Test Client A056",
+"clinician": "Your practice",
+"date": "2026-06-25",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A018",
+"clinician": "Your practice",
+"date": "2026-06-26",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A050",
+"clinician": "Your practice",
+"date": "2026-06-26",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A051",
+"clinician": "Your practice",
+"date": "2026-06-26",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A052",
+"clinician": "Your practice",
+"date": "2026-06-26",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A006",
+"clinician": "Your practice",
+"date": "2026-06-29",
+"time": null,
+"status": "Late canceled"
+},
+{
+"client": "Test Client A020",
+"clinician": "Your practice",
+"date": "2026-06-29",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A048",
+"clinician": "Your practice",
+"date": "2026-06-29",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A057",
+"clinician": "Your practice",
+"date": "2026-06-29",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A013",
+"clinician": "Your practice",
+"date": "2026-06-30",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A042",
+"clinician": "Your practice",
+"date": "2026-06-30",
+"time": null,
+"status": "No show"
+},
+{
+"client": "Test Client A046",
+"clinician": "Your practice",
+"date": "2026-06-30",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A047",
+"clinician": "Your practice",
+"date": "2026-06-30",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A053",
+"clinician": "Your practice",
+"date": "2026-06-30",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A040",
+"clinician": "Your practice",
+"date": "2026-07-01",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A003",
+"clinician": "Your practice",
+"date": "2026-07-02",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A016",
+"clinician": "Your practice",
+"date": "2026-07-02",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A023",
+"clinician": "Your practice",
+"date": "2026-07-02",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A027",
+"clinician": "Your practice",
+"date": "2026-07-02",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A028",
+"clinician": "Your practice",
+"date": "2026-07-02",
+"time": null,
+"status": "Late canceled"
+},
+{
+"client": "Test Client A029",
+"clinician": "Your practice",
+"date": "2026-07-02",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A056",
+"clinician": "Your practice",
+"date": "2026-07-02",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A018",
+"clinician": "Your practice",
+"date": "2026-07-03",
+"time": null,
+"status": "No show"
+},
+{
+"client": "Test Client A051",
+"clinician": "Your practice",
+"date": "2026-07-03",
+"time": null,
+"status": "No show"
+},
+{
+"client": "Test Client A052",
+"clinician": "Your practice",
+"date": "2026-07-03",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A010",
+"clinician": "Your practice",
+"date": "2026-07-06",
+"time": null,
+"status": "Canceled"
+},
+{
+"client": "Test Client A020",
+"clinician": "Your practice",
+"date": "2026-07-06",
+"time": null,
+"status": "No show"
+},
+{
+"client": "Test Client A048",
+"clinician": "Your practice",
+"date": "2026-07-06",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A057",
+"clinician": "Your practice",
+"date": "2026-07-06",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A011",
+"clinician": "Your practice",
+"date": "2026-07-07",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A013",
+"clinician": "Your practice",
+"date": "2026-07-07",
+"time": null,
+"status": "Canceled"
+},
+{
+"client": "Test Client A015",
+"clinician": "Your practice",
+"date": "2026-07-07",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A042",
+"clinician": "Your practice",
+"date": "2026-07-07",
+"time": null,
+"status": "Clinician canceled"
+},
+{
+"client": "Test Client A043",
+"clinician": "Your practice",
+"date": "2026-07-07",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A047",
+"clinician": "Your practice",
+"date": "2026-07-07",
+"time": null,
+"status": "Canceled"
+},
+{
+"client": "Test Client A053",
+"clinician": "Your practice",
+"date": "2026-07-07",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A055",
+"clinician": "Your practice",
+"date": "2026-07-07",
+"time": null,
+"status": "Canceled"
+},
+{
+"client": "Test Client A058",
+"clinician": "Your practice",
+"date": "2026-07-07",
+"time": null,
+"status": "No show"
+},
+{
+"client": "Test Client A033",
+"clinician": "Your practice",
+"date": "2026-07-08",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A040",
+"clinician": "Your practice",
+"date": "2026-07-08",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A001",
+"clinician": "Your practice",
+"date": "2026-07-09",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A003",
+"clinician": "Your practice",
+"date": "2026-07-09",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A016",
+"clinician": "Your practice",
+"date": "2026-07-09",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A027",
+"clinician": "Your practice",
+"date": "2026-07-09",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A028",
+"clinician": "Your practice",
+"date": "2026-07-09",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A029",
+"clinician": "Your practice",
+"date": "2026-07-09",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A054",
+"clinician": "Your practice",
+"date": "2026-07-09",
+"time": null,
+"status": "Late canceled"
+},
+{
+"client": "Test Client A056",
+"clinician": "Your practice",
+"date": "2026-07-09",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A018",
+"clinician": "Your practice",
+"date": "2026-07-10",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A050",
+"clinician": "Your practice",
+"date": "2026-07-10",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A051",
+"clinician": "Your practice",
+"date": "2026-07-10",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A052",
+"clinician": "Your practice",
+"date": "2026-07-10",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A006",
+"clinician": "Your practice",
+"date": "2026-07-13",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A020",
+"clinician": "Your practice",
+"date": "2026-07-13",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A048",
+"clinician": "Your practice",
+"date": "2026-07-13",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A057",
+"clinician": "Your practice",
+"date": "2026-07-13",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A013",
+"clinician": "Your practice",
+"date": "2026-07-14",
+"time": null,
+"status": "Late canceled"
+},
+{
+"client": "Test Client A042",
+"clinician": "Your practice",
+"date": "2026-07-14",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A046",
+"clinician": "Your practice",
+"date": "2026-07-14",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A047",
+"clinician": "Your practice",
+"date": "2026-07-14",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A053",
+"clinician": "Your practice",
+"date": "2026-07-14",
+"time": null,
+"status": "Late canceled"
+},
+{
+"client": "Test Client A058",
+"clinician": "Your practice",
+"date": "2026-07-14",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A040",
+"clinician": "Your practice",
+"date": "2026-07-15",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A060",
+"clinician": "Your practice",
+"date": "2026-07-15",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A003",
+"clinician": "Your practice",
+"date": "2026-07-16",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A016",
+"clinician": "Your practice",
+"date": "2026-07-16",
+"time": null,
+"status": "Canceled"
+},
+{
+"client": "Test Client A023",
+"clinician": "Your practice",
+"date": "2026-07-16",
+"time": null,
+"status": "Late canceled"
+},
+{
+"client": "Test Client A027",
+"clinician": "Your practice",
+"date": "2026-07-16",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A028",
+"clinician": "Your practice",
+"date": "2026-07-16",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A029",
+"clinician": "Your practice",
+"date": "2026-07-16",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A059",
+"clinician": "Your practice",
+"date": "2026-07-16",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A018",
+"clinician": "Your practice",
+"date": "2026-07-17",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A051",
+"clinician": "Your practice",
+"date": "2026-07-17",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A052",
+"clinician": "Your practice",
+"date": "2026-07-17",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A010",
+"clinician": "Your practice",
+"date": "2026-07-20",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A020",
+"clinician": "Your practice",
+"date": "2026-07-20",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A048",
+"clinician": "Your practice",
+"date": "2026-07-20",
+"time": null,
+"status": "Canceled"
+},
+{
+"client": "Test Client A057",
+"clinician": "Your practice",
+"date": "2026-07-20",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A011",
+"clinician": "Your practice",
+"date": "2026-07-21",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A013",
+"clinician": "Your practice",
+"date": "2026-07-21",
+"time": null,
+"status": "Canceled"
+},
+{
+"client": "Test Client A015",
+"clinician": "Your practice",
+"date": "2026-07-21",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A042",
+"clinician": "Your practice",
+"date": "2026-07-21",
+"time": null,
+"status": "Late canceled"
+},
+{
+"client": "Test Client A043",
+"clinician": "Your practice",
+"date": "2026-07-21",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A047",
+"clinician": "Your practice",
+"date": "2026-07-21",
+"time": null,
+"status": "No show"
+},
+{
+"client": "Test Client A053",
+"clinician": "Your practice",
+"date": "2026-07-21",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A055",
+"clinician": "Your practice",
+"date": "2026-07-21",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A058",
+"clinician": "Your practice",
+"date": "2026-07-21",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A061",
+"clinician": "Your practice",
+"date": "2026-07-21",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A063",
+"clinician": "Your practice",
+"date": "2026-07-21",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A033",
+"clinician": "Your practice",
+"date": "2026-07-22",
+"time": null,
+"status": "Late canceled"
+},
+{
+"client": "Test Client A040",
+"clinician": "Your practice",
+"date": "2026-07-22",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A001",
+"clinician": "Your practice",
+"date": "2026-07-23",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A003",
+"clinician": "Your practice",
+"date": "2026-07-23",
+"time": null,
+"status": "Clinician canceled"
+},
+{
+"client": "Test Client A016",
+"clinician": "Your practice",
+"date": "2026-07-23",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A027",
+"clinician": "Your practice",
+"date": "2026-07-23",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A028",
+"clinician": "Your practice",
+"date": "2026-07-23",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A029",
+"clinician": "Your practice",
+"date": "2026-07-23",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A054",
+"clinician": "Your practice",
+"date": "2026-07-23",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A059",
+"clinician": "Your practice",
+"date": "2026-07-23",
+"time": null,
+"status": "No show"
+},
+{
+"client": "Test Client A062",
+"clinician": "Your practice",
+"date": "2026-07-23",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A018",
+"clinician": "Your practice",
+"date": "2026-07-24",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A050",
+"clinician": "Your practice",
+"date": "2026-07-24",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A051",
+"clinician": "Your practice",
+"date": "2026-07-24",
+"time": null,
+"status": "No show"
+},
+{
+"client": "Test Client A052",
+"clinician": "Your practice",
+"date": "2026-07-24",
+"time": null,
+"status": "Late canceled"
+},
+{
+"client": "Test Client A006",
+"clinician": "Your practice",
+"date": "2026-07-27",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A020",
+"clinician": "Your practice",
+"date": "2026-07-27",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A048",
+"clinician": "Your practice",
+"date": "2026-07-27",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A057",
+"clinician": "Your practice",
+"date": "2026-07-27",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A013",
+"clinician": "Your practice",
+"date": "2026-07-28",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A042",
+"clinician": "Your practice",
+"date": "2026-07-28",
+"time": null,
+"status": "Canceled"
+},
+{
+"client": "Test Client A046",
+"clinician": "Your practice",
+"date": "2026-07-28",
+"time": null,
+"status": "Canceled"
+},
+{
+"client": "Test Client A047",
+"clinician": "Your practice",
+"date": "2026-07-28",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A058",
+"clinician": "Your practice",
+"date": "2026-07-28",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A061",
+"clinician": "Your practice",
+"date": "2026-07-28",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A040",
+"clinician": "Your practice",
+"date": "2026-07-29",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A060",
+"clinician": "Your practice",
+"date": "2026-07-29",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A003",
+"clinician": "Your practice",
+"date": "2026-07-30",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A016",
+"clinician": "Your practice",
+"date": "2026-07-30",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A023",
+"clinician": "Your practice",
+"date": "2026-07-30",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A027",
+"clinician": "Your practice",
+"date": "2026-07-30",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A028",
+"clinician": "Your practice",
+"date": "2026-07-30",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A029",
+"clinician": "Your practice",
+"date": "2026-07-30",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A059",
+"clinician": "Your practice",
+"date": "2026-07-30",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A018",
+"clinician": "Your practice",
+"date": "2026-07-31",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A051",
+"clinician": "Your practice",
+"date": "2026-07-31",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A052",
+"clinician": "Your practice",
+"date": "2026-07-31",
+"time": null,
+"status": "No show"
+},
+{
+"client": "Test Client A010",
+"clinician": "Your practice",
+"date": "2026-08-03",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A020",
+"clinician": "Your practice",
+"date": "2026-08-03",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A048",
+"clinician": "Your practice",
+"date": "2026-08-03",
+"time": null,
+"status": "No show"
+},
+{
+"client": "Test Client A057",
+"clinician": "Your practice",
+"date": "2026-08-03",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A064",
+"clinician": "Your practice",
+"date": "2026-08-03",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A011",
+"clinician": "Your practice",
+"date": "2026-08-04",
+"time": null,
+"status": "Late canceled"
+},
+{
+"client": "Test Client A013",
+"clinician": "Your practice",
+"date": "2026-08-04",
+"time": null,
+"status": "Canceled"
+},
+{
+"client": "Test Client A015",
+"clinician": "Your practice",
+"date": "2026-08-04",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A042",
+"clinician": "Your practice",
+"date": "2026-08-04",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A043",
+"clinician": "Your practice",
+"date": "2026-08-04",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A047",
+"clinician": "Your practice",
+"date": "2026-08-04",
+"time": null,
+"status": "Canceled"
+},
+{
+"client": "Test Client A055",
+"clinician": "Your practice",
+"date": "2026-08-04",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A063",
+"clinician": "Your practice",
+"date": "2026-08-04",
+"time": null,
+"status": "Canceled"
+},
+{
+"client": "Test Client A033",
+"clinician": "Your practice",
+"date": "2026-08-05",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A040",
+"clinician": "Your practice",
+"date": "2026-08-05",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A001",
+"clinician": "Your practice",
+"date": "2026-08-06",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A003",
+"clinician": "Your practice",
+"date": "2026-08-06",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A016",
+"clinician": "Your practice",
+"date": "2026-08-06",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A027",
+"clinician": "Your practice",
+"date": "2026-08-06",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A028",
+"clinician": "Your practice",
+"date": "2026-08-06",
+"time": null,
+"status": "Canceled"
+},
+{
+"client": "Test Client A029",
+"clinician": "Your practice",
+"date": "2026-08-06",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A054",
+"clinician": "Your practice",
+"date": "2026-08-06",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A059",
+"clinician": "Your practice",
+"date": "2026-08-06",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A062",
+"clinician": "Your practice",
+"date": "2026-08-06",
+"time": null,
+"status": "Clinician canceled"
+},
+{
+"client": "Test Client A018",
+"clinician": "Your practice",
+"date": "2026-08-07",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A050",
+"clinician": "Your practice",
+"date": "2026-08-07",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A051",
+"clinician": "Your practice",
+"date": "2026-08-07",
+"time": null,
+"status": "Late canceled"
+},
+{
+"client": "Test Client A052",
+"clinician": "Your practice",
+"date": "2026-08-07",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A006",
+"clinician": "Your practice",
+"date": "2026-08-10",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A020",
+"clinician": "Your practice",
+"date": "2026-08-10",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A048",
+"clinician": "Your practice",
+"date": "2026-08-10",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A057",
+"clinician": "Your practice",
+"date": "2026-08-10",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A064",
+"clinician": "Your practice",
+"date": "2026-08-10",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A013",
+"clinician": "Your practice",
+"date": "2026-08-11",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A042",
+"clinician": "Your practice",
+"date": "2026-08-11",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A046",
+"clinician": "Your practice",
+"date": "2026-08-11",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A047",
+"clinician": "Your practice",
+"date": "2026-08-11",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A040",
+"clinician": "Your practice",
+"date": "2026-08-12",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A060",
+"clinician": "Your practice",
+"date": "2026-08-12",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A065",
+"clinician": "Your practice",
+"date": "2026-08-12",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A003",
+"clinician": "Your practice",
+"date": "2026-08-13",
+"time": null,
+"status": "Late canceled"
+},
+{
+"client": "Test Client A016",
+"clinician": "Your practice",
+"date": "2026-08-13",
+"time": null,
+"status": "No show"
+},
+{
+"client": "Test Client A023",
+"clinician": "Your practice",
+"date": "2026-08-13",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A027",
+"clinician": "Your practice",
+"date": "2026-08-13",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A028",
+"clinician": "Your practice",
+"date": "2026-08-13",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A029",
+"clinician": "Your practice",
+"date": "2026-08-13",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A059",
+"clinician": "Your practice",
+"date": "2026-08-13",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A018",
+"clinician": "Your practice",
+"date": "2026-08-14",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A051",
+"clinician": "Your practice",
+"date": "2026-08-14",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A052",
+"clinician": "Your practice",
+"date": "2026-08-14",
+"time": null,
+"status": "No show"
+},
+{
+"client": "Test Client A010",
+"clinician": "Your practice",
+"date": "2026-08-17",
+"time": null,
+"status": "No show"
+},
+{
+"client": "Test Client A020",
+"clinician": "Your practice",
+"date": "2026-08-17",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A048",
+"clinician": "Your practice",
+"date": "2026-08-17",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A057",
+"clinician": "Your practice",
+"date": "2026-08-17",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A064",
+"clinician": "Your practice",
+"date": "2026-08-17",
+"time": null,
+"status": "Canceled"
+},
+{
+"client": "Test Client A011",
+"clinician": "Your practice",
+"date": "2026-08-18",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A013",
+"clinician": "Your practice",
+"date": "2026-08-18",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A015",
+"clinician": "Your practice",
+"date": "2026-08-18",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A042",
+"clinician": "Your practice",
+"date": "2026-08-18",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A043",
+"clinician": "Your practice",
+"date": "2026-08-18",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A047",
+"clinician": "Your practice",
+"date": "2026-08-18",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A055",
+"clinician": "Your practice",
+"date": "2026-08-18",
+"time": null,
+"status": "Clinician canceled"
+},
+{
+"client": "Test Client A063",
+"clinician": "Your practice",
+"date": "2026-08-18",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A067",
+"clinician": "Your practice",
+"date": "2026-08-18",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A033",
+"clinician": "Your practice",
+"date": "2026-08-19",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A040",
+"clinician": "Your practice",
+"date": "2026-08-19",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A065",
+"clinician": "Your practice",
+"date": "2026-08-19",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A001",
+"clinician": "Your practice",
+"date": "2026-08-20",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A003",
+"clinician": "Your practice",
+"date": "2026-08-20",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A016",
+"clinician": "Your practice",
+"date": "2026-08-20",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A027",
+"clinician": "Your practice",
+"date": "2026-08-20",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A028",
+"clinician": "Your practice",
+"date": "2026-08-20",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A029",
+"clinician": "Your practice",
+"date": "2026-08-20",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A054",
+"clinician": "Your practice",
+"date": "2026-08-20",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A059",
+"clinician": "Your practice",
+"date": "2026-08-20",
+"time": null,
+"status": "Canceled"
+},
+{
+"client": "Test Client A062",
+"clinician": "Your practice",
+"date": "2026-08-20",
+"time": null,
+"status": "No show"
+},
+{
+"client": "Test Client A066",
+"clinician": "Your practice",
+"date": "2026-08-20",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A018",
+"clinician": "Your practice",
+"date": "2026-08-21",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A051",
+"clinician": "Your practice",
+"date": "2026-08-21",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A052",
+"clinician": "Your practice",
+"date": "2026-08-21",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A006",
+"clinician": "Your practice",
+"date": "2026-08-24",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A020",
+"clinician": "Your practice",
+"date": "2026-08-24",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A048",
+"clinician": "Your practice",
+"date": "2026-08-24",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A057",
+"clinician": "Your practice",
+"date": "2026-08-24",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A064",
+"clinician": "Your practice",
+"date": "2026-08-24",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A013",
+"clinician": "Your practice",
+"date": "2026-08-25",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A042",
+"clinician": "Your practice",
+"date": "2026-08-25",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A046",
+"clinician": "Your practice",
+"date": "2026-08-25",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A047",
+"clinician": "Your practice",
+"date": "2026-08-25",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A040",
+"clinician": "Your practice",
+"date": "2026-08-26",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A060",
+"clinician": "Your practice",
+"date": "2026-08-26",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A065",
+"clinician": "Your practice",
+"date": "2026-08-26",
+"time": null,
+"status": "Canceled"
+},
+{
+"client": "Test Client A003",
+"clinician": "Your practice",
+"date": "2026-08-27",
+"time": null,
+"status": "Canceled"
+},
+{
+"client": "Test Client A016",
+"clinician": "Your practice",
+"date": "2026-08-27",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A023",
+"clinician": "Your practice",
+"date": "2026-08-27",
+"time": null,
+"status": "Late canceled"
+},
+{
+"client": "Test Client A027",
+"clinician": "Your practice",
+"date": "2026-08-27",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A028",
+"clinician": "Your practice",
+"date": "2026-08-27",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A029",
+"clinician": "Your practice",
+"date": "2026-08-27",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A059",
+"clinician": "Your practice",
+"date": "2026-08-27",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A066",
+"clinician": "Your practice",
+"date": "2026-08-27",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A018",
+"clinician": "Your practice",
+"date": "2026-08-28",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A051",
+"clinician": "Your practice",
+"date": "2026-08-28",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A052",
+"clinician": "Your practice",
+"date": "2026-08-28",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A010",
+"clinician": "Your practice",
+"date": "2026-08-31",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A020",
+"clinician": "Your practice",
+"date": "2026-08-31",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A048",
+"clinician": "Your practice",
+"date": "2026-08-31",
+"time": null,
+"status": "Late canceled"
+},
+{
+"client": "Test Client A057",
+"clinician": "Your practice",
+"date": "2026-08-31",
+"time": null,
+"status": "Clinician canceled"
+},
+{
+"client": "Test Client A064",
+"clinician": "Your practice",
+"date": "2026-08-31",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A013",
+"clinician": "Your practice",
+"date": "2026-09-01",
+"time": null,
+"status": "Canceled"
+},
+{
+"client": "Test Client A015",
+"clinician": "Your practice",
+"date": "2026-09-01",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A042",
+"clinician": "Your practice",
+"date": "2026-09-01",
+"time": null,
+"status": "Canceled"
+},
+{
+"client": "Test Client A043",
+"clinician": "Your practice",
+"date": "2026-09-01",
+"time": null,
+"status": "No show"
+},
+{
+"client": "Test Client A055",
+"clinician": "Your practice",
+"date": "2026-09-01",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A063",
+"clinician": "Your practice",
+"date": "2026-09-01",
+"time": null,
+"status": "Canceled"
+},
+{
+"client": "Test Client A033",
+"clinician": "Your practice",
+"date": "2026-09-02",
+"time": null,
+"status": "No show"
+},
+{
+"client": "Test Client A040",
+"clinician": "Your practice",
+"date": "2026-09-02",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A065",
+"clinician": "Your practice",
+"date": "2026-09-02",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A001",
+"clinician": "Your practice",
+"date": "2026-09-03",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A003",
+"clinician": "Your practice",
+"date": "2026-09-03",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A016",
+"clinician": "Your practice",
+"date": "2026-09-03",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A027",
+"clinician": "Your practice",
+"date": "2026-09-03",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A029",
+"clinician": "Your practice",
+"date": "2026-09-03",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A054",
+"clinician": "Your practice",
+"date": "2026-09-03",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A059",
+"clinician": "Your practice",
+"date": "2026-09-03",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A062",
+"clinician": "Your practice",
+"date": "2026-09-03",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A066",
+"clinician": "Your practice",
+"date": "2026-09-03",
+"time": null,
+"status": "No show"
+},
+{
+"client": "Test Client A069",
+"clinician": "Your practice",
+"date": "2026-09-03",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A070",
+"clinician": "Your practice",
+"date": "2026-09-03",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A018",
+"clinician": "Your practice",
+"date": "2026-09-04",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A051",
+"clinician": "Your practice",
+"date": "2026-09-04",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A052",
+"clinician": "Your practice",
+"date": "2026-09-04",
+"time": null,
+"status": "No show"
+},
+{
+"client": "Test Client A006",
+"clinician": "Your practice",
+"date": "2026-09-07",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A020",
+"clinician": "Your practice",
+"date": "2026-09-07",
+"time": null,
+"status": "Canceled"
+},
+{
+"client": "Test Client A048",
+"clinician": "Your practice",
+"date": "2026-09-07",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A057",
+"clinician": "Your practice",
+"date": "2026-09-07",
+"time": null,
+"status": "Canceled"
+},
+{
+"client": "Test Client A064",
+"clinician": "Your practice",
+"date": "2026-09-07",
+"time": null,
+"status": "Canceled"
+},
+{
+"client": "Test Client A068",
+"clinician": "Your practice",
+"date": "2026-09-07",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A013",
+"clinician": "Your practice",
+"date": "2026-09-08",
+"time": null,
+"status": "No show"
+},
+{
+"client": "Test Client A042",
+"clinician": "Your practice",
+"date": "2026-09-08",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A046",
+"clinician": "Your practice",
+"date": "2026-09-08",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A040",
+"clinician": "Your practice",
+"date": "2026-09-09",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A060",
+"clinician": "Your practice",
+"date": "2026-09-09",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A065",
+"clinician": "Your practice",
+"date": "2026-09-09",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A003",
+"clinician": "Your practice",
+"date": "2026-09-10",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A016",
+"clinician": "Your practice",
+"date": "2026-09-10",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A023",
+"clinician": "Your practice",
+"date": "2026-09-10",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A027",
+"clinician": "Your practice",
+"date": "2026-09-10",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A029",
+"clinician": "Your practice",
+"date": "2026-09-10",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A059",
+"clinician": "Your practice",
+"date": "2026-09-10",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A066",
+"clinician": "Your practice",
+"date": "2026-09-10",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A069",
+"clinician": "Your practice",
+"date": "2026-09-10",
+"time": null,
+"status": "Canceled"
+},
+{
+"client": "Test Client A018",
+"clinician": "Your practice",
+"date": "2026-09-11",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A051",
+"clinician": "Your practice",
+"date": "2026-09-11",
+"time": null,
+"status": "No show"
+},
+{
+"client": "Test Client A052",
+"clinician": "Your practice",
+"date": "2026-09-11",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A010",
+"clinician": "Your practice",
+"date": "2026-09-14",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A020",
+"clinician": "Your practice",
+"date": "2026-09-14",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A048",
+"clinician": "Your practice",
+"date": "2026-09-14",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A057",
+"clinician": "Your practice",
+"date": "2026-09-14",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A064",
+"clinician": "Your practice",
+"date": "2026-09-14",
+"time": null,
+"status": "Late canceled"
+},
+{
+"client": "Test Client A068",
+"clinician": "Your practice",
+"date": "2026-09-14",
+"time": null,
+"status": "Late canceled"
+},
+{
+"client": "Test Client A013",
+"clinician": "Your practice",
+"date": "2026-09-15",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A015",
+"clinician": "Your practice",
+"date": "2026-09-15",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A042",
+"clinician": "Your practice",
+"date": "2026-09-15",
+"time": null,
+"status": "No show"
+},
+{
+"client": "Test Client A043",
+"clinician": "Your practice",
+"date": "2026-09-15",
+"time": null,
+"status": "Late canceled"
+},
+{
+"client": "Test Client A055",
+"clinician": "Your practice",
+"date": "2026-09-15",
+"time": null,
+"status": "No show"
+},
+{
+"client": "Test Client A063",
+"clinician": "Your practice",
+"date": "2026-09-15",
+"time": null,
+"status": "Late canceled"
+},
+{
+"client": "Test Client A033",
+"clinician": "Your practice",
+"date": "2026-09-16",
+"time": null,
+"status": "Canceled"
+},
+{
+"client": "Test Client A040",
+"clinician": "Your practice",
+"date": "2026-09-16",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A065",
+"clinician": "Your practice",
+"date": "2026-09-16",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A001",
+"clinician": "Your practice",
+"date": "2026-09-17",
+"time": null,
+"status": "Canceled"
+},
+{
+"client": "Test Client A003",
+"clinician": "Your practice",
+"date": "2026-09-17",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A016",
+"clinician": "Your practice",
+"date": "2026-09-17",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A027",
+"clinician": "Your practice",
+"date": "2026-09-17",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A029",
+"clinician": "Your practice",
+"date": "2026-09-17",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A054",
+"clinician": "Your practice",
+"date": "2026-09-17",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A059",
+"clinician": "Your practice",
+"date": "2026-09-17",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A062",
+"clinician": "Your practice",
+"date": "2026-09-17",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A066",
+"clinician": "Your practice",
+"date": "2026-09-17",
+"time": null,
+"status": "Clinician canceled"
+},
+{
+"client": "Test Client A069",
+"clinician": "Your practice",
+"date": "2026-09-17",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A070",
+"clinician": "Your practice",
+"date": "2026-09-17",
+"time": null,
+"status": "No show"
+},
+{
+"client": "Test Client A018",
+"clinician": "Your practice",
+"date": "2026-09-18",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A051",
+"clinician": "Your practice",
+"date": "2026-09-18",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A052",
+"clinician": "Your practice",
+"date": "2026-09-18",
+"time": null,
+"status": "Canceled"
+},
+{
+"client": "Test Client A006",
+"clinician": "Your practice",
+"date": "2026-09-21",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A020",
+"clinician": "Your practice",
+"date": "2026-09-21",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A048",
+"clinician": "Your practice",
+"date": "2026-09-21",
+"time": null,
+"status": "No show"
+},
+{
+"client": "Test Client A057",
+"clinician": "Your practice",
+"date": "2026-09-21",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A064",
+"clinician": "Your practice",
+"date": "2026-09-21",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A068",
+"clinician": "Your practice",
+"date": "2026-09-21",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A013",
+"clinician": "Your practice",
+"date": "2026-09-22",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A042",
+"clinician": "Your practice",
+"date": "2026-09-22",
+"time": null,
+"status": "Clinician canceled"
+},
+{
+"client": "Test Client A046",
+"clinician": "Your practice",
+"date": "2026-09-22",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A040",
+"clinician": "Your practice",
+"date": "2026-09-23",
+"time": null,
+"status": "Late canceled"
+},
+{
+"client": "Test Client A060",
+"clinician": "Your practice",
+"date": "2026-09-23",
+"time": null,
+"status": "Late canceled"
+},
+{
+"client": "Test Client A071",
+"clinician": "Your practice",
+"date": "2026-09-23",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A003",
+"clinician": "Your practice",
+"date": "2026-09-24",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A016",
+"clinician": "Your practice",
+"date": "2026-09-24",
+"time": null,
+"status": "Canceled"
+},
+{
+"client": "Test Client A023",
+"clinician": "Your practice",
+"date": "2026-09-24",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A027",
+"clinician": "Your practice",
+"date": "2026-09-24",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A059",
+"clinician": "Your practice",
+"date": "2026-09-24",
+"time": null,
+"status": "Canceled"
+},
+{
+"client": "Test Client A066",
+"clinician": "Your practice",
+"date": "2026-09-24",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A069",
+"clinician": "Your practice",
+"date": "2026-09-24",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A072",
+"clinician": "Your practice",
+"date": "2026-09-24",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A018",
+"clinician": "Your practice",
+"date": "2026-09-25",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A051",
+"clinician": "Your practice",
+"date": "2026-09-25",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A052",
+"clinician": "Your practice",
+"date": "2026-09-25",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A010",
+"clinician": "Your practice",
+"date": "2026-09-28",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A020",
+"clinician": "Your practice",
+"date": "2026-09-28",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A048",
+"clinician": "Your practice",
+"date": "2026-09-28",
+"time": null,
+"status": "Clinician canceled"
+},
+{
+"client": "Test Client A057",
+"clinician": "Your practice",
+"date": "2026-09-28",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A064",
+"clinician": "Your practice",
+"date": "2026-09-28",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A068",
+"clinician": "Your practice",
+"date": "2026-09-28",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A013",
+"clinician": "Your practice",
+"date": "2026-09-29",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A015",
+"clinician": "Your practice",
+"date": "2026-09-29",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A042",
+"clinician": "Your practice",
+"date": "2026-09-29",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A043",
+"clinician": "Your practice",
+"date": "2026-09-29",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A055",
+"clinician": "Your practice",
+"date": "2026-09-29",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A063",
+"clinician": "Your practice",
+"date": "2026-09-29",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A033",
+"clinician": "Your practice",
+"date": "2026-09-30",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A040",
+"clinician": "Your practice",
+"date": "2026-09-30",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A071",
+"clinician": "Your practice",
+"date": "2026-09-30",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A073",
+"clinician": "Your practice",
+"date": "2026-09-30",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A001",
+"clinician": "Your practice",
+"date": "2026-10-01",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A003",
+"clinician": "Your practice",
+"date": "2026-10-01",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A016",
+"clinician": "Your practice",
+"date": "2026-10-01",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A027",
+"clinician": "Your practice",
+"date": "2026-10-01",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A054",
+"clinician": "Your practice",
+"date": "2026-10-01",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A059",
+"clinician": "Your practice",
+"date": "2026-10-01",
+"time": null,
+"status": "Canceled"
+},
+{
+"client": "Test Client A062",
+"clinician": "Your practice",
+"date": "2026-10-01",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A069",
+"clinician": "Your practice",
+"date": "2026-10-01",
+"time": null,
+"status": "Canceled"
+},
+{
+"client": "Test Client A070",
+"clinician": "Your practice",
+"date": "2026-10-01",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A072",
+"clinician": "Your practice",
+"date": "2026-10-01",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A018",
+"clinician": "Your practice",
+"date": "2026-10-02",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A051",
+"clinician": "Your practice",
+"date": "2026-10-02",
+"time": null,
+"status": "No show"
+},
+{
+"client": "Test Client A052",
+"clinician": "Your practice",
+"date": "2026-10-02",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A006",
+"clinician": "Your practice",
+"date": "2026-10-05",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A020",
+"clinician": "Your practice",
+"date": "2026-10-05",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A048",
+"clinician": "Your practice",
+"date": "2026-10-05",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A057",
+"clinician": "Your practice",
+"date": "2026-10-05",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A064",
+"clinician": "Your practice",
+"date": "2026-10-05",
+"time": null,
+"status": "Late canceled"
+},
+{
+"client": "Test Client A068",
+"clinician": "Your practice",
+"date": "2026-10-05",
+"time": null,
+"status": "No show"
+},
+{
+"client": "Test Client A013",
+"clinician": "Your practice",
+"date": "2026-10-06",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A042",
+"clinician": "Your practice",
+"date": "2026-10-06",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A046",
+"clinician": "Your practice",
+"date": "2026-10-06",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A076",
+"clinician": "Your practice",
+"date": "2026-10-06",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A040",
+"clinician": "Your practice",
+"date": "2026-10-07",
+"time": null,
+"status": "Canceled"
+},
+{
+"client": "Test Client A060",
+"clinician": "Your practice",
+"date": "2026-10-07",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A071",
+"clinician": "Your practice",
+"date": "2026-10-07",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A073",
+"clinician": "Your practice",
+"date": "2026-10-07",
+"time": null,
+"status": "Late canceled"
+},
+{
+"client": "Test Client A003",
+"clinician": "Your practice",
+"date": "2026-10-08",
+"time": null,
+"status": "Canceled"
+},
+{
+"client": "Test Client A016",
+"clinician": "Your practice",
+"date": "2026-10-08",
+"time": null,
+"status": "Canceled"
+},
+{
+"client": "Test Client A023",
+"clinician": "Your practice",
+"date": "2026-10-08",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A027",
+"clinician": "Your practice",
+"date": "2026-10-08",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A059",
+"clinician": "Your practice",
+"date": "2026-10-08",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A069",
+"clinician": "Your practice",
+"date": "2026-10-08",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A072",
+"clinician": "Your practice",
+"date": "2026-10-08",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A075",
+"clinician": "Your practice",
+"date": "2026-10-08",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A018",
+"clinician": "Your practice",
+"date": "2026-10-09",
+"time": null,
+"status": "Canceled"
+},
+{
+"client": "Test Client A051",
+"clinician": "Your practice",
+"date": "2026-10-09",
+"time": null,
+"status": "No show"
+},
+{
+"client": "Test Client A052",
+"clinician": "Your practice",
+"date": "2026-10-09",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A010",
+"clinician": "Your practice",
+"date": "2026-10-12",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A020",
+"clinician": "Your practice",
+"date": "2026-10-12",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A048",
+"clinician": "Your practice",
+"date": "2026-10-12",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A057",
+"clinician": "Your practice",
+"date": "2026-10-12",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A064",
+"clinician": "Your practice",
+"date": "2026-10-12",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A068",
+"clinician": "Your practice",
+"date": "2026-10-12",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A074",
+"clinician": "Your practice",
+"date": "2026-10-12",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A078",
+"clinician": "Your practice",
+"date": "2026-10-12",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A013",
+"clinician": "Your practice",
+"date": "2026-10-13",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A015",
+"clinician": "Your practice",
+"date": "2026-10-13",
+"time": null,
+"status": "No show"
+},
+{
+"client": "Test Client A042",
+"clinician": "Your practice",
+"date": "2026-10-13",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A043",
+"clinician": "Your practice",
+"date": "2026-10-13",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A055",
+"clinician": "Your practice",
+"date": "2026-10-13",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A063",
+"clinician": "Your practice",
+"date": "2026-10-13",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A076",
+"clinician": "Your practice",
+"date": "2026-10-13",
+"time": null,
+"status": "No show"
+},
+{
+"client": "Test Client A033",
+"clinician": "Your practice",
+"date": "2026-10-14",
+"time": null,
+"status": "Clinician canceled"
+},
+{
+"client": "Test Client A040",
+"clinician": "Your practice",
+"date": "2026-10-14",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A071",
+"clinician": "Your practice",
+"date": "2026-10-14",
+"time": null,
+"status": "Canceled"
+},
+{
+"client": "Test Client A073",
+"clinician": "Your practice",
+"date": "2026-10-14",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A001",
+"clinician": "Your practice",
+"date": "2026-10-15",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A003",
+"clinician": "Your practice",
+"date": "2026-10-15",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A016",
+"clinician": "Your practice",
+"date": "2026-10-15",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A027",
+"clinician": "Your practice",
+"date": "2026-10-15",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A054",
+"clinician": "Your practice",
+"date": "2026-10-15",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A059",
+"clinician": "Your practice",
+"date": "2026-10-15",
+"time": null,
+"status": "No show"
+},
+{
+"client": "Test Client A062",
+"clinician": "Your practice",
+"date": "2026-10-15",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A069",
+"clinician": "Your practice",
+"date": "2026-10-15",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A070",
+"clinician": "Your practice",
+"date": "2026-10-15",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A072",
+"clinician": "Your practice",
+"date": "2026-10-15",
+"time": null,
+"status": "No show"
+},
+{
+"client": "Test Client A075",
+"clinician": "Your practice",
+"date": "2026-10-15",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A077",
+"clinician": "Your practice",
+"date": "2026-10-15",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A018",
+"clinician": "Your practice",
+"date": "2026-10-16",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A051",
+"clinician": "Your practice",
+"date": "2026-10-16",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A052",
+"clinician": "Your practice",
+"date": "2026-10-16",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A079",
+"clinician": "Your practice",
+"date": "2026-10-16",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A080",
+"clinician": "Your practice",
+"date": "2026-10-16",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A006",
+"clinician": "Your practice",
+"date": "2026-10-19",
+"time": null,
+"status": "Late canceled"
+},
+{
+"client": "Test Client A020",
+"clinician": "Your practice",
+"date": "2026-10-19",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A048",
+"clinician": "Your practice",
+"date": "2026-10-19",
+"time": null,
+"status": "Clinician canceled"
+},
+{
+"client": "Test Client A057",
+"clinician": "Your practice",
+"date": "2026-10-19",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A064",
+"clinician": "Your practice",
+"date": "2026-10-19",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A068",
+"clinician": "Your practice",
+"date": "2026-10-19",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A078",
+"clinician": "Your practice",
+"date": "2026-10-19",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A013",
+"clinician": "Your practice",
+"date": "2026-10-20",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A042",
+"clinician": "Your practice",
+"date": "2026-10-20",
+"time": null,
+"status": "No show"
+},
+{
+"client": "Test Client A046",
+"clinician": "Your practice",
+"date": "2026-10-20",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A076",
+"clinician": "Your practice",
+"date": "2026-10-20",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A040",
+"clinician": "Your practice",
+"date": "2026-10-21",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A060",
+"clinician": "Your practice",
+"date": "2026-10-21",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A071",
+"clinician": "Your practice",
+"date": "2026-10-21",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A073",
+"clinician": "Your practice",
+"date": "2026-10-21",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A003",
+"clinician": "Your practice",
+"date": "2026-10-22",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A023",
+"clinician": "Your practice",
+"date": "2026-10-22",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A027",
+"clinician": "Your practice",
+"date": "2026-10-22",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A059",
+"clinician": "Your practice",
+"date": "2026-10-22",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A072",
+"clinician": "Your practice",
+"date": "2026-10-22",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A075",
+"clinician": "Your practice",
+"date": "2026-10-22",
+"time": null,
+"status": "Late canceled"
+},
+{
+"client": "Test Client A077",
+"clinician": "Your practice",
+"date": "2026-10-22",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A018",
+"clinician": "Your practice",
+"date": "2026-10-23",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A052",
+"clinician": "Your practice",
+"date": "2026-10-23",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A079",
+"clinician": "Your practice",
+"date": "2026-10-23",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A080",
+"clinician": "Your practice",
+"date": "2026-10-23",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A010",
+"clinician": "Your practice",
+"date": "2026-10-26",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A020",
+"clinician": "Your practice",
+"date": "2026-10-26",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A048",
+"clinician": "Your practice",
+"date": "2026-10-26",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A057",
+"clinician": "Your practice",
+"date": "2026-10-26",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A064",
+"clinician": "Your practice",
+"date": "2026-10-26",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A068",
+"clinician": "Your practice",
+"date": "2026-10-26",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A078",
+"clinician": "Your practice",
+"date": "2026-10-26",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A013",
+"clinician": "Your practice",
+"date": "2026-10-27",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A015",
+"clinician": "Your practice",
+"date": "2026-10-27",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A042",
+"clinician": "Your practice",
+"date": "2026-10-27",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A055",
+"clinician": "Your practice",
+"date": "2026-10-27",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A063",
+"clinician": "Your practice",
+"date": "2026-10-27",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A076",
+"clinician": "Your practice",
+"date": "2026-10-27",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A033",
+"clinician": "Your practice",
+"date": "2026-10-28",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A040",
+"clinician": "Your practice",
+"date": "2026-10-28",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A071",
+"clinician": "Your practice",
+"date": "2026-10-28",
+"time": null,
+"status": "Canceled"
+},
+{
+"client": "Test Client A073",
+"clinician": "Your practice",
+"date": "2026-10-28",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A003",
+"clinician": "Your practice",
+"date": "2026-10-29",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A027",
+"clinician": "Your practice",
+"date": "2026-10-29",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A054",
+"clinician": "Your practice",
+"date": "2026-10-29",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A059",
+"clinician": "Your practice",
+"date": "2026-10-29",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A062",
+"clinician": "Your practice",
+"date": "2026-10-29",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A070",
+"clinician": "Your practice",
+"date": "2026-10-29",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A072",
+"clinician": "Your practice",
+"date": "2026-10-29",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A075",
+"clinician": "Your practice",
+"date": "2026-10-29",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A077",
+"clinician": "Your practice",
+"date": "2026-10-29",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A018",
+"clinician": "Your practice",
+"date": "2026-10-30",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A052",
+"clinician": "Your practice",
+"date": "2026-10-30",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A079",
+"clinician": "Your practice",
+"date": "2026-10-30",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A080",
+"clinician": "Your practice",
+"date": "2026-10-30",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A081",
+"clinician": "Your practice",
+"date": "2026-10-30",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A006",
+"clinician": "Your practice",
+"date": "2026-11-02",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A020",
+"clinician": "Your practice",
+"date": "2026-11-02",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A048",
+"clinician": "Your practice",
+"date": "2026-11-02",
+"time": null,
+"status": "Canceled"
+},
+{
+"client": "Test Client A057",
+"clinician": "Your practice",
+"date": "2026-11-02",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A064",
+"clinician": "Your practice",
+"date": "2026-11-02",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A068",
+"clinician": "Your practice",
+"date": "2026-11-02",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A078",
+"clinician": "Your practice",
+"date": "2026-11-02",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A013",
+"clinician": "Your practice",
+"date": "2026-11-03",
+"time": null,
+"status": "Canceled"
+},
+{
+"client": "Test Client A042",
+"clinician": "Your practice",
+"date": "2026-11-03",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A046",
+"clinician": "Your practice",
+"date": "2026-11-03",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A076",
+"clinician": "Your practice",
+"date": "2026-11-03",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A040",
+"clinician": "Your practice",
+"date": "2026-11-04",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A060",
+"clinician": "Your practice",
+"date": "2026-11-04",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A071",
+"clinician": "Your practice",
+"date": "2026-11-04",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A073",
+"clinician": "Your practice",
+"date": "2026-11-04",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A003",
+"clinician": "Your practice",
+"date": "2026-11-05",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A023",
+"clinician": "Your practice",
+"date": "2026-11-05",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A027",
+"clinician": "Your practice",
+"date": "2026-11-05",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A059",
+"clinician": "Your practice",
+"date": "2026-11-05",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A072",
+"clinician": "Your practice",
+"date": "2026-11-05",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A075",
+"clinician": "Your practice",
+"date": "2026-11-05",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A077",
+"clinician": "Your practice",
+"date": "2026-11-05",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A018",
+"clinician": "Your practice",
+"date": "2026-11-06",
+"time": null,
+"status": "Canceled"
+},
+{
+"client": "Test Client A052",
+"clinician": "Your practice",
+"date": "2026-11-06",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A079",
+"clinician": "Your practice",
+"date": "2026-11-06",
+"time": null,
+"status": "No show"
+},
+{
+"client": "Test Client A080",
+"clinician": "Your practice",
+"date": "2026-11-06",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A081",
+"clinician": "Your practice",
+"date": "2026-11-06",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A010",
+"clinician": "Your practice",
+"date": "2026-11-09",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A020",
+"clinician": "Your practice",
+"date": "2026-11-09",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A048",
+"clinician": "Your practice",
+"date": "2026-11-09",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A057",
+"clinician": "Your practice",
+"date": "2026-11-09",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A064",
+"clinician": "Your practice",
+"date": "2026-11-09",
+"time": null,
+"status": "Canceled"
+},
+{
+"client": "Test Client A068",
+"clinician": "Your practice",
+"date": "2026-11-09",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A078",
+"clinician": "Your practice",
+"date": "2026-11-09",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A013",
+"clinician": "Your practice",
+"date": "2026-11-10",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A015",
+"clinician": "Your practice",
+"date": "2026-11-10",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A042",
+"clinician": "Your practice",
+"date": "2026-11-10",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A055",
+"clinician": "Your practice",
+"date": "2026-11-10",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A063",
+"clinician": "Your practice",
+"date": "2026-11-10",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A076",
+"clinician": "Your practice",
+"date": "2026-11-10",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A033",
+"clinician": "Your practice",
+"date": "2026-11-11",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A040",
+"clinician": "Your practice",
+"date": "2026-11-11",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A071",
+"clinician": "Your practice",
+"date": "2026-11-11",
+"time": null,
+"status": "Canceled"
+},
+{
+"client": "Test Client A073",
+"clinician": "Your practice",
+"date": "2026-11-11",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A003",
+"clinician": "Your practice",
+"date": "2026-11-12",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A027",
+"clinician": "Your practice",
+"date": "2026-11-12",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A054",
+"clinician": "Your practice",
+"date": "2026-11-12",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A059",
+"clinician": "Your practice",
+"date": "2026-11-12",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A062",
+"clinician": "Your practice",
+"date": "2026-11-12",
+"time": null,
+"status": "Canceled"
+},
+{
+"client": "Test Client A070",
+"clinician": "Your practice",
+"date": "2026-11-12",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A072",
+"clinician": "Your practice",
+"date": "2026-11-12",
+"time": null,
+"status": "No show"
+},
+{
+"client": "Test Client A075",
+"clinician": "Your practice",
+"date": "2026-11-12",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A077",
+"clinician": "Your practice",
+"date": "2026-11-12",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A018",
+"clinician": "Your practice",
+"date": "2026-11-13",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A052",
+"clinician": "Your practice",
+"date": "2026-11-13",
+"time": null,
+"status": "Late canceled"
+},
+{
+"client": "Test Client A079",
+"clinician": "Your practice",
+"date": "2026-11-13",
+"time": null,
+"status": "Late canceled"
+},
+{
+"client": "Test Client A081",
+"clinician": "Your practice",
+"date": "2026-11-13",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A006",
+"clinician": "Your practice",
+"date": "2026-11-16",
+"time": null,
+"status": "Canceled"
+},
+{
+"client": "Test Client A020",
+"clinician": "Your practice",
+"date": "2026-11-16",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A048",
+"clinician": "Your practice",
+"date": "2026-11-16",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A057",
+"clinician": "Your practice",
+"date": "2026-11-16",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A064",
+"clinician": "Your practice",
+"date": "2026-11-16",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A068",
+"clinician": "Your practice",
+"date": "2026-11-16",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A013",
+"clinician": "Your practice",
+"date": "2026-11-17",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A042",
+"clinician": "Your practice",
+"date": "2026-11-17",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A046",
+"clinician": "Your practice",
+"date": "2026-11-17",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A076",
+"clinician": "Your practice",
+"date": "2026-11-17",
+"time": null,
+"status": "Late canceled"
+},
+{
+"client": "Test Client A040",
+"clinician": "Your practice",
+"date": "2026-11-18",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A060",
+"clinician": "Your practice",
+"date": "2026-11-18",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A071",
+"clinician": "Your practice",
+"date": "2026-11-18",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A073",
+"clinician": "Your practice",
+"date": "2026-11-18",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A082",
+"clinician": "Your practice",
+"date": "2026-11-18",
+"time": null,
+"status": "No show"
+},
+{
+"client": "Test Client A003",
+"clinician": "Your practice",
+"date": "2026-11-19",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A027",
+"clinician": "Your practice",
+"date": "2026-11-19",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A059",
+"clinician": "Your practice",
+"date": "2026-11-19",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A072",
+"clinician": "Your practice",
+"date": "2026-11-19",
+"time": null,
+"status": "Canceled"
+},
+{
+"client": "Test Client A075",
+"clinician": "Your practice",
+"date": "2026-11-19",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A018",
+"clinician": "Your practice",
+"date": "2026-11-20",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A052",
+"clinician": "Your practice",
+"date": "2026-11-20",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A079",
+"clinician": "Your practice",
+"date": "2026-11-20",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A081",
+"clinician": "Your practice",
+"date": "2026-11-20",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A010",
+"clinician": "Your practice",
+"date": "2026-11-23",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A020",
+"clinician": "Your practice",
+"date": "2026-11-23",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A048",
+"clinician": "Your practice",
+"date": "2026-11-23",
+"time": null,
+"status": "Canceled"
+},
+{
+"client": "Test Client A057",
+"clinician": "Your practice",
+"date": "2026-11-23",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A064",
+"clinician": "Your practice",
+"date": "2026-11-23",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A068",
+"clinician": "Your practice",
+"date": "2026-11-23",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A083",
+"clinician": "Your practice",
+"date": "2026-11-23",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A013",
+"clinician": "Your practice",
+"date": "2026-11-24",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A015",
+"clinician": "Your practice",
+"date": "2026-11-24",
+"time": null,
+"status": "Clinician canceled"
+},
+{
+"client": "Test Client A042",
+"clinician": "Your practice",
+"date": "2026-11-24",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A055",
+"clinician": "Your practice",
+"date": "2026-11-24",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A063",
+"clinician": "Your practice",
+"date": "2026-11-24",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A076",
+"clinician": "Your practice",
+"date": "2026-11-24",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A033",
+"clinician": "Your practice",
+"date": "2026-11-25",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A040",
+"clinician": "Your practice",
+"date": "2026-11-25",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A071",
+"clinician": "Your practice",
+"date": "2026-11-25",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A073",
+"clinician": "Your practice",
+"date": "2026-11-25",
+"time": null,
+"status": "Canceled"
+},
+{
+"client": "Test Client A082",
+"clinician": "Your practice",
+"date": "2026-11-25",
+"time": null,
+"status": "Canceled"
+},
+{
+"client": "Test Client A003",
+"clinician": "Your practice",
+"date": "2026-11-26",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A027",
+"clinician": "Your practice",
+"date": "2026-11-26",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A054",
+"clinician": "Your practice",
+"date": "2026-11-26",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A059",
+"clinician": "Your practice",
+"date": "2026-11-26",
+"time": null,
+"status": "Canceled"
+},
+{
+"client": "Test Client A062",
+"clinician": "Your practice",
+"date": "2026-11-26",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A070",
+"clinician": "Your practice",
+"date": "2026-11-26",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A072",
+"clinician": "Your practice",
+"date": "2026-11-26",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A075",
+"clinician": "Your practice",
+"date": "2026-11-26",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A018",
+"clinician": "Your practice",
+"date": "2026-11-27",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A052",
+"clinician": "Your practice",
+"date": "2026-11-27",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A079",
+"clinician": "Your practice",
+"date": "2026-11-27",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A081",
+"clinician": "Your practice",
+"date": "2026-11-27",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A006",
+"clinician": "Your practice",
+"date": "2026-11-30",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A020",
+"clinician": "Your practice",
+"date": "2026-11-30",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A048",
+"clinician": "Your practice",
+"date": "2026-11-30",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A057",
+"clinician": "Your practice",
+"date": "2026-11-30",
+"time": null,
+"status": "Late canceled"
+},
+{
+"client": "Test Client A064",
+"clinician": "Your practice",
+"date": "2026-11-30",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A083",
+"clinician": "Your practice",
+"date": "2026-11-30",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A013",
+"clinician": "Your practice",
+"date": "2026-12-01",
+"time": null,
+"status": "No show"
+},
+{
+"client": "Test Client A046",
+"clinician": "Your practice",
+"date": "2026-12-01",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A076",
+"clinician": "Your practice",
+"date": "2026-12-01",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A040",
+"clinician": "Your practice",
+"date": "2026-12-02",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A060",
+"clinician": "Your practice",
+"date": "2026-12-02",
+"time": null,
+"status": "Late canceled"
+},
+{
+"client": "Test Client A071",
+"clinician": "Your practice",
+"date": "2026-12-02",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A073",
+"clinician": "Your practice",
+"date": "2026-12-02",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A082",
+"clinician": "Your practice",
+"date": "2026-12-02",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A003",
+"clinician": "Your practice",
+"date": "2026-12-03",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A027",
+"clinician": "Your practice",
+"date": "2026-12-03",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A059",
+"clinician": "Your practice",
+"date": "2026-12-03",
+"time": null,
+"status": "Clinician canceled"
+},
+{
+"client": "Test Client A075",
+"clinician": "Your practice",
+"date": "2026-12-03",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A018",
+"clinician": "Your practice",
+"date": "2026-12-04",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A052",
+"clinician": "Your practice",
+"date": "2026-12-04",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A079",
+"clinician": "Your practice",
+"date": "2026-12-04",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A081",
+"clinician": "Your practice",
+"date": "2026-12-04",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A010",
+"clinician": "Your practice",
+"date": "2026-12-07",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A020",
+"clinician": "Your practice",
+"date": "2026-12-07",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A048",
+"clinician": "Your practice",
+"date": "2026-12-07",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A057",
+"clinician": "Your practice",
+"date": "2026-12-07",
+"time": null,
+"status": "Canceled"
+},
+{
+"client": "Test Client A064",
+"clinician": "Your practice",
+"date": "2026-12-07",
+"time": null,
+"status": "No show"
+},
+{
+"client": "Test Client A083",
+"clinician": "Your practice",
+"date": "2026-12-07",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A013",
+"clinician": "Your practice",
+"date": "2026-12-08",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A015",
+"clinician": "Your practice",
+"date": "2026-12-08",
+"time": null,
+"status": "Canceled"
+},
+{
+"client": "Test Client A055",
+"clinician": "Your practice",
+"date": "2026-12-08",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A063",
+"clinician": "Your practice",
+"date": "2026-12-08",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A076",
+"clinician": "Your practice",
+"date": "2026-12-08",
+"time": null,
+"status": "Late canceled"
+},
+{
+"client": "Test Client A033",
+"clinician": "Your practice",
+"date": "2026-12-09",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A040",
+"clinician": "Your practice",
+"date": "2026-12-09",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A071",
+"clinician": "Your practice",
+"date": "2026-12-09",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A073",
+"clinician": "Your practice",
+"date": "2026-12-09",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A082",
+"clinician": "Your practice",
+"date": "2026-12-09",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A003",
+"clinician": "Your practice",
+"date": "2026-12-10",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A027",
+"clinician": "Your practice",
+"date": "2026-12-10",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A054",
+"clinician": "Your practice",
+"date": "2026-12-10",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A059",
+"clinician": "Your practice",
+"date": "2026-12-10",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A062",
+"clinician": "Your practice",
+"date": "2026-12-10",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A070",
+"clinician": "Your practice",
+"date": "2026-12-10",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A075",
+"clinician": "Your practice",
+"date": "2026-12-10",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A018",
+"clinician": "Your practice",
+"date": "2026-12-11",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A052",
+"clinician": "Your practice",
+"date": "2026-12-11",
+"time": null,
+"status": "Show"
+},
+{
+"client": "Test Client A079",
+"clinician": "Your practice",
+"date": "2026-12-11",
+"time": null,
+"status": "Clinician canceled"
+}
+]
