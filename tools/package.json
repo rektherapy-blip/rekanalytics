@@ -15,6 +15,7 @@
     "playwright": "^1.66.0"
   },
   "devDependencies": {
-    "@sparticuz/chromium": "^158.0.1"
+    "@sparticuz/chromium": "^158.0.1",
+    "axe-core": "^4.14.1"
   }
 }

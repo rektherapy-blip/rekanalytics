@@ -11,6 +11,9 @@
 
 ## Key pages
 - [Home](https://www.rekanalytics.com/): services, who we work with, how we work, FAQ, and contact form
+- [Practice Insights](https://www.rekanalytics.com/practice-insights): plain-English dashboards from SimplePractice report exports, processed in the browser (pilot)
+- [Practice Insights demo](https://www.rekanalytics.com/practice-insights/demo): the dashboards with made-up sample data
+- [Privacy](https://www.rekanalytics.com/privacy)
 - [Blog](https://www.rekanalytics.com/blog): client features and practical notes
 - [Nebraska therapist websites](https://www.rekanalytics.com/blog/nebraska-therapist-professional-website)
 - [Sage Therapy & Consulting client feature](https://www.rekanalytics.com/blog/sage-therapy-consulting-expansion)

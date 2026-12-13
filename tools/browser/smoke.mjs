@@ -1,0 +1,14 @@
+import { start } from './server.mjs';
+import chromium from '@sparticuz/chromium';
+import pw from 'playwright';
+const { server, url } = await start();
+const browser = await pw.chromium.launch({ executablePath: await chromium.executablePath(), args: chromium.args, headless: true });
+const page = await browser.newPage({ viewport: { width: 1440, height: 1000 } });
+page.on('console', m => console.log('console', m.type(), m.text()));
+page.on('pageerror', e => console.log('pageerror', e.message));
+page.on('requestfailed', r => console.log('failed', r.url()));
+await page.goto(url + (process.argv[2] || '/practice-insights/demo'));
+await page.waitForTimeout(2500);
+await page.screenshot({ path: 'browser/output/smoke.png', fullPage: true });
+console.log((await page.innerText('body')).slice(0, 1500));
+await browser.close(); server.close();
