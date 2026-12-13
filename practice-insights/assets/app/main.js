@@ -4,7 +4,7 @@
 // Everything lives in the `state` object below and is gone when the tab closes.
 
 import { readFile, buildRecords, FriendlyError, mappingFor } from '../lib/files.js';
-import { REPORTS, CONCEPTS } from '../lib/reports.js';
+import { REPORTS, CONCEPTS, guessReport } from '../lib/reports.js';
 import { computeAll, DEFAULT_SETTINGS } from '../lib/metrics.js';
 import { buildDashboards, TABS, rangeLabel, fmtDate, fmtMoney, fmtNum } from '../lib/insights.js';
 import { renderChart, chartTable } from './charts.js';
@@ -72,7 +72,7 @@ async function addFiles(list) {
 
 function settle(entry) {
   const p = entry.parsed;
-  if (!p.det.type) { entry.status = 'ask'; entry.ask = 'type'; return; }
+  if (!p.det.type) { entry.status = 'ask'; entry.ask = 'type'; entry.guess = guessReport(p.rows, p.det.headerIdx); return; }
   if (p.det.missing.length) { entry.status = 'ask'; entry.ask = 'columns'; return; }
   try {
     const out = buildRecords(p);
@@ -145,13 +145,13 @@ function fileRow(f) {
     const skipped = Object.entries(f.skipped || {});
     return h('div', { class: 'file-row ok' }, h('div', { class: 'fhead' }, h('span', { class: 'fname' }, f.name),
       h('span', { class: 'fstate' }, `${REPORTS[f.type].name} report, ${fmtNum(f.records.length)} rows read`)),
-      skipped.length ? h('div', { class: 'fstate' }, 'Skipped: ' + skipped.map(([r, n]) => `${fmtNum(n)} ${r}`).join(', ') + '.') : null);
+      skipped.length ? h('div', { class: 'fstate' }, 'Skipped: ' + skipped.map(([r, n]) => `${fmtNum(n)} ${n === 1 ? r.replace(/\brows\b/, 'row') : r}`).join(', ') + '.') : null);
   }
   // Ask the clinician which report, or which columns.
   const p = f.parsed;
   const form = h('form', { class: 'map-form' });
   if (f.ask === 'type') {
-    const sel = h('select', { id: `type-${f.id}` }, h('option', { value: '' }, 'Choose a report'), REPORT_ORDER.map(t => h('option', { value: t }, REPORTS[t].name)));
+    const sel = h('select', { id: `type-${f.id}` }, h('option', { value: '' }, 'Choose a report'), REPORT_ORDER.map(t => h('option', { value: t, selected: f.guess === t }, REPORTS[t].name)));
     form.append(h('div', {}, h('label', { for: `type-${f.id}` }, 'Which SimplePractice report is this?'), sel),
       h('button', { class: 'btn sm', type: 'submit' }, 'Next'));
     form.addEventListener('submit', e => {
@@ -161,7 +161,9 @@ function fileRow(f) {
       settle(f); render();
     });
     return h('div', { class: 'file-row ask' }, h('div', { class: 'fhead' }, h('span', { class: 'fname' }, f.name),
-      h('span', { class: 'fstate' }, 'We could not tell which report this is. If it is not from SimplePractice, remove it.')), form,
+      h('span', { class: 'fstate' }, f.guess
+        ? `The column names are new to us, but this looks like the ${REPORTS[f.guess].name} report. Is that right?`
+        : 'This doesn\'t look like one of the SimplePractice reports we read. If it is one, choose which. If not, remove it.')), form,
       h('button', { class: 'btn sm ghost', type: 'button', onclick: () => { state.files = state.files.filter(x => x !== f); render(); } }, 'Remove'));
   }
   const headers = p.det.headers;
@@ -314,7 +316,7 @@ function renderDashboard() {
   }, t.name)));
   const panel = h('section', { id: 'panel', role: 'tabpanel', 'aria-labelledby': 'tab-' + state.tab });
   const title = state.tab === 'overview' ? (state.clinician ? `${state.clinician}: overview` : 'Your practice at a glance') : TABS.find(t => t.id === state.tab).name;
-  panel.append(h('div', { class: 'panel-head' }, h('h2', {}, title), h('span', { class: 'when' }, rangeLabel(m).replace(/^./, c => c.toUpperCase()))));
+  panel.append(h('div', { class: 'panel-head' }, h('h2', {}, title), h('span', { class: 'when' }, state.tab === 'collections' ? 'Balances as of your export' : rangeLabel(m).replace(/^./, c => c.toUpperCase()))));
   if (state.tab === 'overview') {
     panel.append(storyEl(dash.overview.story, true));
     panel.append(h('div', { class: 'cards' }, dash.overview.tiles.map(t => {
@@ -333,7 +335,7 @@ function renderDashboard() {
     h('p', {}, windowNote(m) || ''),
     h('p', {}, 'Dollar figures marked Estimate use the settings above. These are business numbers to help you decide where to look, not financial, legal or clinical advice.'),
     state.timing && state.timing.rows ? h('p', {}, `Read ${fmtNum(state.files.length)} file${state.files.length === 1 ? '' : 's'} (${fmtNum(state.timing.rows)} rows) in ${(state.timing.ms / 1000).toFixed(1)} seconds, on this device.`) : null);
-  const filesBox = MODE === 'app' ? h('details', { class: 'files-box' }, h('summary', { class: 'btn sm ghost' }, `Your files (${state.files.length}) and adding more`), h('div', { class: 'start-grid' }, h('div', {}, dropZone(), fileRows()), h('aside', { class: 'howto' }, h('h2', {}, 'Reports'), reportChecklist()))) : null;
+  const filesBox = MODE === 'app' ? h('details', { class: 'files-box' }, h('summary', { class: 'btn sm ghost' }, `Manage files (${state.files.length})${state.files.some(f => f.status === 'error') ? ', some could not be read' : ''}`), h('div', { class: 'start-grid' }, h('div', {}, dropZone(), fileRows()), h('aside', { class: 'howto' }, h('h2', {}, 'Reports'), reportChecklist()))) : null;
   return h('div', { class: 'dash wrap' }, controls(m), settingsPanel(m), filesBox, tablist, panel, foot);
 }
 
@@ -348,9 +350,9 @@ function buildPrintSummary() {
     h('p', { class: 'ps-sub' }, `${MODE === 'demo' ? 'Sample practice (made-up data). ' : ''}${state.clinician ? state.clinician + '. ' : ''}${rangeLabel(m).replace(/^./, c => c.toUpperCase())}. ${windowNote(m) || ''}`));
   ps.append(h('h2', {}, 'What stands out'), h('ol', {}, dash.overview.story.map(s => h('li', {}, s.text))));
   for (const t of TABS.filter(t => t.id !== 'overview' && dash[t.id])) {
-    const items = dash[t.id].cards.filter(c => !c.empty && c.value);
+    const items = dash[t.id].cards.filter(c => !c.empty && c.value && c.id !== 'clin-table');
     if (!items.length) continue;
-    ps.append(h('h2', {}, t.name), h('div', { class: 'ps-grid' }, items.map(c => h('div', { class: 'ps-item' }, h('span', {}, c.title + (c.estimate ? ' (estimate)' : '')), h('b', {}, c.value)))));
+    ps.append(h('h2', {}, t.name), h('div', { class: 'ps-grid' }, items.map(c => h('div', { class: 'ps-item' }, h('span', {}, c.title + (c.estimate ? ' (estimate)' : '')), h('span', { class: 'ps-v' }, h('b', {}, c.value), c.sub ? h('small', {}, ' ' + c.sub) : null)))));
   }
   ps.append(h('p', { class: 'ps-foot' }, `Settings used: $${m.settings.fee} per session, ${m.settings.target} sessions a week target, $${m.settings.lateFee} late-cancel fee. Made with Practice Insights by REK Analytics on this device; your files were not uploaded. Estimates are approximate. SimplePractice is a trademark of its owner. REK Analytics is not affiliated with SimplePractice.`));
   document.body.appendChild(ps);
@@ -362,7 +364,8 @@ window.addEventListener('beforeprint', buildPrintSummary);
 function render() {
   const scroll = window.scrollY;
   root.replaceChildren();
-  const ready = state.files.some(f => f.status === 'ok' && f.type === 'attendance') || state.files.some(f => f.status === 'ok');
+  // Show the dashboard once at least one report is read and no file is waiting on a question.
+  const ready = state.files.some(f => f.status === 'ok') && !state.files.some(f => f.status === 'ask' || f.status === 'reading');
   if (MODE === 'demo') {
     root.append(ready ? renderDashboard() : h('div', { class: 'loading wrap' }, 'Loading the sample practice…'));
   } else {

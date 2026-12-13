@@ -60,8 +60,8 @@
     "net": 16222.53,
     "monthCount": 2,
     "partialMonth": "2026-12",
-    "trend": 0.21842672086885295,
-    "projection3": 40163.0,
+    "trend": 0.15544978846582053,
+    "projection3": 41513.0,
     "grossPerSession": 126.72519083969466
    },
    "fees": {
@@ -69,18 +69,18 @@
     "avgFee": 144.94623655913978
    },
    "collections": {
-    "clientOwed": 16890,
-    "owingClients": 48,
+    "clientOwed": 6105,
+    "owingClients": 25,
     "unbilled": 1295.0,
     "unbilledClients": 13,
-    "credits": 75.0,
+    "credits": 225.0,
     "insuranceOwed": 708
    },
    "aging": {
-    "past61": 13405.0,
-    "pastDue": 16290.0,
-    "chaseCount": 44,
-    "total": 16890.0
+    "past61": 3210.0,
+    "pastDue": 5505.0,
+    "chaseCount": 19,
+    "total": 6105.0
    }
   },
   "90": {
@@ -133,34 +133,34 @@
     "quietMonthlyValue": 2836.9565217391305
    },
    "income": {
-    "gross": 43363.0,
-    "client": 32105.0,
+    "gross": 44713.0,
+    "client": 33455.0,
     "insurance": 11258.0,
-    "cardFees": 1011.3,
-    "net": 42351.7,
+    "cardFees": 1053.83,
+    "net": 43659.17,
     "monthCount": 4,
     "partialMonth": "2026-12",
-    "trend": 0.21842672086885295,
-    "projection3": 40163.0,
-    "grossPerSession": 134.25077399380805
+    "trend": 0.15544978846582053,
+    "projection3": 41513.0,
+    "grossPerSession": 138.43034055727554
    },
    "fees": {
     "count": 290,
     "avgFee": 144.63793103448276
    },
    "collections": {
-    "clientOwed": 16890,
-    "owingClients": 48,
+    "clientOwed": 6105,
+    "owingClients": 25,
     "unbilled": 1295.0,
     "unbilledClients": 13,
-    "credits": 75.0,
+    "credits": 225.0,
     "insuranceOwed": 708
    },
    "aging": {
-    "past61": 13405.0,
-    "pastDue": 16290.0,
-    "chaseCount": 44,
-    "total": 16890.0
+    "past61": 3210.0,
+    "pastDue": 5505.0,
+    "chaseCount": 19,
+    "total": 6105.0
    }
   },
   "365": {
@@ -222,34 +222,34 @@
     "quietMonthlyValue": 2836.9565217391305
    },
    "income": {
-    "gross": 139501.0,
-    "client": 105225.0,
+    "gross": 150286.0,
+    "client": 116010.0,
     "insurance": 34276.0,
-    "cardFees": 3314.59,
-    "net": 136186.41,
+    "cardFees": 3654.31,
+    "net": 146631.69,
     "monthCount": 13,
     "partialMonth": "2026-12",
-    "trend": 0.21842672086885295,
-    "projection3": 40163.0,
-    "grossPerSession": 133.87811900191937
+    "trend": 0.15544978846582053,
+    "projection3": 41513.0,
+    "grossPerSession": 144.22840690978887
    },
    "fees": {
     "count": 1042,
     "avgFee": 143.78119001919387
    },
    "collections": {
-    "clientOwed": 16890,
-    "owingClients": 48,
+    "clientOwed": 6105,
+    "owingClients": 25,
     "unbilled": 1295.0,
     "unbilledClients": 13,
-    "credits": 75.0,
+    "credits": 225.0,
     "insuranceOwed": 708
    },
    "aging": {
-    "past61": 13405.0,
-    "pastDue": 16290.0,
-    "chaseCount": 44,
-    "total": 16890.0
+    "past61": 3210.0,
+    "pastDue": 5505.0,
+    "chaseCount": 19,
+    "total": 6105.0
    }
   },
   "all": {
@@ -311,34 +311,34 @@
     "quietMonthlyValue": 2836.9565217391305
    },
    "income": {
-    "gross": 139501.0,
-    "client": 105225.0,
+    "gross": 150286.0,
+    "client": 116010.0,
     "insurance": 34276.0,
-    "cardFees": 3314.59,
-    "net": 136186.41,
+    "cardFees": 3654.31,
+    "net": 146631.69,
     "monthCount": 13,
     "partialMonth": "2026-12",
-    "trend": 0.21842672086885295,
-    "projection3": 40163.0,
-    "grossPerSession": 133.87811900191937
+    "trend": 0.15544978846582053,
+    "projection3": 41513.0,
+    "grossPerSession": 144.22840690978887
    },
    "fees": {
     "count": 1042,
     "avgFee": 143.78119001919387
    },
    "collections": {
-    "clientOwed": 16890,
-    "owingClients": 48,
+    "clientOwed": 6105,
+    "owingClients": 25,
     "unbilled": 1295.0,
     "unbilledClients": 13,
-    "credits": 75.0,
+    "credits": 225.0,
     "insuranceOwed": 708
    },
    "aging": {
-    "past61": 13405.0,
-    "pastDue": 16290.0,
-    "chaseCount": 44,
-    "total": 16890.0
+    "past61": 3210.0,
+    "pastDue": 5505.0,
+    "chaseCount": 19,
+    "total": 6105.0
    }
   }
  }

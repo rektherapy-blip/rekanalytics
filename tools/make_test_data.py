@@ -158,6 +158,8 @@ def build_reports(appts, clients, rng, end, group, card_rate=0.0315, collect_lag
             continue
         bal['invoiced'] += copay
         risk = 0.06 if not a['client'].endswith(('7', '3')) else 0.35
+        if (end - d).days > 60:
+            risk *= 0.25  # most old balances get paid or written off eventually
         if rng.random() < risk:
             bal['unpaid_items'].append((d, copay))
         else:

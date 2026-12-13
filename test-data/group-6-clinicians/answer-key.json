@@ -65,8 +65,8 @@
     "net": 79667.1,
     "monthCount": 2,
     "partialMonth": "2026-12",
-    "trend": 0.000348505271142226,
-    "projection3": 195187.0,
+    "trend": -0.045865577733992025,
+    "projection3": 200477.0,
     "grossPerSession": 128.94928684627575
    },
    "fees": {
@@ -74,18 +74,18 @@
     "avgFee": 147.72629310344828
    },
    "collections": {
-    "clientOwed": 76490,
-    "owingClients": 230,
+    "clientOwed": 28055,
+    "owingClients": 136,
     "unbilled": 8615.0,
     "unbilledClients": 86,
     "credits": 75.0,
     "insuranceOwed": 11398
    },
    "aging": {
-    "past61": 61465.0,
-    "pastDue": 73440.0,
-    "chaseCount": 215,
-    "total": 76490.0
+    "past61": 15740.0,
+    "pastDue": 25005.0,
+    "chaseCount": 110,
+    "total": 28055.0
    },
    "byClinician": {
     "Clinician Ash": {
@@ -181,34 +181,34 @@
     "quietMonthlyValue": 8165.999999999998
    },
    "income": {
-    "gross": 214337.0,
-    "client": 145395.0,
+    "gross": 219627.0,
+    "client": 150685.0,
     "insurance": 68942.0,
-    "cardFees": 4579.95,
-    "net": 209757.05,
+    "cardFees": 4746.57,
+    "net": 214880.43,
     "monthCount": 4,
     "partialMonth": "2026-12",
-    "trend": 0.000348505271142226,
-    "projection3": 195187.0,
-    "grossPerSession": 138.7294498381877
+    "trend": -0.045865577733992025,
+    "projection3": 200477.0,
+    "grossPerSession": 142.15339805825244
    },
    "fees": {
     "count": 1361,
     "avgFee": 147.20793534166054
    },
    "collections": {
-    "clientOwed": 76490,
-    "owingClients": 230,
+    "clientOwed": 28055,
+    "owingClients": 136,
     "unbilled": 8615.0,
     "unbilledClients": 86,
     "credits": 75.0,
     "insuranceOwed": 11398
    },
    "aging": {
-    "past61": 61465.0,
-    "pastDue": 73440.0,
-    "chaseCount": 215,
-    "total": 76490.0
+    "past61": 15740.0,
+    "pastDue": 25005.0,
+    "chaseCount": 110,
+    "total": 28055.0
    },
    "byClinician": {
     "Clinician Ash": {
@@ -313,34 +313,34 @@
     "quietMonthlyValue": 8165.999999999998
    },
    "income": {
-    "gross": 755474.0,
-    "client": 534410.0,
+    "gross": 803909.0,
+    "client": 582845.0,
     "insurance": 221064.0,
-    "cardFees": 16833.920000000002,
-    "net": 738640.08,
+    "cardFees": 18359.61,
+    "net": 785549.39,
     "monthCount": 13,
     "partialMonth": "2026-12",
-    "trend": 0.000348505271142226,
-    "projection3": 195187.0,
-    "grossPerSession": 137.86021897810218
+    "trend": -0.045865577733992025,
+    "projection3": 200477.0,
+    "grossPerSession": 146.69872262773723
    },
    "fees": {
     "count": 5480,
     "avgFee": 147.17153284671534
    },
    "collections": {
-    "clientOwed": 76490,
-    "owingClients": 230,
+    "clientOwed": 28055,
+    "owingClients": 136,
     "unbilled": 8615.0,
     "unbilledClients": 86,
     "credits": 75.0,
     "insuranceOwed": 11398
    },
    "aging": {
-    "past61": 61465.0,
-    "pastDue": 73440.0,
-    "chaseCount": 215,
-    "total": 76490.0
+    "past61": 15740.0,
+    "pastDue": 25005.0,
+    "chaseCount": 110,
+    "total": 28055.0
    },
    "byClinician": {
     "Clinician Ash": {
@@ -445,34 +445,34 @@
     "quietMonthlyValue": 8165.999999999998
    },
    "income": {
-    "gross": 755474.0,
-    "client": 534410.0,
+    "gross": 803909.0,
+    "client": 582845.0,
     "insurance": 221064.0,
-    "cardFees": 16833.920000000002,
-    "net": 738640.08,
+    "cardFees": 18359.61,
+    "net": 785549.39,
     "monthCount": 13,
     "partialMonth": "2026-12",
-    "trend": 0.000348505271142226,
-    "projection3": 195187.0,
-    "grossPerSession": 137.86021897810218
+    "trend": -0.045865577733992025,
+    "projection3": 200477.0,
+    "grossPerSession": 146.69872262773723
    },
    "fees": {
     "count": 5480,
     "avgFee": 147.17153284671534
    },
    "collections": {
-    "clientOwed": 76490,
-    "owingClients": 230,
+    "clientOwed": 28055,
+    "owingClients": 136,
     "unbilled": 8615.0,
     "unbilledClients": 86,
     "credits": 75.0,
     "insuranceOwed": 11398
    },
    "aging": {
-    "past61": 61465.0,
-    "pastDue": 73440.0,
-    "chaseCount": 215,
-    "total": 76490.0
+    "past61": 15740.0,
+    "pastDue": 25005.0,
+    "chaseCount": 110,
+    "total": 28055.0
    },
    "byClinician": {
     "Clinician Ash": {
@@ -568,33 +568,33 @@
     "quietMonthlyValue": 1258.5365853658536
    },
    "income": {
-    "gross": 214337.0,
-    "client": 145395.0,
+    "gross": 219627.0,
+    "client": 150685.0,
     "insurance": 68942.0,
-    "cardFees": 4579.95,
-    "net": 209757.05,
+    "cardFees": 4746.57,
+    "net": 214880.43,
     "monthCount": 4,
     "partialMonth": "2026-12",
-    "trend": 0.000348505271142226,
-    "projection3": 195187.0
+    "trend": -0.045865577733992025,
+    "projection3": 200477.0
    },
    "fees": {
     "count": 258,
     "avgFee": 153.74031007751938
    },
    "collections": {
-    "clientOwed": 13845,
-    "owingClients": 46,
+    "clientOwed": 5385,
+    "owingClients": 31,
     "unbilled": 1480.0,
     "unbilledClients": 13,
     "credits": 75.0,
     "insuranceOwed": 1376
    },
    "aging": {
-    "past61": 11340.0,
-    "pastDue": 13300.0,
-    "chaseCount": 45,
-    "total": 13845.0
+    "past61": 2910.0,
+    "pastDue": 4840.0,
+    "chaseCount": 27,
+    "total": 5385.0
    },
    "byClinician": {
     "Clinician Ash": {

@@ -101,3 +101,16 @@ test('only the columns we need are kept: addresses, phones and emails are never 
   for (const k of keys) assert.ok(['client', 'clinician', 'status', 'dateAdded', 'nextAppt', 'lastAppt', 'hasNextColumn'].includes(k), `unexpected field ${k}`);
   assert.ok(!JSON.stringify(out.records).includes('@example.com'));
 });
+
+test('a file with unknown column names is guessed from its values', async () => {
+  const { guessReport } = await import('../../practice-insights/assets/lib/reports.js');
+  const { readFile } = await import('../../practice-insights/assets/lib/files.js');
+  const fs = await import('node:fs');
+  const load = async p => { const b = fs.readFileSync(new URL(p, import.meta.url)); return readFile(p, b.buffer.slice(b.byteOffset, b.byteOffset + b.length)); };
+  const un = await load('../../test-data/unmatched-headers/attendance.csv');
+  if (guessReport(un.rows, un.det.headerIdx) !== 'attendance') throw new Error('unmatched attendance not guessed');
+  for (const f of ['not-simplepractice.csv', 'wrong-report-invoices.csv']) {
+    const r = await load('../../test-data/bad-files/' + f);
+    if (guessReport(r.rows, r.det.headerIdx) !== null) throw new Error(f + ' wrongly guessed');
+  }
+});

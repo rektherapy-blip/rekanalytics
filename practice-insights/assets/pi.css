@@ -160,12 +160,13 @@ body.pi::before { display: none; }
 .chart .track { fill: rgba(15, 30, 46, .08); }
 .chart .target { stroke: var(--ink); stroke-width: 2; stroke-dasharray: 3 3; }
 .legend { display: flex; flex-wrap: wrap; gap: .4rem 1rem; margin-top: .5rem; font: 500 .82rem var(--display); color: var(--muted); }
-.legend span::before { content: ""; display: inline-block; width: 10px; height: 10px; border-radius: 3px; margin-right: .35rem; vertical-align: -1px; background: currentColor; }
-.legend .k-show { color: rgba(11, 110, 100, .55); } .legend .k-noshow { color: #B4532A; } .legend .k-late { color: var(--saffron); }
-.legend .k-canceled { color: rgba(15, 30, 46, .22); } .legend .k-clinician { color: rgba(15, 30, 46, .45); }
-.legend .k-clients { color: rgba(11, 110, 100, .55); } .legend .k-insurance { color: var(--saffron); }
 .legend span { color: var(--muted); }
-.legend span.k-show::before, .legend span.k-noshow::before, .legend span.k-late::before, .legend span.k-canceled::before, .legend span.k-clinician::before { background: currentColor; }
+.legend span::before { content: ""; display: inline-block; width: 10px; height: 10px; border-radius: 3px; margin-right: .35rem; vertical-align: -1px; background: var(--muted); }
+.legend .k-show::before, .legend .k-clients::before { background: rgba(11, 110, 100, .55); }
+.legend .k-noshow::before { background: #B4532A; }
+.legend .k-late::before, .legend .k-insurance::before { background: var(--saffron); }
+.legend .k-canceled::before { background: rgba(15, 30, 46, .22); }
+.legend .k-clinician::before { background: rgba(15, 30, 46, .45); }
 .chart .s-clients { fill: rgba(11, 110, 100, .55); }
 .chart .s-insurance { fill: var(--saffron); }
 
@@ -208,16 +209,19 @@ table.data td:not(:first-child), table.data th:not(:first-child) { text-align: r
 @media print {
   @page { size: letter; margin: 0.55in; }
   body.pi > *:not(#print-summary) { display: none !important; }
-  #print-summary { display: block; font-family: var(--text); color: #000; font-size: 10.5pt; line-height: 1.4; }
-  #print-summary h1 { font-family: var(--display); font-size: 20pt; letter-spacing: -0.02em; }
+  #print-summary { display: block; font-family: var(--text); color: #000; font-size: 9pt; line-height: 1.3; }
+  #print-summary h1 { font-family: var(--display); font-size: 17pt; letter-spacing: -0.02em; }
   #print-summary .ps-sub { color: #333; margin-top: 2pt; }
-  #print-summary h2 { font-family: var(--display); font-size: 12pt; margin-top: 12pt; max-width: none; letter-spacing: 0; border-bottom: 1px solid #999; padding-bottom: 2pt; }
+  #print-summary h2 { font-family: var(--display); font-size: 10.5pt; margin-top: 8pt; max-width: none; letter-spacing: 0; border-bottom: 1px solid #999; padding-bottom: 2pt; }
   #print-summary ol { margin: 6pt 0 0 14pt; list-style: decimal; }
-  #print-summary ol li { margin-top: 3pt; font-family: var(--display); font-size: 11.5pt; }
-  #print-summary .ps-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 4pt 18pt; margin-top: 4pt; }
+  #print-summary ol li { margin-top: 2pt; font-family: var(--display); font-size: 10pt; }
+  #print-summary .ps-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 0 16pt; margin-top: 2pt; }
   #print-summary .ps-item { display: flex; justify-content: space-between; gap: 8pt; border-bottom: 0.5px dotted #bbb; padding: 2pt 0; break-inside: avoid; }
   #print-summary .ps-item b { font-family: var(--display); }
-  #print-summary .ps-foot { margin-top: 14pt; font-size: 8.5pt; color: #444; }
+  #print-summary .ps-v { text-align: right; }
+  #print-summary .ps-v small { display: block; font-size: 7.5pt; color: #444; }
+  body.pi { background: #fff; }
+  #print-summary .ps-foot { margin-top: 10pt; font-size: 8.5pt; color: #444; }
 }
 
 /* Footer and file box overrides on tool pages */
@@ -226,3 +230,16 @@ footer.pi-foot { background: transparent; color: var(--muted); padding: 1.6rem 0
 .files-box > summary { list-style: none; cursor: pointer; }
 .files-box > summary::-webkit-details-marker { display: none; }
 .files-box[open] > .start-grid { margin-top: 1rem; padding: 1.2rem; background: var(--white); border: 1px solid var(--line); border-radius: 14px; }
+.badge-device .long-cap { text-transform: none; }
+@media (max-width: 600px) {
+  .pi-bar { position: static; }
+  .pi-bar-in { flex-wrap: nowrap; gap: .5rem; min-height: 56px; }
+  .pi-bar-actions { gap: .4rem; }
+  .pi-bar .logo { font-size: 1.1rem; }
+  .badge-device { padding: .35rem .6rem; font-size: .8rem; }
+  .badge-device .long-cap { text-transform: capitalize; }
+  .pi-bar .btn.sm { padding: .5rem .7rem; font-size: .85rem; }
+}
+@media (max-width: 380px) { .badge-device > span:not(.sr-only) { display: none; } }
+@media (max-width: 600px) { .hide-sm { display: none !important; } }
+.card.wide .chart { max-width: 680px; }

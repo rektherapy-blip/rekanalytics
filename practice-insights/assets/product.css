@@ -36,6 +36,7 @@
 /* Files stay with you */
 .private { background: var(--ink); color: var(--paper); }
 .private h2, .private h3 { color: var(--paper); }
+.private .eyebrow { color: var(--saffron); }
 .private .lede { color: rgba(245, 246, 243, .8); }
 .private-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: clamp(1.2rem, 3vw, 2.6rem); margin-top: 2.6rem; }
 .private-grid h3 { font-size: 1.25rem; letter-spacing: -0.015em; }

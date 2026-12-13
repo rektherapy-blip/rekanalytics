@@ -5,8 +5,8 @@
 "services": 2470.0,
 "uninvoiced": 0.0,
 "invoiced": 2470.0,
-"clientPaid": 2210.0,
-"clientBalance": 260,
+"clientPaid": 2470.0,
+"clientBalance": -75.0,
 "insuranceBalance": 0
 },
 {
@@ -15,8 +15,8 @@
 "services": 2550.0,
 "uninvoiced": 0.0,
 "invoiced": 2550.0,
-"clientPaid": 2250.0,
-"clientBalance": 300,
+"clientPaid": 2550.0,
+"clientBalance": 0,
 "insuranceBalance": 0
 },
 {
@@ -25,8 +25,8 @@
 "services": 6825.0,
 "uninvoiced": 150.0,
 "invoiced": 6675.0,
-"clientPaid": 4650.0,
-"clientBalance": 2025,
+"clientPaid": 5475.0,
+"clientBalance": 1200,
 "insuranceBalance": 0
 },
 {
@@ -65,8 +65,8 @@
 "services": 3075.0,
 "uninvoiced": 0.0,
 "invoiced": 3075.0,
-"clientPaid": 2325.0,
-"clientBalance": 750,
+"clientPaid": 3075.0,
+"clientBalance": 0,
 "insuranceBalance": 0
 },
 {
@@ -105,8 +105,8 @@
 "services": 2230.0,
 "uninvoiced": 0.0,
 "invoiced": 2230.0,
-"clientPaid": 1970.0,
-"clientBalance": 260,
+"clientPaid": 2230.0,
+"clientBalance": 0,
 "insuranceBalance": 0
 },
 {
@@ -125,8 +125,8 @@
 "services": 1725.0,
 "uninvoiced": 30.0,
 "invoiced": 1695.0,
-"clientPaid": 1125.0,
-"clientBalance": 570,
+"clientPaid": 1440.0,
+"clientBalance": 255,
 "insuranceBalance": 0
 },
 {
@@ -145,8 +145,8 @@
 "services": 3010.0,
 "uninvoiced": 0.0,
 "invoiced": 3010.0,
-"clientPaid": 2880.0,
-"clientBalance": 130,
+"clientPaid": 3010.0,
+"clientBalance": 0,
 "insuranceBalance": 0
 },
 {
@@ -155,8 +155,8 @@
 "services": 4760.0,
 "uninvoiced": 0.0,
 "invoiced": 4760.0,
-"clientPaid": 4165.0,
-"clientBalance": 595,
+"clientPaid": 4500.0,
+"clientBalance": 260,
 "insuranceBalance": 0
 },
 {
@@ -165,8 +165,8 @@
 "services": 90.0,
 "uninvoiced": 0.0,
 "invoiced": 90.0,
-"clientPaid": 30.0,
-"clientBalance": 60,
+"clientPaid": 90.0,
+"clientBalance": 0,
 "insuranceBalance": 0
 },
 {
@@ -175,8 +175,8 @@
 "services": 1680.0,
 "uninvoiced": 30.0,
 "invoiced": 1650.0,
-"clientPaid": 1560.0,
-"clientBalance": 90,
+"clientPaid": 1620.0,
+"clientBalance": 30,
 "insuranceBalance": 118
 },
 {
@@ -185,8 +185,8 @@
 "services": 1350.0,
 "uninvoiced": 0.0,
 "invoiced": 1350.0,
-"clientPaid": 1200.0,
-"clientBalance": 150,
+"clientPaid": 1350.0,
+"clientBalance": 0,
 "insuranceBalance": 0
 },
 {
@@ -195,8 +195,8 @@
 "services": 1845.0,
 "uninvoiced": 0.0,
 "invoiced": 1845.0,
-"clientPaid": 1725.0,
-"clientBalance": 120,
+"clientPaid": 1815.0,
+"clientBalance": 30,
 "insuranceBalance": 0
 },
 {
@@ -215,8 +215,8 @@
 "services": 2900.0,
 "uninvoiced": 0.0,
 "invoiced": 2900.0,
-"clientPaid": 2770.0,
-"clientBalance": 130,
+"clientPaid": 2900.0,
+"clientBalance": 0,
 "insuranceBalance": 0
 },
 {
@@ -225,8 +225,8 @@
 "services": 2850.0,
 "uninvoiced": 0.0,
 "invoiced": 2850.0,
-"clientPaid": 2175.0,
-"clientBalance": 675,
+"clientPaid": 2475.0,
+"clientBalance": 375,
 "insuranceBalance": 0
 },
 {
@@ -245,8 +245,8 @@
 "services": 1170.0,
 "uninvoiced": 0.0,
 "invoiced": 1170.0,
-"clientPaid": 910.0,
-"clientBalance": 260,
+"clientPaid": 1170.0,
+"clientBalance": 0,
 "insuranceBalance": 0
 },
 {
@@ -255,8 +255,8 @@
 "services": 1560.0,
 "uninvoiced": 0.0,
 "invoiced": 1560.0,
-"clientPaid": 1170.0,
-"clientBalance": 390,
+"clientPaid": 1560.0,
+"clientBalance": 0,
 "insuranceBalance": 0
 },
 {
@@ -265,8 +265,8 @@
 "services": 7500.0,
 "uninvoiced": 0.0,
 "invoiced": 7500.0,
-"clientPaid": 4050.0,
-"clientBalance": 3450,
+"clientPaid": 6000.0,
+"clientBalance": 1500,
 "insuranceBalance": 0
 },
 {
@@ -275,8 +275,8 @@
 "services": 1215.0,
 "uninvoiced": 0.0,
 "invoiced": 1215.0,
-"clientPaid": 1110.0,
-"clientBalance": 105,
+"clientPaid": 1215.0,
+"clientBalance": 0,
 "insuranceBalance": 0
 },
 {
@@ -325,8 +325,8 @@
 "services": 2950.0,
 "uninvoiced": 0.0,
 "invoiced": 2950.0,
-"clientPaid": 2125.0,
-"clientBalance": 825,
+"clientPaid": 2800.0,
+"clientBalance": 150,
 "insuranceBalance": 0
 },
 {
@@ -345,8 +345,8 @@
 "services": 1975.0,
 "uninvoiced": 0.0,
 "invoiced": 1975.0,
-"clientPaid": 1800.0,
-"clientBalance": 175,
+"clientPaid": 1975.0,
+"clientBalance": 0,
 "insuranceBalance": 0
 },
 {
@@ -355,8 +355,8 @@
 "services": 640.0,
 "uninvoiced": 0.0,
 "invoiced": 640.0,
-"clientPaid": 465.0,
-"clientBalance": 175,
+"clientPaid": 640.0,
+"clientBalance": 0,
 "insuranceBalance": 0
 },
 {
@@ -395,8 +395,8 @@
 "services": 5005.0,
 "uninvoiced": 0.0,
 "invoiced": 5005.0,
-"clientPaid": 4745.0,
-"clientBalance": 260,
+"clientPaid": 4875.0,
+"clientBalance": 130,
 "insuranceBalance": 0
 },
 {
@@ -405,8 +405,8 @@
 "services": 250.0,
 "uninvoiced": 0.0,
 "invoiced": 250.0,
-"clientPaid": 0.0,
-"clientBalance": 250,
+"clientPaid": 250.0,
+"clientBalance": -75.0,
 "insuranceBalance": 0
 },
 {
@@ -415,8 +415,8 @@
 "services": 4675.0,
 "uninvoiced": 0.0,
 "invoiced": 4675.0,
-"clientPaid": 4050.0,
-"clientBalance": 625,
+"clientPaid": 4525.0,
+"clientBalance": 150,
 "insuranceBalance": 0
 },
 {
@@ -425,8 +425,8 @@
 "services": 540.0,
 "uninvoiced": 0.0,
 "invoiced": 540.0,
-"clientPaid": 330.0,
-"clientBalance": 210,
+"clientPaid": 480.0,
+"clientBalance": 60,
 "insuranceBalance": 118
 },
 {
@@ -465,8 +465,8 @@
 "services": 735.0,
 "uninvoiced": 0.0,
 "invoiced": 735.0,
-"clientPaid": 465.0,
-"clientBalance": 270,
+"clientPaid": 585.0,
+"clientBalance": 150,
 "insuranceBalance": 236
 },
 {
@@ -475,8 +475,8 @@
 "services": 3150.0,
 "uninvoiced": 130.0,
 "invoiced": 3020.0,
-"clientPaid": 2845.0,
-"clientBalance": 175,
+"clientPaid": 3020.0,
+"clientBalance": 0,
 "insuranceBalance": 0
 },
 {
@@ -505,8 +505,8 @@
 "services": 2705.0,
 "uninvoiced": 0.0,
 "invoiced": 2705.0,
-"clientPaid": 2575.0,
-"clientBalance": 130,
+"clientPaid": 2705.0,
+"clientBalance": 0,
 "insuranceBalance": 0
 },
 {
@@ -515,8 +515,8 @@
 "services": 1200.0,
 "uninvoiced": 0.0,
 "invoiced": 1200.0,
-"clientPaid": 1110.0,
-"clientBalance": 90,
+"clientPaid": 1200.0,
+"clientBalance": 0,
 "insuranceBalance": 0
 },
 {
@@ -525,8 +525,8 @@
 "services": 1225.0,
 "uninvoiced": 0.0,
 "invoiced": 1225.0,
-"clientPaid": 975.0,
-"clientBalance": 250,
+"clientPaid": 1150.0,
+"clientBalance": 75,
 "insuranceBalance": 0
 },
 {
@@ -555,8 +555,8 @@
 "services": 475.0,
 "uninvoiced": 0.0,
 "invoiced": 475.0,
-"clientPaid": 325.0,
-"clientBalance": 150,
+"clientPaid": 475.0,
+"clientBalance": 0,
 "insuranceBalance": 0
 },
 {
@@ -565,8 +565,8 @@
 "services": 2720.0,
 "uninvoiced": 0.0,
 "invoiced": 2720.0,
-"clientPaid": 1895.0,
-"clientBalance": 825,
+"clientPaid": 2460.0,
+"clientBalance": 260,
 "insuranceBalance": 0
 },
 {
@@ -585,8 +585,8 @@
 "services": 600.0,
 "uninvoiced": 30.0,
 "invoiced": 570.0,
-"clientPaid": 480.0,
-"clientBalance": 90,
+"clientPaid": 540.0,
+"clientBalance": 30,
 "insuranceBalance": 0
 },
 {
@@ -595,8 +595,8 @@
 "services": 420.0,
 "uninvoiced": 0.0,
 "invoiced": 420.0,
-"clientPaid": 390.0,
-"clientBalance": 30,
+"clientPaid": 420.0,
+"clientBalance": 0,
 "insuranceBalance": 0
 },
 {
@@ -625,8 +625,8 @@
 "services": 315.0,
 "uninvoiced": 30.0,
 "invoiced": 285.0,
-"clientPaid": 195.0,
-"clientBalance": 90,
+"clientPaid": 225.0,
+"clientBalance": 60,
 "insuranceBalance": 0
 },
 {
@@ -645,8 +645,8 @@
 "services": 775.0,
 "uninvoiced": 0.0,
 "invoiced": 775.0,
-"clientPaid": 625.0,
-"clientBalance": 150,
+"clientPaid": 775.0,
+"clientBalance": 0,
 "insuranceBalance": 0
 },
 {
@@ -655,8 +655,8 @@
 "services": 195.0,
 "uninvoiced": 0.0,
 "invoiced": 195.0,
-"clientPaid": 165.0,
-"clientBalance": 30,
+"clientPaid": 195.0,
+"clientBalance": 0,
 "insuranceBalance": 0
 },
 {
@@ -695,8 +695,8 @@
 "services": 285.0,
 "uninvoiced": 0.0,
 "invoiced": 285.0,
-"clientPaid": 255.0,
-"clientBalance": 30,
+"clientPaid": 285.0,
+"clientBalance": 0,
 "insuranceBalance": 0
 },
 {
@@ -725,8 +725,8 @@
 "services": 1290.0,
 "uninvoiced": 130.0,
 "invoiced": 1160.0,
-"clientPaid": 725.0,
-"clientBalance": 435,
+"clientPaid": 900.0,
+"clientBalance": 260,
 "insuranceBalance": 0
 },
 {
@@ -755,8 +755,8 @@
 "services": 1180.0,
 "uninvoiced": 0.0,
 "invoiced": 1180.0,
-"clientPaid": 1005.0,
-"clientBalance": 175,
+"clientPaid": 1180.0,
+"clientBalance": 0,
 "insuranceBalance": 0
 },
 {

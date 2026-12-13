@@ -13,9 +13,18 @@ export function fmtMoney(n, { estimate = false } = {}) {
 export function fmtCents(n) { return (n < 0 ? '-$' : '$') + Math.abs(n).toLocaleString('en-US', { minimumFractionDigits: 2, maximumFractionDigits: 2 }); }
 export function fmtPct(r, digits = 0) { if (r === null || r === undefined || !Number.isFinite(r)) return '–'; const p = r * 100; return (digits ? p.toFixed(digits) : String(Math.round(p))) + '%'; }
 export function fmtNum(n, digits = 0) { if (n === null || n === undefined || !Number.isFinite(n)) return '–'; return n.toLocaleString('en-US', { minimumFractionDigits: digits, maximumFractionDigits: digits }); }
-export function fmtMonth(ym, short = false) { const [y, m] = ym.split('-').map(Number); return new Date(Date.UTC(y, m - 1, 1)).toLocaleString('en-US', { month: short ? 'short' : 'long', year: short ? '2-digit' : 'numeric', timeZone: 'UTC' }); }
+export function fmtMonth(ym, short = false) { const [y, m] = ym.split('-').map(Number); const d = new Date(Date.UTC(y, m - 1, 1)); if (!short) return d.toLocaleString('en-US', { month: 'long', year: 'numeric', timeZone: 'UTC' }); return d.toLocaleString('en-US', { month: 'short', timeZone: 'UTC' }) + " '" + String(y).slice(2); }
 export function fmtDate(iso) { const [y, m, d] = iso.split('-').map(Number); return new Date(Date.UTC(y, m - 1, d)).toLocaleString('en-US', { month: 'short', day: 'numeric', year: 'numeric', timeZone: 'UTC' }); }
 const plural = (n, one, many) => `${fmtNum(n)} ${n === 1 ? one : (many || one + 's')}`;
+
+// The month of the latest appointment, when the file stops well before that month ends.
+function partialMonthOf(m) {
+  const a = m.window && m.window.anchor;
+  if (!a) return null;
+  const [y, mo, d] = a.split('-').map(Number);
+  const dim = new Date(Date.UTC(y, mo, 0)).getUTCDate();
+  return d < dim - 2 ? a.slice(0, 7) : null;
+}
 
 export function rangeLabel(m) {
   const w = m.window;
@@ -77,8 +86,8 @@ function attendanceCards(m) {
       id: 'att-hotspot', title: 'When sessions get missed', value: where, sub: `${fmtPct(share)} of missed sessions`, estimate: true,
       meaning: `${where} account for ${fraction} of your no-shows and late cancels (${fmtNum(missedThere)} of ${fmtNum(a.missed)}), about ${fmtMoney(lostThere, { estimate: true })}. On ${WEEKDAYS[t.day]}s, ${fmtPct(t.rate)} of scheduled sessions were missed, compared with ${fmtPct(a.missedRate)} overall.`,
       how: `We counted no-shows and late cancels by the day of the week of the appointment${useSlot ? ', and by time of day (morning before noon, afternoon noon to 5 PM, evening after 5 PM)' : ''}. Each day's rate is its missed sessions divided by all sessions scheduled that day.${a.hasTimes ? '' : ' Your Attendance report has no appointment times, so we can show days but not times of day.'}`,
-      chart: { type: 'bars', label: 'Share of scheduled sessions missed, by day of the week', format: 'pct',
-        data: a.byWeekday.map((w, i) => ({ label: WEEKDAYS[i].slice(0, 3), long: WEEKDAYS[i], value: w.rate || 0, note: `${fmtNum(w.missed)} of ${fmtNum(w.scheduled)} missed`, highlight: i === t.day })).filter(d => d.note !== '0 of 0 missed') },
+      chart: { type: 'bars', label: 'No-shows and late cancels by day of the week', format: 'num', valueLabel: 'Missed sessions',
+        data: a.byWeekday.map((w, i) => ({ label: WEEKDAYS[i].slice(0, 3), long: WEEKDAYS[i], value: w.missed, scheduled: w.scheduled, note: `${fmtPct(w.rate || 0)} of ${fmtNum(w.scheduled)} scheduled`, highlight: i === t.day })).filter(d => d.scheduled > 0) },
       ideas: [
         `Send reminders for ${where} a day earlier than usual, or add a same-day reminder.`,
         `When you set up recurring times with new clients, offer ${where} only to clients who say it suits them well.`,
@@ -114,7 +123,7 @@ function attendanceCards(m) {
       how: 'We use SimplePractice\'s own definition, so you can compare with its Insights tab: each status divided by all sessions scheduled in the period. "Missed" means no-shows plus late cancels. Each month is counted by the appointment date.',
       chart: { type: 'stacked', label: 'Sessions by month and outcome',
         keys: [['show', 'Showed'], ['noshow', 'No-show'], ['late', 'Late cancel'], ['canceled', 'Canceled'], ['clinician', 'You canceled']],
-        data: a.byMonth.map(r => ({ label: fmtMonth(r.month, true), long: fmtMonth(r.month), values: { show: r.show, noshow: r.noshow, late: r.late, canceled: r.canceled, clinician: r.clinician }, note: `${fmtPct(r.missedRate)} missed` })) },
+        data: a.byMonth.map(r => ({ label: fmtMonth(r.month, true), long: fmtMonth(r.month) + (r.month === partialMonthOf(m) ? ' (so far)' : ''), values: { show: r.show, noshow: r.noshow, late: r.late, canceled: r.canceled, clinician: r.clinician }, note: `${fmtPct(r.missedRate)} missed` })) },
       table: { head: ['Month', 'Showed', 'No-show', 'Late cancel', 'Canceled', 'You canceled', 'Missed rate'],
         rows: a.byMonth.map(r => [fmtMonth(r.month), r.show, r.noshow, r.late, r.canceled, r.clinician, fmtPct(r.missedRate, 1)]) },
       ideas: ['Watch for months that jump. Holidays and school breaks often bring more late cancels, so send extra reminders then.']
@@ -145,7 +154,7 @@ function moneyCards(m) {
         id: 'money-trend', title: 'Income in your last 3 full months', value: fmtMoney(inc.last3), sub: `${up ? 'up' : 'down'} ${fmtPct(Math.abs(inc.trend))} from the 3 months before`,
         meaning: `You collected ${fmtMoney(inc.last3)} in your last 3 full months, ${up ? 'up' : 'down'} ${fmtPct(Math.abs(inc.trend))} from ${fmtMoney(inc.prev3)} in the 3 months before.${!up && m.has.attendance ? ' Check the Attendance and Caseload tabs: missed sessions and open slots are the usual reasons.' : ''}`,
         how: `Gross income (client payments plus insurance payments) from your Income report, by month. ${inc.partialMonth ? `${fmtMonth(inc.partialMonth)} is left out of this comparison because your files stop partway through it.` : ''} Income is counted when money arrives, so insurance payments can land a month or more after the session.`,
-        chart: { type: 'bars', label: 'Income by month', format: 'money', data: months.map(r => ({ label: fmtMonth(r.month, true), long: fmtMonth(r.month), value: r.gross, note: r.month === inc.partialMonth ? 'partial month' : '' , muted: r.month === inc.partialMonth })) },
+        chart: { type: 'bars', label: 'Income by month', format: 'money', valueLabel: 'Income', data: months.map(r => ({ label: fmtMonth(r.month, true), long: fmtMonth(r.month), value: r.gross, note: r.month === inc.partialMonth ? 'partial month' : '' , muted: r.month === inc.partialMonth })) },
         ideas: up ? ['Note what changed in your best months (more new clients, fewer cancels) and keep doing it.'] : ['Compare your session count month by month with the Attendance tab to see whether fewer sessions or lower fees explain the drop.', 'Review your fee. Many practices raise fees once a year for new clients.'],
         story: { weight: Math.abs(inc.last3 - inc.prev3), text: `Your income over the last 3 full months was ${fmtMoney(inc.last3)}, ${up ? 'up' : 'down'} ${fmtPct(Math.abs(inc.trend))} from the 3 months before.` }
       });
@@ -154,7 +163,7 @@ function moneyCards(m) {
         id: 'money-avg', title: 'Income per month', value: fmtMoney(inc.avgMonthly), sub: `average over ${plural(inc.monthCount, 'month')}`,
         meaning: `You collected ${fmtMoney(inc.gross)} over ${plural(inc.monthCount, 'month')}. We need at least 6 full months to show whether income is going up or down.`,
         how: 'Gross income (client payments plus insurance payments) from your Income report, divided by the number of months.',
-        chart: months.length ? { type: 'bars', label: 'Income by month', format: 'money', data: months.map(r => ({ label: fmtMonth(r.month, true), long: fmtMonth(r.month), value: r.gross })) } : null
+        chart: months.length ? { type: 'bars', label: 'Income by month', format: 'money', valueLabel: 'Income', data: months.map(r => ({ label: fmtMonth(r.month, true), long: fmtMonth(r.month), value: r.gross })) } : null
       });
     }
     if (inc.grossPerSession) {
@@ -245,7 +254,7 @@ function collectionsCards(m) {
       id: 'col-aging', title: 'Overdue balances to follow up', value: fmtMoney(g.past60 + g.past61), sub: 'more than 30 days past due',
       meaning: g.pastDue > 0 ? `${fmtMoney(g.pastDue)} is past due: ${fmtMoney(g.past30)} by up to 30 days, ${fmtMoney(g.past60)} by 31 to 60 days and ${fmtMoney(g.past61)} by more than 60 days. Older balances are harder to collect, so follow up on the oldest first.` : 'Nothing is past due.',
       how: 'Your Client invoice aging report groups unpaid client invoices by how long past their due date they are.',
-      chart: { type: 'bars', label: 'Unpaid client invoices by how late they are', format: 'money', data: [
+      chart: { type: 'bars', label: 'Unpaid client invoices by how late they are', format: 'money', valueLabel: 'Amount', data: [
         { label: 'Not due', long: 'Not yet due', value: g.current }, { label: '1–30', long: '1 to 30 days late', value: g.past30 },
         { label: '31–60', long: '31 to 60 days late', value: g.past60 }, { label: '61+', long: 'More than 60 days late', value: g.past61, highlight: true }] },
       list: g.chase.map(x => ({ name: x.client, value: `${fmtCents(x.past61 + x.past60)} over 30 days late` })), listLabel: 'Follow up first',
@@ -281,10 +290,10 @@ function caseloadCards(m) {
   cards.push({
     id: 'case-dropoff', title: 'New clients who don\'t return', estimate: false,
     value: k.dropoffRate === null ? 'Not enough data' : fmtPct(k.dropoffRate),
-    sub: k.dropoffRate === null ? '' : `${fmtNum(k.dropped)} of ${fmtNum(k.dropEligible)} new clients`,
+    sub: k.dropoffRate === null ? '' : `${fmtNum(k.dropped)} of ${fmtNum(k.dropEligible)} new clients who started 4+ weeks ago`,
     meaning: k.dropoffRate === null
       ? `We need at least 5 new clients who started at least 4 weeks ago to measure this. ${k.dropEligible ? `There ${k.dropEligible === 1 ? 'is' : 'are'} ${fmtNum(k.dropEligible)} so far.` : ''} Try a longer date range.`
-      : `${fmtNum(k.dropped)} of ${fmtNum(k.dropEligible)} new clients didn't come back after their first session (${fmtPct(k.dropoffRate)}). This is approximate.`,
+      : `${fmtNum(k.dropped)} of ${fmtNum(k.dropEligible)} new clients who started at least 4 weeks ago didn't come back after their first session (${fmtPct(k.dropoffRate)}). Clients who started more recently aren't counted yet. This is approximate.`,
     how: 'A new client is anyone whose first completed session is at least 4 weeks after your file starts (earlier ones may be long-time clients). We count those whose first session was at least 4 weeks ago and check whether they had a second completed session.',
     ideas: ['Book the second session before the first one ends.', 'Send a short welcome email after the first session with how to reschedule and pay.', 'Make sure intake paperwork is short and easy to finish on a phone.'],
     story: k.dropoffRate !== null && k.dropoffRate >= 0.2 ? { weight: k.dropped * s.fee * 3, text: `${fmtPct(k.dropoffRate)} of new clients didn't return after their first session.` } : null
@@ -315,7 +324,7 @@ function caseloadCards(m) {
       id: 'case-active', title: 'Active clients', value: fmtNum(k.activeClients), sub: 'seen in the last 30 days',
       meaning: `You saw ${plural(k.activeClients, 'client')} in the last 30 days of your file${k.details ? `. SimplePractice lists ${fmtNum(k.details.active)} as Active` : ''}. ${plural(k.newClients, 'new client')} started in ${R}.`,
       how: 'Different clients with at least one completed session in each month. "Seen in the last 30 days" counts the 30 days up to the latest appointment in your file.',
-      chart: { type: 'bars', label: 'Clients seen each month', format: 'num', data: k.activeByMonth.map(r => ({ label: fmtMonth(r.month, true), long: fmtMonth(r.month), value: r.clients })) }
+      chart: { type: 'bars', label: 'Clients seen each month', format: 'num', valueLabel: 'Clients', data: k.activeByMonth.map(r => { const part = r.month === partialMonthOf(m); return { label: fmtMonth(r.month, true), long: fmtMonth(r.month) + (part ? ' (so far)' : ''), value: r.clients, muted: part, note: part ? 'month so far' : undefined }; }) }
     });
   }
   return cards;
@@ -334,7 +343,7 @@ function clinicianCards(m) {
       id: 'clin-missed', title: 'Missed sessions by clinician', value: worst.name, sub: `${fmtPct(worst.missedRate)} missed`, estimate: true,
       meaning: `${worst.name}'s clients missed ${fmtPct(worst.missedRate)} of sessions, compared with ${fmtPct(practice)} for the practice, about ${fmtMoney(worst.lost, { estimate: true })} in ${rangeLabel(m)}. Schedules, reminders and client mix can all play a part.`,
       how: 'No-shows plus late cancels divided by all scheduled sessions, for each clinician.',
-      chart: { type: 'hbars', label: 'Share of sessions missed, by clinician', format: 'pct', data: rows.map(r => ({ label: r.name, value: r.missedRate || 0, highlight: r === worst })) },
+      chart: { type: 'hbars', label: 'Share of sessions missed, by clinician', format: 'pct', valueLabel: 'Missed', data: rows.map(r => ({ label: r.name, value: r.missedRate || 0, highlight: r === worst })) },
       ideas: ['Compare reminder settings and cancellation-policy wording across clinicians.', 'Look at which appointment times each clinician offers. Late afternoons and Mondays are often harder to keep.'],
       story: { weight: worst.lost, text: `${worst.name}'s clients miss ${fmtPct(worst.missedRate)} of sessions, against ${fmtPct(practice)} for the practice.` }
     });
@@ -346,7 +355,7 @@ function clinicianCards(m) {
     how: 'Each column uses the same definitions as the other tabs, for one clinician at a time. Drop-off needs at least 5 new clients per clinician.',
     table: { head: ['Clinician', 'Sessions a week', 'Fill', 'Missed', 'Lost (estimate)', 'Active clients', 'New client drop-off'].concat(rows.some(r => r.clientOwed !== null) ? ['Clients owe'] : []),
       rows: rows.map(r => [r.name, fmtNum(r.showsPerWeek, 1), fmtPct(r.fillRate), fmtPct(r.missedRate), fmtMoney(r.lost, { estimate: true }), fmtNum(r.activeClients), r.dropoffRate === null ? 'Not enough data' : fmtPct(r.dropoffRate)].concat(rows.some(x => x.clientOwed !== null) ? [r.clientOwed === null ? '–' : fmtMoney(r.clientOwed)] : [])) },
-    chart: { type: 'hbars', label: 'Completed sessions a week, by clinician', format: 'num1', data: rows.map(r => ({ label: r.name, value: r.showsPerWeek })) },
+    chart: { type: 'hbars', label: 'Completed sessions a week, by clinician', format: 'num1', valueLabel: 'Sessions a week', data: rows.map(r => ({ label: r.name, value: r.showsPerWeek })) },
     ideas: ['Share what works between clinicians: the one with the lowest missed rate may have a reminder or policy habit worth copying.']
   });
   const low = rows.filter(r => r.fillRate !== null && r.fillRate < 0.75);

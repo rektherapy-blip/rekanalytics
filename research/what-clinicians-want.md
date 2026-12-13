@@ -21,7 +21,7 @@ Market research for **Practice Insights** (REK Analytics). Checked: 12-13 Dec 20
 
 ## 2. Needs, in the clinician's own words
 
-Frequency is counted across the sources I could read: **High** = 6 or more independent sources, **Medium** = 3-5, **Low** = 1-2.
+Frequency is counted across the sources we could read: **High** = 6 or more independent sources, **Medium** = 3-5, **Low** = 1-2.
 
 ### N1. "What am I actually taking home per session, after fees, write-offs and insurance?"
 - **Evidence**
@@ -134,8 +134,8 @@ Frequency is counted across the sources I could read: **High** = 6 or more indep
 | 9 | N9 Where do clients come from? | 3 | 2 | 6 | Partly: Referral income report (lifetime revenue by source) | **Yes.** Referral income report |
 
 Two notes on plans:
-- **Conflicting third-party claim.** Choosing Therapy states "Starter does not include the analytics dashboard or reports" ([review](https://www.choosingtherapy.com/simplepractice-review/)). SimplePractice's own comparison says Starter includes reports, except three, and the Income snapshot. I trust the official page, but this should be checked in a Starter trial.
-- **Plan level of Attendance and Appointment status reports.** Their help articles don't state a plan requirement. I assume they are on all plans because they are not in the excluded list **[inferred]**.
+- **Conflicting third-party claim.** Choosing Therapy states "Starter does not include the analytics dashboard or reports" ([review](https://www.choosingtherapy.com/simplepractice-review/)). SimplePractice's own comparison says Starter includes reports, except three, and the Income snapshot. We trust the official page, but this should be checked in a Starter trial.
+- **Plan level of Attendance and Appointment status reports.** Their help articles don't state a plan requirement. We assume they are on all plans because they are not in the excluded list **[inferred]**.
 
 ---
 
@@ -144,7 +144,7 @@ Two notes on plans:
 | Product | Type | Reporting / analytics | Price | Source |
 |---|---|---|---|---|
 | **SimplePractice** | EHR | Reports exportable to CSV/XLSX. Analytics dashboard snapshots: Income only on Starter, all on Essential. Practice pulse + Insights (caseload, sessions, finance, attendance, notes, clinician snapshot, goals, weekly highlights) on **Plus only** | Starter $49, Essential $79, Plus $99/mo. Groups: $99 + $74 per extra clinician; custom for 6+. $0.39/claim | [pricing](https://simplepractice.com/pricing/), [group](https://www.simplepractice.com/pricing/group-pricing/), [plans](https://support.simplepractice.com/hc/en-us/articles/360034957931-Which-subscription-plan-is-right-for-me), [claims fee](https://www.choosingtherapy.com/simplepractice-review/) |
-| **TherapyNotes** | EHR | Revenue and write-off reports with filters (long-standing). A third party says a new Insights scheduling dashboard (attendance, churn, retention) is "rolling out"; I could not confirm this on TherapyNotes' own blog | Solo $69, Group $79/mo (third-party listing; plan data from Jun 2026) | [blog](https://blog.therapynotes.com/revenue-report-updates-scheduling-improvements-and-more), [PricingSaaS](https://pricingsaas.com/companies/therapynotes), [Cortexa comparison](https://www.usecortexa.com/blog/best-analytics-dashboards-therapy-practices) |
+| **TherapyNotes** | EHR | Revenue and write-off reports with filters (long-standing). A third party says a new Insights scheduling dashboard (attendance, churn, retention) is "rolling out"; we could not confirm this on TherapyNotes' own blog | Solo $69, Group $79/mo (third-party listing; plan data from Jun 2026) | [blog](https://blog.therapynotes.com/revenue-report-updates-scheduling-improvements-and-more), [PricingSaaS](https://pricingsaas.com/companies/therapynotes), [Cortexa comparison](https://www.usecortexa.com/blog/best-analytics-dashboards-therapy-practices) |
 | **Jane** | EHR | Client, appointment, billing & sales reports, custom filters, export, Google Analytics integration. Retention tools on Thrive | Balance $59 (20 appts/mo), Practice $79, Thrive $99/mo + practitioner licenses | [Jane pricing](https://jane.app/pricing) |
 | **TherapyAppointment** | EHR | Income reports (monthly/quarterly/yearly), operational reports by location/provider, client tracking (lapsed clients, treatment length), dashboards | Solo $10/$39/$59 by session volume; Group $59 + $39 per clinician | [features](https://www.therapyappointment.com/features/data-and-reports), [calculator](https://www.therapyappointment.com/pricing-calculator) |
 | **Healthie** | EHR | "Advanced reporting" on Plus; custom reporting on Enterprise. AR aging report exists | Core $19.99, Essentials $49.99, Plus $129.99, Group $149.99+/mo | [Choosing Therapy (Sep 2026 prices)](https://choosingtherapy.com/healthie-pricing), [AR aging](https://help.gethealthie.com/article/1288-ar-aging-report) |

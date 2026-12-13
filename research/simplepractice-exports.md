@@ -7,7 +7,7 @@ Researched 2026-12-13 from public pages only (SimplePractice Help Center, simple
 - **likely**: described in documentation or third-party guides but not shown verbatim, or inferred from closely related documentation.
 - **guess**: no public evidence. Based on typical behaviour and the UI conventions SimplePractice uses elsewhere.
 
-**Important caveat for the parser.** All column names below come from help-article text describing the on-screen report. The help-center screenshots exist (for example, the Attendance image has alt text `general.simplepractice.attendance.png`), but the image files could not be retrieved. I found no public sample CSV/XLSX. Header strings may differ slightly in the file (case, "Clinician" vs "Clinician Name", extra ID columns, section prefixes). The parser must match headers loosely, as set out in "Header aliases" below.
+**Important caveat for the parser.** All column names below come from help-article text describing the on-screen report. The help-center screenshots exist (for example, the Attendance image has alt text `general.simplepractice.attendance.png`), but the image files could not be retrieved. We found no public sample CSV/XLSX. Header strings may differ slightly in the file (case, "Clinician" vs "Clinician Name", extra ID columns, section prefixes). The parser must match headers loosely, as set out in "Header aliases" below.
 
 ## Key sources
 

@@ -133,7 +133,7 @@ export function renderChart(c) {
 export function chartTable(c) {
   if (c.type === 'meter' || c.type === 'split') return null;
   const t = document.createElement('table'); t.className = 'data';
-  const head = c.type === 'stacked' ? ['Month', ...c.keys.map(k => k[1])] : ['', c.format === 'pct' ? 'Rate' : 'Value'];
+  const head = c.type === 'stacked' ? ['Month', ...c.keys.map(k => k[1])] : ['', c.valueLabel || (c.format === 'pct' ? 'Rate' : 'Value')];
   const tr = t.createTHead().insertRow();
   head.forEach(h => { const th = document.createElement('th'); th.scope = 'col'; th.textContent = h; tr.appendChild(th); });
   const body = t.createTBody();

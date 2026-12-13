@@ -257,3 +257,18 @@ export function extractRecords(rows, det) {
   }
   return { records, skipped, rowsRead };
 }
+
+// When no column names match, look at the values: a column of appointment statuses
+// next to a column of dates is almost certainly an Attendance report.
+// Returns 'attendance' or null. The clinician still confirms the guess.
+export function guessReport(rows, headerIdx) {
+  const width = Math.max(...rows.slice(headerIdx, headerIdx + 20).map(r => (r || []).length));
+  let statusCol = false, dateCol = false;
+  for (let c = 0; c < width; c++) {
+    const vals = sampleValues(rows, headerIdx, c);
+    if (vals.length < 3) continue;
+    if (shareParsing(vals, parseStatus) >= 0.6) statusCol = true;
+    else if (shareParsing(vals, v => parseDateTime(v)) >= 0.6) dateCol = true;
+  }
+  return statusCol && dateCol ? 'attendance' : null;
+}
