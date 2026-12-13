@@ -4,6 +4,7 @@
   "description": "Developer tooling for Practice Insights: tests, test data and screenshots. Never deployed.",
   "type": "module",
   "scripts": {
+    "pretest": "python3 make_test_data.py && python3 answer_keys.py",
     "test": "node --test unit/*.test.mjs",
     "test:browser": "node browser/run.mjs"
   },
