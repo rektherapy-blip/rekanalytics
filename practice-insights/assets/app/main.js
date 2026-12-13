@@ -12,8 +12,8 @@ import { renderChart, chartTable } from './charts.js';
 const MODE = document.body.dataset.mode; // 'demo' or 'app'
 const root = document.getElementById('pi-root');
 const RANGE_OPTS = [['30', '30 days'], ['90', '90 days'], ['365', '12 months'], ['all', 'All']];
-const REPORT_ORDER = ['attendance', 'outstandingBalances', 'income', 'clientAging', 'clientDetails', 'appointmentStatus'];
-const NEED = { attendance: 'Needed', outstandingBalances: 'Recommended', income: 'Recommended', clientAging: 'Optional', clientDetails: 'Optional', appointmentStatus: 'Optional' };
+const REPORT_ORDER = ['attendance', 'outstandingBalances', 'income', 'clientAging', 'clientDetails', 'appointmentStatus', 'clientDemographics'];
+const NEED = { attendance: 'Needed', outstandingBalances: 'Recommended', income: 'Recommended', clientAging: 'Optional', clientDetails: 'Optional', appointmentStatus: 'Optional', clientDemographics: 'Optional' };
 
 const fresh = () => ({ files: [], range: '90', clinician: null, settings: { ...DEFAULT_SETTINGS }, showNames: false, tab: 'overview', settingsOpen: false, timing: null });
 let state = fresh();
@@ -252,7 +252,7 @@ function goTo(tab, cardId) {
 function storyEl(items, onOverview) {
   return h('section', { class: 'story', 'aria-label': 'Top findings' }, h('h3', {}, 'What stands out'),
     items.length ? h('ol', {}, items.map(s => h('li', {}, h('button', { type: 'button', onclick: () => goTo(s.tab || state.tab, s.card) }, s.text))))
-      : h('p', { class: 'none' }, 'Nothing stands out here. Add more reports or choose a longer date range.'));
+      : h('p', { class: 'none' }, state.tab === 'people' ? 'This tab describes who you see, as counts, so it doesn\'t pick out findings. Use it for grant and annual reports, or to see who you\'re reaching.' : 'Nothing stands out here. Add more reports or choose a longer date range.'));
 }
 
 function controls(m) {
@@ -352,6 +352,14 @@ function buildPrintSummary() {
   for (const t of TABS.filter(t => t.id !== 'overview' && dash[t.id])) {
     const items = dash[t.id].cards.filter(c => !c.empty && c.value && c.id !== 'clin-table');
     if (!items.length) continue;
+    if (t.id === 'people') {
+      // Shared summaries show groups under 5 clients as "fewer than 5", never the exact count.
+      ps.append(h('h2', {}, t.name), h('p', { class: 'ps-note' }, 'Counts of clients served, never individual clients. Groups under 5 show as "fewer than 5", and when only one group is that small, one more is "not shown".'),
+        h('div', { class: 'ps-grid ps-people' }, items.map(c => h('div', { class: 'ps-item' }, h('span', {}, c.title),
+          c.pdf ? h('span', { class: 'ps-v' }, c.id === 'people-served' ? h('b', {}, c.value + ' ') : null, h('small', {}, c.pdf.map(r => `${r.label}: ${r.text}`).join(' · ')))
+            : h('span', { class: 'ps-v' }, h('b', {}, c.value), c.sub ? h('small', {}, ' ' + c.sub) : null)))));
+      continue;
+    }
     ps.append(h('h2', {}, t.name), h('div', { class: 'ps-grid' }, items.map(c => h('div', { class: 'ps-item' }, h('span', {}, c.title + (c.estimate ? ' (estimate)' : '')), h('span', { class: 'ps-v' }, h('b', {}, c.value), c.sub ? h('small', {}, ' ' + c.sub) : null)))));
   }
   ps.append(h('p', { class: 'ps-foot' }, `Settings used: $${m.settings.fee} per session, ${m.settings.target} sessions a week target, $${m.settings.lateFee} late-cancel fee. Made with Practice Insights by REK Analytics on this device; your files were not uploaded. Estimates are approximate. SimplePractice is a trademark of its owner. REK Analytics is not affiliated with SimplePractice.`));

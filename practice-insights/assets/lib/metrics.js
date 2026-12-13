@@ -68,6 +68,90 @@ function caseloadFlow(att, dataStart, anchor, effStart) {
   };
 }
 
+// How many sessions clients had before they stopped coming. Uses the whole file, whatever the date filter.
+// A client counts once we can see both ends: their first completed session is at least 4 weeks after
+// the file starts (so we see the start), and they have had no appointment of any kind for 60 days
+// before the end of the file (so they seem to have stopped). Clients still coming are left out.
+function stoppedClients(att, dataStart, anchor, details) {
+  const by = new Map();
+  for (const a of att) {
+    if (!by.has(a.client)) by.set(a.client, { shows: [], lastAny: 0 });
+    const r = by.get(a.client), d = isoToDays(a.date);
+    if (d > r.lastAny) r.lastAny = d;
+    if (a.status === 'show') r.shows.push(d);
+  }
+  const ds = isoToDays(dataStart), an = isoToDays(anchor);
+  const list = [];
+  for (const [client, r] of by) {
+    if (!r.shows.length) continue;
+    r.shows.sort((x, y) => x - y);
+    const first = r.shows[0], last = r.shows[r.shows.length - 1];
+    if (first < ds + 28 || r.lastAny > an - 60) continue;
+    const d = details && details.get(client);
+    if (d && d.hasNextColumn && d.nextAppt) continue;
+    list.push({ sessions: r.shows.length, weeks: (last - first) / 7 });
+  }
+  const n = list.length;
+  const counts = list.map(x => x.sessions).sort((a, b) => a - b);
+  const median = n ? (n % 2 ? counts[(n - 1) / 2] : (counts[n / 2 - 1] + counts[n / 2]) / 2) : null;
+  const buckets = [[1, 1, '1'], [2, 3, '2 to 3'], [4, 7, '4 to 7'], [8, 15, '8 to 15'], [16, Infinity, '16 or more']]
+    .map(([lo, hi, label]) => ({ label, count: counts.filter(c => c >= lo && c <= hi).length }));
+  const early = counts.filter(c => c <= 3).length;
+  return {
+    count: n, enough: n >= 5,
+    avgSessions: n ? sum(list, x => x.sessions) / n : null, median,
+    avgWeeks: n ? sum(list, x => x.weeks) / n : null,
+    early, earlyShare: div(early, n), buckets
+  };
+}
+
+export const AGE_BANDS = [
+  { lo: 0, hi: 12, label: 'Under 13' }, { lo: 13, hi: 17, label: '13 to 17' }, { lo: 18, hi: 25, label: '18 to 25' },
+  { lo: 26, hi: 34, label: '26 to 34' }, { lo: 35, hi: 44, label: '35 to 44' }, { lo: 45, hi: 54, label: '45 to 54' },
+  { lo: 55, hi: 64, label: '55 to 64' }, { lo: 65, hi: 120, label: '65 or older' }
+];
+export const MIN_GROUP = 5;
+
+function groupCount(rows, keyOf) {
+  const m = new Map();
+  for (const r of rows) { const k = keyOf(r) || 'Not recorded'; m.set(k, (m.get(k) || 0) + 1); }
+  return m;
+}
+
+// Practice-level counts for one breakdown. Every group keeps its real count for the screen, and
+// groups under 5 clients are marked `small` (too few to read a trend from). For the PDF summary,
+// which gets shared, `pdfHidden` marks the groups shown as "fewer than 5": every small group, plus
+// one more when only one would be hidden, so it can't be worked out by subtracting from the total.
+// `order` fixes the row order (age bands); otherwise largest first. With `maxRows`, the smallest
+// groups past that many are folded into one `otherLabel` row.
+function groupRows(counts, order = null, otherLabel = null, maxRows = 8) {
+  const total = [...counts.values()].reduce((a, b) => a + b, 0);
+  let rows = [...counts.entries()].map(([label, n]) => ({ label, n }));
+  const byCount = (a, b) => (a.label === 'Not recorded') - (b.label === 'Not recorded') || !!a.other - !!b.other || b.n - a.n || a.label.localeCompare(b.label);
+  if (otherLabel) {
+    rows.sort(byCount);
+    const keep = rows.filter(r => r.label !== 'Not recorded').slice(0, maxRows);
+    const rest = rows.filter(r => r.label !== 'Not recorded' && !keep.includes(r));
+    rows = keep.concat(rows.filter(r => r.label === 'Not recorded'));
+    if (rest.length) rows.push({ label: otherLabel, n: rest.reduce((a, r) => a + r.n, 0), other: true });
+  }
+  if (order) rows.sort((a, b) => { const ia = order.indexOf(a.label), ib = order.indexOf(b.label); return (ia < 0 ? 99 : ia) - (ib < 0 ? 99 : ib); });
+  else rows.sort(byCount);
+  for (const r of rows) r.pdfHidden = r.n < MIN_GROUP;
+  if (rows.filter(r => r.pdfHidden).length === 1 && rows.length > 1) {
+    const next = rows.filter(r => !r.pdfHidden).sort((a, b) => a.n - b.n || a.label.localeCompare(b.label))[0];
+    if (next) next.pdfHidden = true;
+  }
+  return { total, rows: rows.map(r => ({ label: r.label, count: r.n, share: total ? r.n / total : null, small: r.n < MIN_GROUP, pdfHidden: r.pdfHidden })) };
+}
+
+function quarterPartial(q, start, end) {
+  const y = Number(q.slice(0, 4)), n = Number(q.slice(-1));
+  const qs = `${y}-${String((n - 1) * 3 + 1).padStart(2, '0')}-01`;
+  const qe = daysToISO(isoToDays(`${n === 4 ? y + 1 : y}-${String(n === 4 ? 1 : n * 3 + 1).padStart(2, '0')}-01`) - 1);
+  return start > qs || end < qe;
+}
+
 function activeClients(att, anchor, days = 30) {
   const an = isoToDays(anchor);
   const set = new Set();
@@ -82,7 +166,7 @@ export function computeAll(data, opts = {}) {
   const F = Math.max(0, Number(s.fee) || 0), L = Math.max(0, Number(s.lateFee) || 0), T = Math.max(0, Number(s.target) || 0);
   const netMissedFee = Math.max(F - L, 0);
   const out = { settings: { fee: F, lateFee: L, target: T }, range: rangeKey, clinician, has: {} };
-  for (const k of ['attendance', 'appointmentStatus', 'outstandingBalances', 'clientAging', 'income', 'clientDetails']) out.has[k] = !!(data[k] && data[k].length);
+  for (const k of ['attendance', 'appointmentStatus', 'outstandingBalances', 'clientAging', 'income', 'clientDetails', 'clientDemographics']) out.has[k] = !!(data[k] && data[k].length);
 
   const allAtt = data.attendance || [];
   const att = byClinician(allAtt, clinician);
@@ -199,6 +283,7 @@ export function computeAll(data, opts = {}) {
     for (const a of A) if (a.status === 'show') { const m = monthOf(a.date); if (!activeByMonth.has(m)) activeByMonth.set(m, new Set()); activeByMonth.get(m).add(a.client); }
     out.caseload = {
       ...flow, activeClients: active.size,
+      stopped: stoppedClients(att, dataStart, anchor, details),
       activeByMonth: [...activeByMonth.entries()].sort((a, b) => a[0].localeCompare(b[0])).map(([month, set]) => ({ month, clients: set.size })),
       quiet: { clients: quiet, count: quiet.length, sessionsPerClientMonth: perClientMonth, monthlyValue: quiet.length * perClientMonth * F },
       usedClientDetails: details.size > 0
@@ -258,6 +343,29 @@ export function computeAll(data, opts = {}) {
       byService: [...bySvc.values()].map(x => ({ ...x, avg: x.total / x.count })).sort((a, b) => b.count - a.count || a.code.localeCompare(b.code))
     };
   }
+  // Insurance payments by payer: the Appointment status report's insurance Paid column, joined to each
+  // client's Primary insurance in the Client details report.
+  const payerOf = new Map((data.clientDetails || []).filter(d => d.payer).map(d => [d.client, d.payer]));
+  const insRows = apptFees.filter(r => r.insurancePaid > 0 || r.insuranceUnpaid > 0);
+  if (payerOf.size && insRows.length) {
+    const byPayer = new Map();
+    for (const r of insRows) {
+      const k = payerOf.get(r.client) || 'Not listed';
+      if (!byPayer.has(k)) byPayer.set(k, { payer: k, paidSessions: 0, paid: 0, unpaid: 0, unpaidSessions: 0 });
+      const x = byPayer.get(k);
+      if (r.insurancePaid > 0) { x.paidSessions++; x.paid += r.insurancePaid; }
+      if (r.insuranceUnpaid > 0) { x.unpaidSessions++; x.unpaid += r.insuranceUnpaid; }
+    }
+    const payers = [...byPayer.values()].map(x => ({ ...x, avgPaid: div(x.paid, x.paidSessions) }))
+      .sort((a, b) => b.paid - a.paid || a.payer.localeCompare(b.payer));
+    const rated = payers.filter(x => x.payer !== 'Not listed' && x.paidSessions >= 5);
+    out.money.payers = {
+      list: payers, rated,
+      paid: sum(payers, x => x.paid), paidSessions: sum(payers, x => x.paidSessions),
+      unpaid: sum(payers, x => x.unpaid), unpaidSessions: sum(payers, x => x.unpaidSessions)
+    };
+    out.money.payers.avgPaid = div(out.money.payers.paid, out.money.payers.paidSessions);
+  }
   out.money.estimatedIncome = c.show * F;
 
   // ---------- Collections (a snapshot as of the export, not filtered by date) ----------
@@ -289,6 +397,48 @@ export function computeAll(data, opts = {}) {
     ag.pastDue = ag.past30 + ag.past60 + ag.past61;
   }
 
+  // ---------- Who you serve (practice-level counts only) ----------
+  // Clients served = different clients with a completed session in the date range. Breakdowns are
+  // counts of those clients only, never client rows. Small groups are marked, see groupRows.
+  if (anchor) {
+    const servedSet = new Set(A.filter(a => a.status === 'show').map(a => a.client));
+    const quarters = new Map();
+    for (const a of A) if (a.status === 'show') {
+      const q = `${a.date.slice(0, 4)} Q${Math.floor((Number(a.date.slice(5, 7)) - 1) / 3) + 1}`;
+      if (!quarters.has(q)) quarters.set(q, new Set());
+      quarters.get(q).add(a.client);
+    }
+    const flowAll = out.caseload || {};
+    out.people = {
+      served: servedSet.size, newClients: flowAll.newClients ?? null,
+      byQuarter: [...quarters.entries()].sort((a, b) => a[0].localeCompare(b[0])).map(([quarter, set]) => ({ quarter, clients: set.size, partial: quarterPartial(quarter, effStart, anchor) }))
+    };
+    const demo = data.clientDemographics || [];
+    if (demo.length) {
+      const byName = new Map(demo.map(d => [d.client, d]));
+      const rows = [...servedSet].map(c => byName.get(c) || null);
+      const matched = rows.filter(Boolean).length;
+      const ageOf = d => {
+        if (!d) return null;
+        if (d.dob) { const [y, m, dd] = d.dob.split('-').map(Number); const [ay, am, ad] = anchor.split('-').map(Number); return ay - y - ((am < m || (am === m && ad < dd)) ? 1 : 0); }
+        return d.age;
+      };
+      const band = age => age === null || age === undefined || age < 0 || age > 120 ? null : AGE_BANDS.find(b => age >= b.lo && age <= b.hi).label;
+      const field = f => d => (d && d[f]) || null;
+      out.people.demographics = {
+        matched, unmatched: servedSet.size - matched,
+        age: groupRows(groupCount(rows, d => band(ageOf(d))), AGE_BANDS.map(b => b.label)),
+        gender: groupRows(groupCount(rows, d => (d && (d.gender || null)))),
+        genderSource: demo.some(d => d.gender) ? 'gender' : 'sex',
+        race: groupRows(groupCount(rows, field('race'))),
+        language: groupRows(groupCount(rows, field('language'))),
+        city: groupRows(groupCount(rows, field('city')), null, 'Other cities'),
+        has: { age: demo.some(d => d.dob || d.age !== null), gender: demo.some(d => d.gender || d.sex), race: demo.some(d => d.race), language: demo.some(d => d.language), city: demo.some(d => d.city) }
+      };
+      if (out.people.demographics.genderSource === 'sex') out.people.demographics.gender = groupRows(groupCount(rows, d => (d && d.sex) || null));
+    }
+  }
+
   // ---------- Clinicians (group practices) ----------
   if (clinicians.length >= 2 && anchor) {
     out.byClinician = clinicians.map(name => {
@@ -301,7 +451,8 @@ export function computeAll(data, opts = {}) {
         name, scheduled: cc.total, shows: cc.show, showsPerWeek: weeks ? cc.show / weeks : 0,
         missed: cc.noshow + cc.late, missedRate: div(cc.noshow + cc.late, cc.total), clinicianCanceled: cc.clinician,
         lost: (cc.noshow + cc.late) * netMissedFee, activeClients: activeClients(ca, anchor, 30).size,
-        dropoffRate: flow.dropoffRate, retentionRate: flow.retentionRate,
+        dropoffRate: flow.dropoffRate, retentionRate: flow.retentionRate, retEligible: flow.retEligible, retained: flow.retained,
+        stopped: stoppedClients(ca, dataStart, anchor, new Map((data.clientDetails || []).map(d => [d.client, d]))),
         fillRate: div(weeks ? cc.show / weeks : 0, T),
         clientOwed: cb.length ? sum(cb, b => Math.max(b.clientBalance, 0)) : null
       };

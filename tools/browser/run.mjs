@@ -188,7 +188,7 @@ for (const size of ['desktop', 'phone']) {
       if (items !== 3) throw new Error(`story has ${items} items`);
       if (await page.$('#drop')) throw new Error('demo shows a file drop zone');
       const tabs = await tabNames(page);
-      const want = sample === 'group' ? ['Overview', 'Money', 'Attendance', 'Collections', 'Caseload', 'Clinicians'] : ['Overview', 'Money', 'Attendance', 'Collections', 'Caseload'];
+      const want = sample === 'group' ? ['Overview', 'Money', 'Attendance', 'Collections', 'Caseload', 'Who you serve', 'Clinicians'] : ['Overview', 'Money', 'Attendance', 'Collections', 'Caseload', 'Who you serve'];
       if (tabs.join() !== want.join()) throw new Error('tabs: ' + tabs.join());
       await shot(page, `demo-${sample}-overview-${size}`);
       for (const t of tabs.slice(1)) {
@@ -202,7 +202,7 @@ for (const size of ['desktop', 'phone']) {
         const svgsLabeled = await page.$$eval('#panel svg[role=img]', els => els.every(s => (s.getAttribute('aria-label') || '').length > 10));
         if (!svgsLabeled) throw new Error(`${t}: a chart has no text alternative`);
         await noOverflow(page);
-        await shot(page, `demo-${sample}-${t.toLowerCase()}-${size}`);
+        await shot(page, `demo-${sample}-${t.toLowerCase().replace(/ /g, '-')}-${size}`);
       }
       noErrors(log);
       if ((await page.evaluate(() => window.__csp)).length) throw new Error('CSP violations: ' + (await page.evaluate(() => window.__csp)).join(', '));
@@ -241,7 +241,7 @@ await attempt('Filters', 'date ranges, clinician filter, settings and Show names
   await page.selectOption('select[aria-label=Clinician]', clin[1]);
   const one = await page.evaluate(() => [window.__pi.metrics.attendance.lostIncome, document.querySelectorAll('[role=tab]').length]);
   if (!(one[0] < before)) throw new Error('clinician filter did not narrow lost income');
-  if (one[1] !== 5) throw new Error('Clinicians tab should hide while one clinician is chosen');
+  if (one[1] !== 6) throw new Error('Clinicians tab should hide while one clinician is chosen');
   await shot(page, 'demo-group-one-clinician-desktop');
   await page.selectOption('select[aria-label=Clinician]', '');
   await page.getByRole('button', { name: 'Settings' }).click();
@@ -279,6 +279,45 @@ await attempt('PDF summary', 'one page, practice-level numbers only, no client n
   if (pages !== 1) throw new Error(`PDF has ${pages} pages`);
   noErrors(log); await ctx.close();
   return `1 page, ${Math.round(pdf.length / 1024)} KB` + (text ? '' : '');
+});
+
+await attempt('Who you serve', 'counts only, small groups marked on screen, PDF shows "fewer than 5" (solo and group demo)', async () => {
+  const notes = [];
+  for (const sample of ['solo', 'group']) {
+    const { ctx, page, log } = await open('desktop', `/practice-insights/demo?sample=${sample}&range=365`);
+    await page.waitForSelector('[role=tab]');
+    await page.getByRole('button', { name: '12 months', exact: true }).click();
+    await clickTab(page, 'Who you serve');
+    await page.check('#show-names');
+    const panel = await page.innerText('#panel');
+    if (/Test Client|Client \d|TEST-0000|00000|Married|Employed/.test(panel)) throw new Error('client-level detail on the Who you serve tab');
+    const d = await page.evaluate(() => window.__pi.metrics.people);
+    if (!d || !d.served) throw new Error('no clients served');
+    const groups = ['age', 'gender', 'race', 'language', 'city'].map(k => d.demographics[k]).filter(Boolean);
+    const small = groups.flatMap(g => g.rows.filter(r => r.small));
+    const marked = await page.$$eval('#panel .bar.mute', els => els.length);
+    if (small.length && !marked) throw new Error('small groups are not marked on screen');
+    if (small.length && !/too few to read a trend/.test(panel)) throw new Error('no small-group note on screen');
+    const shownCounts = await page.$$eval('#panel svg text', els => els.map(e => e.textContent));
+    for (const r of small) if (!shownCounts.some(t => t.startsWith(String(r.count)))) throw new Error(`small group ${r.label} has no count on screen`);
+    await page.getByRole('button', { name: 'Download PDF summary' }).click();
+    const ps = await page.$eval('#print-summary', e => e.textContent);
+    if (!/Who you serve/.test(ps)) throw new Error('PDF has no Who you serve section');
+    if (/Test Client|Client \d/.test(ps)) throw new Error('names in the PDF');
+    for (const g of groups) for (const r of g.rows) {
+      if (r.pdfHidden && ps.includes(`${r.label}: ${r.count} (`)) throw new Error(`PDF shows the exact count for ${r.label}`);
+      if (!r.pdfHidden && !ps.includes(`${r.label}: ${r.count.toLocaleString('en-US')} (`)) throw new Error(`PDF is missing ${r.label}`);
+    }
+    if (small.length && !/fewer than 5/.test(ps)) throw new Error('PDF does not say "fewer than 5"');
+    await page.emulateMedia({ media: 'print' });
+    const pdf = await page.pdf({ format: 'Letter', printBackground: true });
+    const pages = (pdf.toString('latin1').match(/\/Type\s*\/Page[^s]/g) || []).length;
+    if (pages !== 1) throw new Error(`${sample} PDF has ${pages} pages`);
+    if (sample === 'solo') fs.writeFileSync(path.join(OUT, 'summary-sample-solo.pdf'), pdf);
+    noErrors(log); await ctx.close();
+    notes.push(`${sample}: ${d.served} clients served, ${small.length} small group${small.length === 1 ? "" : "s"} marked on screen and shown as "fewer than 5" in a 1-page PDF`);
+  }
+  return notes.join('; ');
 });
 
 await attempt('Keyboard', 'tabs, controls and story links work from the keyboard', async () => {

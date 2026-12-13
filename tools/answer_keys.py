@@ -51,6 +51,72 @@ def flow(appts, data_start, anchor, eff_start):
     r['retentionRate'] = r['retained'] / r['retEligible'] if r['retEligible'] >= 5 else None
     return r
 
+def stopped(appts, data_start, anchor, details):
+    by = {}
+    for a in appts:
+        r = by.setdefault(a['client'], {'shows': [], 'last': None})
+        d = D(a['date'])
+        if r['last'] is None or d > r['last']: r['last'] = d
+        if a['status'] == 'show': r['shows'].append(d)
+    sessions, weeks = [], []
+    for cl, r in by.items():
+        if not r['shows']: continue
+        first, last = min(r['shows']), max(r['shows'])
+        if first < data_start + dt.timedelta(days=28): continue
+        if r['last'] > anchor - dt.timedelta(days=60): continue
+        dd = (details or {}).get(cl)
+        if dd and dd.get('next'): continue
+        sessions.append(len(r['shows'])); weeks.append((last - first).days / 7)
+    n = len(sessions)
+    srt = sorted(sessions)
+    median = None if not n else (srt[n // 2] if n % 2 else (srt[n // 2 - 1] + srt[n // 2]) / 2)
+    early = sum(1 for x in sessions if x <= 3)
+    return {'count': n, 'avgSessions': sum(sessions) / n if n else None, 'median': median,
+            'avgWeeks': sum(weeks) / n if n else None, 'early': early, 'earlyShare': ratio(early, n),
+            'buckets': [sum(1 for x in sessions if lo <= x <= hi) for lo, hi in [(1, 1), (2, 3), (4, 7), (8, 15), (16, 10**9)]]}
+
+AGE_BANDS = [(0, 12, 'Under 13'), (13, 17, '13 to 17'), (18, 25, '18 to 25'), (26, 34, '26 to 34'), (35, 44, '35 to 44'),
+             (45, 54, '45 to 54'), (55, 64, '55 to 64'), (65, 120, '65 or older')]
+
+def groups(values):
+    """Counts per group; groups under 5 are hidden in the PDF, plus the next smallest when only one is."""
+    counts = defaultdict(int)
+    for v in values: counts[v or 'Not recorded'] += 1
+    hidden = {k for k, n in counts.items() if n < 5}
+    if len(hidden) == 1 and len(counts) > 1:
+        rest = sorted((n, k) for k, n in counts.items() if k not in hidden)
+        hidden.add(rest[0][1])
+    return {k: {'count': n, 'pdfHidden': k in hidden} for k, n in counts.items()}
+
+def people(A, demo, anchor, new_clients):
+    served = sorted({a['client'] for a in A if a['status'] == 'show'})
+    q = defaultdict(set)
+    for a in A:
+        if a['status'] == 'show':
+            d = D(a['date']); q[f'{d.year} Q{(d.month - 1) // 3 + 1}'].add(a['client'])
+    r = {'served': len(served), 'newClients': new_clients, 'byQuarter': {k: len(v) for k, v in sorted(q.items())}}
+    if demo:
+        by = {d['client']: d for d in demo}
+        def age(d):
+            if not d: return None
+            if d.get('dob'):
+                b = D(d['dob']); return anchor.year - b.year - ((anchor.month, anchor.day) < (b.month, b.day))
+            return d.get('age')
+        def band(a):
+            if a is None: return None
+            return next(l for lo, hi, l in AGE_BANDS if lo <= a <= hi)
+        rows = [by.get(c) for c in served]
+        r['age'] = groups([band(age(d)) for d in rows])
+        r['gender'] = groups([d and d.get('gender') for d in rows])
+        r['race'] = groups([d and d.get('race') for d in rows])
+        r['language'] = groups([d and d.get('language') for d in rows])
+        cities = defaultdict(int)
+        for d in rows:
+            if d and d.get('city'): cities[d['city']] += 1
+        keep = set(sorted(cities, key=lambda k: (-cities[k], k))[:8])
+        r['city'] = groups([(d['city'] if d['city'] in keep else 'Other cities') if d and d.get('city') else None for d in rows])
+    return r
+
 def active(appts, anchor, days=30):
     return len({a['client'] for a in appts if a['status'] == 'show' and anchor - dt.timedelta(days=days) < D(a['date']) <= anchor})
 
@@ -124,8 +190,10 @@ def compute(t, range_key, clinician=None):
     rc = len({a['client'] for a in recent})
     per_client_month = len(recent) / rc / 3 if rc else 0
     f['quietCount'] = quiet
+    f['stopped'] = stopped(att, data_start, anchor, details if t.get('details') else None)
     f['quietMonthlyValue'] = quiet * per_client_month * FEE
     k['caseload'] = f
+    k['people'] = people(A, t.get('demographics'), anchor, f['newClients'])
     # Money
     inc = sorted(t.get('income') or [], key=lambda r: r['month'])
     if inc:
@@ -150,6 +218,16 @@ def compute(t, range_key, clinician=None):
     fees = [x for x in (t.get('fees') or []) if (not clinician or x['clinician'] == clinician) and eff <= D(x['date']) <= anchor]
     if fees:
         k['fees'] = {'count': len(fees), 'avgFee': sum(x['fee'] for x in fees) / len(fees)}
+        payer = {d['client']: d['payer'] for d in (t.get('details') or []) if d.get('payer')}
+        ins = [x for x in fees if x.get('insPaid', 0) > 0 or x.get('insUnpaid', 0) > 0]
+        if payer and ins:
+            pp = {}
+            for x in ins:
+                r = pp.setdefault(payer.get(x['client'], 'Not listed'), {'paidSessions': 0, 'paid': 0.0, 'unpaid': 0.0})
+                if x['insPaid'] > 0: r['paidSessions'] += 1; r['paid'] += x['insPaid']
+                if x['insUnpaid'] > 0: r['unpaid'] += x['insUnpaid']
+            for r in pp.values(): r['avgPaid'] = ratio(r['paid'], r['paidSessions'])
+            k['payers'] = pp
     bal = [b for b in (t.get('balances') or []) if not clinician or b['clinician'] == clinician]
     if bal:
         owing = [b['clientBalance'] for b in bal if b['clientBalance'] > 0]
@@ -168,8 +246,12 @@ def compute(t, range_key, clinician=None):
             ca = [a for a in all_att if a['clinician'] == n]
             cr = [a for a in ca if eff <= D(a['date']) <= anchor]
             ms = sum(1 for a in cr if a['status'] in ('noshow', 'late'))
+            fl = flow(ca, data_start, anchor, eff)
+            all_details = {d['client']: d for d in (t.get('details') or [])}
             bc[n] = {'shows': sum(1 for a in cr if a['status'] == 'show'), 'missedRate': ratio(ms, len(cr)), 'lost': ms * net_missed,
-                     'activeClients': active(ca, anchor)}
+                     'activeClients': active(ca, anchor), 'retEligible': fl['retEligible'], 'retained': fl['retained'],
+                     'retentionRate': fl['retentionRate'],
+                     'stopped': stopped(ca, data_start, anchor, all_details if t.get('details') else None)}
         k['byClinician'] = bc
     return k
 
@@ -178,7 +260,7 @@ def main():
         folder = os.path.join(TD, name)
         if not os.path.isdir(os.path.join(folder, 'truth')): continue
         # Only use the reports that the scenario actually provides as files.
-        files = {'income': 'income', 'balances': 'outstanding-balances', 'aging': 'client-invoice-aging', 'details': 'client-details', 'fees': 'appointment-status'}
+        files = {'demographics': 'client-demographics', 'income': 'income', 'balances': 'outstanding-balances', 'aging': 'client-invoice-aging', 'details': 'client-details', 'fees': 'appointment-status'}
         have = lambda f: any(os.path.exists(os.path.join(folder, f + e)) for e in ('.csv', '.xlsx'))
         t = {'attendance': load(folder, 'attendance')}
         for n, f in files.items():

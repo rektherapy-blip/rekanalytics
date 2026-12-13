@@ -41,7 +41,8 @@ export const REPORT_HELP = {
   clientAging: 'the Client invoice aging report',
   income: 'the Income report',
   clientDetails: 'the Client details report',
-  appointmentStatus: 'the Appointment status report'
+  appointmentStatus: 'the Appointment status report',
+  clientDemographics: 'the Client demographics report'
 };
 
 function needs(report, what) {
@@ -185,6 +186,24 @@ function moneyCards(m) {
         ideas: inc.cardFeeShare && inc.cardFeeShare > 0.025 ? ['Card fees are a real cost. Build them into your fee when you next review it.'] : ['If most of your income comes from one insurer, consider how a rate change there would affect you.']
       });
     }
+    const py = m.money.payers;
+    if (py && py.rated.length) {
+      const r = py.rated.slice().sort((a, b) => b.avgPaid - a.avgPaid);
+      const hi = r[0], lo = r[r.length - 1], gap = hi.avgPaid - lo.avgPaid;
+      const owed = py.unpaid > 0 ? ` ${fmtMoney(py.unpaid)} from ${plural(py.unpaidSessions, 'session')} hasn't been paid yet${py.list[0] ? `, most of it from ${py.list.slice().sort((a, b) => b.unpaid - a.unpaid)[0].payer}` : ''}.` : '';
+      cards.push({
+        id: 'money-payers', title: 'What each insurance company pays',
+        value: fmtCents(py.avgPaid), sub: 'average insurance payment per session',
+        meaning: (r.length >= 2
+          ? `${hi.payer} paid the most per session (${fmtCents(hi.avgPaid)} on average) and ${lo.payer} the least (${fmtCents(lo.avgPaid)}), a difference of ${fmtCents(gap)} a session.`
+          : `${hi.payer} paid ${fmtCents(hi.avgPaid)} per session on average.`) +
+          ` Insurance paid ${fmtMoney(py.paid)} for ${plural(py.paidSessions, 'session')} in ${R}.` + owed,
+        how: 'The insurance Paid column of your Appointment status report (turn on "Include insurance"), grouped by each client\'s Primary insurance from your Client details report. The average counts only sessions insurance has paid. Companies with fewer than 5 paid sessions are listed but not compared. The "hasn\'t been paid yet" figure is the insurance Unpaid column.',
+        chart: { type: 'hbars', label: 'Average insurance payment per session, by company', format: 'money', valueLabel: 'Average per session', data: r.map(x => ({ label: x.payer, value: x.avgPaid, highlight: r.length >= 2 && x === lo })) },
+        ideas: ['Compare each company\'s rate with your full fee. If one pays far less, you can decide whether to keep taking new clients with that plan.', 'Rates can sometimes be negotiated, especially after a year or more in network. Ask the company\'s provider relations team.', 'If one company has a lot waiting to be paid, check that its claims go out with the right codes and member details.'],
+        story: r.length >= 2 && gap / hi.avgPaid >= 0.15 ? { weight: gap * lo.paidSessions, text: `${lo.payer} pays about ${fmtMoney(gap)} less per session than ${hi.payer}.` } : null
+      });
+    }
     if (inc.projection3) {
       cards.push({
         id: 'money-forecast', title: 'If the last 3 months continue', value: fmtMoney(inc.projection3, { estimate: true }), sub: 'over the next 3 months', estimate: true,
@@ -308,6 +327,19 @@ function caseloadCards(m) {
     how: 'New clients (as above) who started at least 12 weeks before the end of your file, and how many had 4 or more completed sessions in their first 12 weeks. SimplePractice Plus has a similar retention measure; its settings may differ.',
     ideas: ['Set up recurring appointments early, so the next session is always on the calendar.']
   });
+  const st = k.stopped;
+  cards.push({
+    id: 'case-length', title: 'How many sessions clients have before they stop',
+    value: st.enough ? `${fmtNum(st.avgSessions, Math.abs(st.avgSessions - Math.round(st.avgSessions)) < 0.05 ? 0 : 1)} sessions` : 'Not enough data',
+    sub: st.enough ? `on average, for ${plural(st.count, 'client')} who stopped coming` : '',
+    meaning: st.enough
+      ? `Clients who stopped coming had ${fmtNum(st.avgSessions, 1)} completed sessions on average, and half had ${fmtNum(st.median, st.median % 1 ? 1 : 0)} or fewer, over about ${fmtNum(st.avgWeeks, 0)} weeks. ${fmtPct(st.earlyShare)} of them stopped within their first 3 sessions. Ending can mean a client finished what they came for, so this shows how long clients stay, not how well therapy went.`
+      : `We need at least 5 clients who started and then stopped within your file to measure this. ${st.count ? `There ${st.count === 1 ? 'is' : 'are'} ${fmtNum(st.count)} so far.` : ''} A longer export helps.`,
+    how: 'Uses your whole file, whatever the date range. A client counts here when their first completed session is at least 4 weeks after your file starts (so we see the start) and they have had no appointment of any kind in the last 60 days of your file' + (k.usedClientDetails ? ' and no Next appointment in your Client details report' : '') + '. Clients who are still coming are left out, so on a short file this leans toward shorter stays.',
+    chart: st.enough ? { type: 'bars', label: 'Completed sessions before stopping', format: 'num', valueLabel: 'Clients', data: st.buckets.map(b => ({ label: b.label, long: `${b.label} session${b.label === '1' ? '' : 's'}`, value: b.count })) } : undefined,
+    ideas: ['If many stop within 3 sessions, look at the first few weeks: how quickly the second session gets booked, and how easy it is to reschedule.', 'Send a short note to clients who stop after one or two sessions, so they know they are welcome to book again.', 'Ask new clients at intake how often they hope to come, so recurring times can be set up from the start.'],
+    story: st.enough && st.count >= 10 && st.earlyShare >= 0.4 ? { weight: st.early * s.fee * 2, text: `Of the clients who stopped coming, ${fmtPct(st.earlyShare)} stopped within their first 3 sessions.` } : null
+  });
   const q = k.quiet;
   cards.push({
     id: 'case-quiet', title: 'Regular clients with nothing booked', estimate: true, value: plural(q.count, 'client'), sub: q.count ? `about ${fmtMoney(q.monthlyValue, { estimate: true })} a month` : '',
@@ -352,12 +384,26 @@ function clinicianCards(m) {
   cards.push({
     id: 'clin-table', title: 'Clinicians side by side', value: plural(rows.length, 'clinician'), sub: rangeLabel(m),
     meaning: `Sessions, attendance and caseload for each clinician in ${rangeLabel(m)}. Fill is completed sessions a week against the target of ${T}.`,
-    how: 'Each column uses the same definitions as the other tabs, for one clinician at a time. Drop-off needs at least 5 new clients per clinician.',
-    table: { head: ['Clinician', 'Sessions a week', 'Fill', 'Missed', 'Lost (estimate)', 'Active clients', 'New client drop-off'].concat(rows.some(r => r.clientOwed !== null) ? ['Clients owe'] : []),
-      rows: rows.map(r => [r.name, fmtNum(r.showsPerWeek, 1), fmtPct(r.fillRate), fmtPct(r.missedRate), fmtMoney(r.lost, { estimate: true }), fmtNum(r.activeClients), r.dropoffRate === null ? 'Not enough data' : fmtPct(r.dropoffRate)].concat(rows.some(x => x.clientOwed !== null) ? [r.clientOwed === null ? '–' : fmtMoney(r.clientOwed)] : [])) },
+    how: 'Each column uses the same definitions as the other tabs, for one clinician at a time. Drop-off and "Reach 4 sessions" need at least 5 eligible new clients per clinician; "Sessions before stopping" needs at least 5 clients who stopped.',
+    table: { head: ['Clinician', 'Sessions a week', 'Fill', 'Missed', 'Lost (estimate)', 'Active clients', 'New client drop-off', 'Reach 4 sessions', 'Sessions before stopping'].concat(rows.some(r => r.clientOwed !== null) ? ['Clients owe'] : []),
+      rows: rows.map(r => [r.name, fmtNum(r.showsPerWeek, 1), fmtPct(r.fillRate), fmtPct(r.missedRate), fmtMoney(r.lost, { estimate: true }), fmtNum(r.activeClients), r.dropoffRate === null ? 'Not enough data' : fmtPct(r.dropoffRate), r.retentionRate === null ? 'Not enough data' : fmtPct(r.retentionRate), r.stopped.enough ? fmtNum(r.stopped.avgSessions, 1) : 'Not enough data'].concat(rows.some(x => x.clientOwed !== null) ? [r.clientOwed === null ? '–' : fmtMoney(r.clientOwed)] : [])) },
     chart: { type: 'hbars', label: 'Completed sessions a week, by clinician', format: 'num1', valueLabel: 'Sessions a week', data: rows.map(r => ({ label: r.name, value: r.showsPerWeek })) },
     ideas: ['Share what works between clinicians: the one with the lowest missed rate may have a reminder or policy habit worth copying.']
   });
+  const rr = rows.filter(r => r.retentionRate !== null);
+  if (rr.length >= 2) {
+    const srt = rr.slice().sort((a, b) => b.retentionRate - a.retentionRate);
+    const hi = srt[0], lo = srt[srt.length - 1];
+    const short = rows.filter(r => r.retentionRate === null).map(r => r.name);
+    cards.push({
+      id: 'clin-retention', title: 'New clients who stay, by clinician',
+      value: `${fmtPct(lo.retentionRate)} to ${fmtPct(hi.retentionRate)}`, sub: 'of new clients reach 4 sessions',
+      meaning: `Between ${fmtPct(lo.retentionRate)} and ${fmtPct(hi.retentionRate)} of each clinician's new clients reached 4 sessions in their first 12 weeks. Clinicians see different kinds of clients, and some clients need only a few sessions, so treat a gap as a question to talk through, not a score.${short.length ? ` ${short.join(', ')} ${short.length === 1 ? 'has' : 'have'} too few new clients to measure yet.` : ''}`,
+      how: 'For each clinician: new clients (first completed session at least 4 weeks after your file starts) who started at least 12 weeks before the end of the file, and the share with 4 or more completed sessions with that clinician in their first 12 weeks. Needs at least 5 such clients per clinician. Only clients who started in the date range count, so "12 months" or "All" gives the steadiest numbers.',
+      chart: { type: 'hbars', label: 'New clients reaching 4 sessions, by clinician', format: 'pct', valueLabel: 'Reach 4 sessions', data: rr.map(r => ({ label: r.name, value: r.retentionRate })) },
+      ideas: ['Compare how each clinician books the second and third sessions. Booking ahead and recurring times make a big difference.', 'Check whether new clients are being matched to the clinician whose specialty fits what they asked for.']
+    });
+  }
   const low = rows.filter(r => r.fillRate !== null && r.fillRate < 0.75);
   if (low.length) {
     const open = low.reduce((t, r) => t + Math.max(T - r.showsPerWeek, 0), 0);
@@ -372,6 +418,77 @@ function clinicianCards(m) {
   return cards;
 }
 
+// ---------------------------------------------------------------- Who you serve
+
+const SMALL_NOTE = 'too few clients to read a trend from';
+
+function breakdownCard(id, title, g, R, extra) {
+  const known = g.rows.filter(r => r.label !== 'Not recorded' && !r.other);
+  const top = known.slice().sort((a, b) => b.count - a.count)[0];
+  const small = g.rows.filter(r => r.small && r.count > 0).length;
+  return {
+    id, title, people: true,
+    value: top ? top.label : 'Not recorded', sub: top ? `${fmtNum(top.count)} of ${plural(g.total, 'client')} (${fmtPct(top.share)})` : '',
+    meaning: [top ? extra.lead(top) : '', small ? 'Groups with fewer than 5 clients are marked, because that is too few to read a trend from. Treat them as a snapshot.' : ''].filter(Boolean).join(' '),
+    how: extra.how,
+    chart: { type: 'hbars', label: `${title}, clients served in ${R}`, format: 'num', valueLabel: 'Clients', data: g.rows.map(r => ({ label: r.label, value: r.count, small: r.small, note: r.small ? SMALL_NOTE : undefined })) },
+    pdf: g.rows.map(r => ({ label: r.label, text: r.pdfHidden ? (r.small ? 'fewer than 5' : 'not shown') : `${fmtNum(r.count)} (${fmtPct(r.share)})` })),
+    ideas: extra.ideas
+  };
+}
+
+function peopleCards(m) {
+  const p = m.people, R = rangeLabel(m);
+  if (!m.has.attendance || !p) return [{ id: 'people-none', title: 'Who you serve', ...needs('attendance', 'how many clients you served') }];
+  const cards = [];
+  const last = p.byQuarter[p.byQuarter.length - 1];
+  cards.push({
+    id: 'people-served', title: 'Clients served', people: true,
+    value: plural(p.served, 'client'), sub: `served in ${R}`,
+    meaning: `${plural(p.served, 'different client')} had at least one completed session in ${R}${p.newClients !== null ? `, and ${fmtNum(p.newClients)} of them ${p.newClients === 1 ? 'was' : 'were'} new to your practice` : ''}. Grant and annual reports often ask for this number.`,
+    how: 'Different clients with at least one completed (Show) session in the date range, from your Attendance report. New clients are those whose first completed session is at least 4 weeks after your file starts. Quarters are calendar quarters; a quarter only partly inside the date range is marked "part".',
+    chart: p.byQuarter.length >= 2 ? { type: 'bars', label: 'Clients served each quarter', format: 'num', valueLabel: 'Clients', data: p.byQuarter.map(q => ({ label: q.quarter + (q.partial ? ' (part)' : ''), long: q.quarter + (q.partial ? ' (part of the quarter)' : ''), value: q.clients, muted: q.partial })) } : undefined,
+    pdf: p.byQuarter.length >= 2 ? p.byQuarter.map(q => ({ label: q.quarter + (q.partial ? ' (part)' : ''), text: fmtNum(q.clients) })) : null
+  });
+  const d = p.demographics;
+  if (!d) {
+    cards.push({ id: 'people-demo-none', title: 'Age and other client mix', empty: 'Add the Client demographics report to see the age mix and other groups among the clients you served, as counts only. It is on SimplePractice Essential and Plus.', needs: 'clientDemographics' });
+    return cards;
+  }
+  const howBase = 'Counts of the clients served in the date range, from your Client demographics report, matched by client name. Clients missing from that report, or with the field blank, are counted as "Not recorded". Counts only; no client is listed.';
+  if (d.has.age) cards.push(breakdownCard('people-age', 'Age mix', d.age, R, {
+    lead: t => `The largest age group among clients you served is ${t.label}: ${fmtNum(t.count)} of ${plural(d.age.total, 'client')}.`,
+    how: howBase + ' Age is worked out from Date of birth as of your latest appointment, or taken from the Age column when there is no date of birth.',
+    ideas: ['If most clients come from one age group, your website and directory profile can speak to them directly.', 'If you want to see more of a group you rarely see, think about where they look for help, such as schools, employers or family doctors.']
+  }));
+  if (d.has.gender) cards.push(breakdownCard('people-gender', d.genderSource === 'gender' ? 'Gender identity' : 'Sex', d.gender, R, {
+    lead: t => `${fmtPct(t.share)} of clients you served are listed as ${t.label}.`,
+    how: howBase + (d.genderSource === 'gender' ? ' Uses the Gender identity column as clients or you entered it.' : ' Your report has no Gender identity column, so this uses the Sex column.'),
+    ideas: []
+  }));
+  if (d.has.race) cards.push(breakdownCard('people-race', 'Race and ethnicity', d.race, R, {
+    lead: t => `${fmtPct(t.share)} of clients you served are listed as ${t.label}.`,
+    how: howBase + ' Uses the Race column exactly as it was entered.',
+    ideas: []
+  }));
+  if (d.has.language) cards.push(breakdownCard('people-language', 'Preferred language', d.language, R, {
+    lead: t => `${fmtPct(t.share)} of clients you served prefer ${t.label}.`,
+    how: howBase + ' Uses the Preferred language column.',
+    ideas: ['If you offer sessions in more than one language, say so on your website and directory listings.']
+  }));
+  if (d.has.city) cards.push(breakdownCard('people-city', 'Where clients live', d.city, R, {
+    lead: t => `The most common city is ${t.label}, with ${fmtNum(t.count)} of ${plural(d.city.total, 'client')}.`,
+    how: howBase + ' Uses the City column only; street addresses and ZIP codes are never read. Past 8 cities, the rest are grouped as "Other cities".',
+    ideas: ['If clients cluster in a few places, local listings, doctors and schools there are good places to be known.']
+  }));
+  const missing = ['age', 'gender', 'race', 'language', 'city'].filter(k => !d.has[k]);
+  if (missing.length) {
+    const names = { age: 'age or date of birth', gender: 'gender or sex', race: 'race', language: 'preferred language', city: 'city' };
+    cards.push({ id: 'people-missing', title: 'Not in your report', empty: `Your Client demographics report has no ${missing.map(k => names[k]).join(', ')} column${missing.length === 1 ? '' : 's'}, or ${missing.length === 1 ? 'it is' : 'they are'} blank, so we don't show ${missing.length === 1 ? 'that breakdown' : 'those breakdowns'}. We never guess these.` });
+  }
+  return cards;
+}
+
 // ---------------------------------------------------------------- Everything
 
 export const TABS = [
@@ -380,6 +497,7 @@ export const TABS = [
   { id: 'attendance', name: 'Attendance' },
   { id: 'collections', name: 'Collections' },
   { id: 'caseload', name: 'Caseload' },
+  { id: 'people', name: 'Who you serve' },
   { id: 'clinicians', name: 'Clinicians' }
 ];
 
@@ -399,7 +517,8 @@ export function buildDashboards(m) {
     money: { cards: moneyCards(m) },
     attendance: { cards: attendanceCards(m) },
     collections: { cards: collectionsCards(m) },
-    caseload: { cards: caseloadCards(m) }
+    caseload: { cards: caseloadCards(m) },
+    people: { cards: peopleCards(m) }
   };
   const cl = clinicianCards(m);
   if (cl && !m.clinician) dash.clinicians = { cards: cl };

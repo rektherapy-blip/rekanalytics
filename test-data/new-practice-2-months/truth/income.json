@@ -10,17 +10,17 @@
 {
 "month": "2026-11",
 "clientPayments": 3170.0,
-"insurancePayments": 280.0,
-"gross": 3450.0,
+"insurancePayments": 258.0,
+"gross": 3428.0,
 "cardFees": 99.86,
-"net": 3350.14
+"net": 3328.14
 },
 {
 "month": "2026-12",
 "clientPayments": 635.0,
-"insurancePayments": 140.0,
-"gross": 775.0,
+"insurancePayments": 151.0,
+"gross": 786.0,
 "cardFees": 20.0,
-"net": 755.0
+"net": 766.0
 }
 ]

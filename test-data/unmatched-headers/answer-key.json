@@ -50,7 +50,29 @@
     "retentionRate": null,
     "activeClients": 26,
     "quietCount": 2,
+    "stopped": {
+     "count": 2,
+     "avgSessions": 1.5,
+     "median": 1.5,
+     "avgWeeks": 1.0,
+     "early": 2,
+     "earlyShare": 1.0,
+     "buckets": [
+      1,
+      1,
+      0,
+      0,
+      0
+     ]
+    },
     "quietMonthlyValue": 618.75
+   },
+   "people": {
+    "served": 26,
+    "newClients": 7,
+    "byQuarter": {
+     "2026 Q4": 26
+    }
    }
   },
   "90": {
@@ -100,7 +122,30 @@
     "retentionRate": null,
     "activeClients": 26,
     "quietCount": 2,
+    "stopped": {
+     "count": 2,
+     "avgSessions": 1.5,
+     "median": 1.5,
+     "avgWeeks": 1.0,
+     "early": 2,
+     "earlyShare": 1.0,
+     "buckets": [
+      1,
+      1,
+      0,
+      0,
+      0
+     ]
+    },
     "quietMonthlyValue": 618.75
+   },
+   "people": {
+    "served": 32,
+    "newClients": 11,
+    "byQuarter": {
+     "2026 Q3": 22,
+     "2026 Q4": 30
+    }
    }
   },
   "365": {
@@ -151,7 +196,30 @@
     "retentionRate": null,
     "activeClients": 26,
     "quietCount": 2,
+    "stopped": {
+     "count": 2,
+     "avgSessions": 1.5,
+     "median": 1.5,
+     "avgWeeks": 1.0,
+     "early": 2,
+     "earlyShare": 1.0,
+     "buckets": [
+      1,
+      1,
+      0,
+      0,
+      0
+     ]
+    },
     "quietMonthlyValue": 618.75
+   },
+   "people": {
+    "served": 34,
+    "newClients": 11,
+    "byQuarter": {
+     "2026 Q3": 26,
+     "2026 Q4": 30
+    }
    }
   },
   "all": {
@@ -202,7 +270,30 @@
     "retentionRate": null,
     "activeClients": 26,
     "quietCount": 2,
+    "stopped": {
+     "count": 2,
+     "avgSessions": 1.5,
+     "median": 1.5,
+     "avgWeeks": 1.0,
+     "early": 2,
+     "earlyShare": 1.0,
+     "buckets": [
+      1,
+      1,
+      0,
+      0,
+      0
+     ]
+    },
     "quietMonthlyValue": 618.75
+   },
+   "people": {
+    "served": 34,
+    "newClients": 11,
+    "byQuarter": {
+     "2026 Q3": 26,
+     "2026 Q4": 30
+    }
    }
   }
  }

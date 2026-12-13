@@ -7,7 +7,7 @@ import { read, TD, files, reports, metrics, values, answerKey, close } from './h
 
 const TYPE_BY_FILE = {
   'attendance': 'attendance', 'outstanding-balances': 'outstandingBalances', 'client-invoice-aging': 'clientAging',
-  'income': 'income', 'client-details': 'clientDetails', 'appointment-status': 'appointmentStatus'
+  'income': 'income', 'client-details': 'clientDetails', 'appointment-status': 'appointmentStatus', 'client-demographics': 'clientDemographics'
 };
 
 test('every report file in every scenario is detected as the right report', async () => {
@@ -94,12 +94,23 @@ test('money, dates and statuses are read in every format the research found', ()
   assert.equal(s('Clinician Canceled'), 'clinician'); assert.equal(s('Cancelled'), 'canceled'); assert.equal(s('SHOW'), 'show'); assert.equal(s('Maybe'), null);
 });
 
-test('only the columns we need are kept: addresses, phones and emails are never read', async () => {
+test('only the columns we need are kept: addresses, phones, emails and insurance ID numbers are never read', async () => {
   const file = await read(path.join(TD, 'solo-12-months', 'client-details.csv'));
   const out = files.buildRecords(file);
   const keys = new Set(out.records.flatMap(r => Object.keys(r)));
-  for (const k of keys) assert.ok(['client', 'clinician', 'status', 'dateAdded', 'nextAppt', 'lastAppt', 'hasNextColumn'].includes(k), `unexpected field ${k}`);
+  for (const k of keys) assert.ok(['client', 'clinician', 'status', 'dateAdded', 'nextAppt', 'lastAppt', 'hasNextColumn', 'payer'].includes(k), `unexpected field ${k}`);
   assert.ok(!JSON.stringify(out.records).includes('@example.com'));
+  assert.ok(!JSON.stringify(out.records).includes('TEST-0000'), 'insurance ID numbers must not be kept');
+  assert.ok(out.records.some(r => r.payer), 'the insurance company name is kept for the payer card');
+});
+
+test('demographics: only practice-level fields are kept; contact, relationship, employment and ZIP are never read', async () => {
+  const file = await read(path.join(TD, 'demo-group', 'client-demographics.csv'));
+  const out = files.buildRecords(file);
+  const keys = new Set(out.records.flatMap(r => Object.keys(r)));
+  for (const k of keys) assert.ok(['client', 'dob', 'age', 'sex', 'gender', 'race', 'language', 'city'].includes(k), `unexpected field ${k}`);
+  const text = JSON.stringify(out.records);
+  for (const never of ['Married', 'Partnered', 'Employed', 'Retired', '00000']) assert.ok(!text.includes(never), `${never} should not be read`);
 });
 
 test('a file with unknown column names is guessed from its values', async () => {

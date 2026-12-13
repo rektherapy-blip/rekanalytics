@@ -26,6 +26,21 @@ Every judgment call made while building Practice Insights, and why. This file is
 - **The 10% benchmark is worded "Many practice coaches aim for under 10%"**, not as a rule, because the sources are coaching blogs.
 - **The Overview story picks the strongest finding from each tab first**, so one tab with many findings can't crowd the others out.
 
+- **"Sessions before stopping"** counts completed sessions for clients who started at least 28 days into the data and have had no appointment of any kind for 60 days before the latest appointment, and nothing booked ahead. It needs at least 5 such clients. It is labeled as how long clients stay, not how well therapy went, because many clients end once they've got what they came for. Clients who are still coming aren't counted, so the number leans short in a young practice; the card says so.
+- **Retention by clinician** uses the same rule as practice retention (4 or more sessions within 12 weeks, new clients who started in the date range) and shows only clinicians with at least 5 eligible new clients. It never feeds the Overview story, and the card says to treat a gap as a question to talk through, not a score.
+- **What each insurance company pays** joins insurance payments in the Appointment status report (the second Paid/Unpaid pair) to the Primary insurance column in Client details. Insurance ID is never read. A payer needs at least 5 paid sessions before we compare it. The demo uses made-up payer names.
+- **Clinician utilization against target** already existed (the Fill column and "Room in your schedule"), and so did the client versus insurance split ("Where your money comes from"), so we didn't add duplicates.
+
+## Who you serve (demographics)
+
+- **Counts only, never individual clients.** The tab has no client rows and never shows names, even with Show names on. It reads only Age or Date of birth, Sex, Gender identity, Race, Preferred language and City from the Client demographics report. Contact, relationship status, employment status, street address and ZIP are never read.
+- **No diagnoses or outcomes**, ever. They aren't in these exports and are the most sensitive data a practice holds.
+- **"Clients served" means a client with at least one completed session in the date range** (and for the chosen clinician, when one is picked). Age is worked out from date of birth as of the latest appointment, falling back to the Age column.
+- **Small groups on screen.** Ryan asked us to show real counts for every group, including small ones, because a solo wants to see who they're starting to attract. Groups under 5 clients are marked with "too few to read a trend", and the card explains that small groups are a snapshot.
+- **Small groups in the PDF.** The PDF is what gets shared, so groups under 5 show as "fewer than 5" by default. When only one group is that small, the next smallest shows as "not shown", so the small one can't be worked out from the total. This is an open question for Ryan.
+- **Fields the export lacks are named, not guessed.** If the report has no Race column, for example, the tab says so. Without the demographics report, the tab still shows clients served by quarter and says which report adds the rest (it's on Essential and Plus).
+- **Cities**: top 8, then "Other cities". Demographics never feed the Overview story.
+
 ## Reading files
 
 - **Reports are detected by their column headers, not file names.** Clinicians rename files.

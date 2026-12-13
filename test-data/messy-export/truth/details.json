@@ -6,7 +6,8 @@
 "clinician": "Clinician Ash",
 "last": "2026-08-25",
 "next": null,
-"status": "Inactive"
+"status": "Inactive",
+"payer": null
 },
 {
 "client": "Test Client A002",
@@ -15,7 +16,8 @@
 "clinician": "Clinician Ash",
 "last": "2026-11-17",
 "next": null,
-"status": "Active"
+"status": "Active",
+"payer": "Lakeshore Care Plan"
 },
 {
 "client": "Test Client A003",
@@ -24,7 +26,8 @@
 "clinician": "Clinician Ash",
 "last": "2026-11-24",
 "next": null,
-"status": "Active"
+"status": "Active",
+"payer": "Prairie Benefits"
 },
 {
 "client": "Test Client A004",
@@ -33,7 +36,8 @@
 "clinician": "Clinician Ash",
 "last": "2026-11-23",
 "next": null,
-"status": "Active"
+"status": "Active",
+"payer": "Northwind Health"
 },
 {
 "client": "Test Client A005",
@@ -42,7 +46,8 @@
 "clinician": "Clinician Ash",
 "last": "2026-09-25",
 "next": null,
-"status": "Inactive"
+"status": "Inactive",
+"payer": "Summit Mutual"
 },
 {
 "client": "Test Client A006",
@@ -51,7 +56,8 @@
 "clinician": "Clinician Ash",
 "last": "2026-08-04",
 "next": null,
-"status": "Inactive"
+"status": "Inactive",
+"payer": null
 },
 {
 "client": "Test Client A007",
@@ -60,7 +66,8 @@
 "clinician": "Clinician Ash",
 "last": "2026-12-10",
 "next": null,
-"status": "Active"
+"status": "Active",
+"payer": null
 },
 {
 "client": "Test Client A008",
@@ -69,7 +76,8 @@
 "clinician": "Clinician Ash",
 "last": "2026-08-24",
 "next": null,
-"status": "Inactive"
+"status": "Inactive",
+"payer": null
 },
 {
 "client": "Test Client A009",
@@ -78,7 +86,8 @@
 "clinician": "Clinician Ash",
 "last": "2026-10-09",
 "next": null,
-"status": "Inactive"
+"status": "Inactive",
+"payer": "Summit Mutual"
 },
 {
 "client": "Test Client A010",
@@ -87,7 +96,8 @@
 "clinician": "Clinician Ash",
 "last": "2026-11-26",
 "next": null,
-"status": "Active"
+"status": "Active",
+"payer": null
 },
 {
 "client": "Test Client A011",
@@ -96,7 +106,8 @@
 "clinician": "Clinician Ash",
 "last": "2026-12-04",
 "next": null,
-"status": "Active"
+"status": "Active",
+"payer": null
 },
 {
 "client": "Test Client A012",
@@ -105,7 +116,8 @@
 "clinician": "Clinician Ash",
 "last": "2026-09-22",
 "next": null,
-"status": "Inactive"
+"status": "Inactive",
+"payer": null
 },
 {
 "client": "Test Client A013",
@@ -114,7 +126,8 @@
 "clinician": "Clinician Ash",
 "last": "2026-12-03",
 "next": null,
-"status": "Active"
+"status": "Active",
+"payer": "Summit Mutual"
 },
 {
 "client": "Test Client A014",
@@ -123,7 +136,8 @@
 "clinician": "Clinician Ash",
 "last": "2026-12-09",
 "next": null,
-"status": "Active"
+"status": "Active",
+"payer": "Lakeshore Care Plan"
 },
 {
 "client": "Test Client A015",
@@ -132,7 +146,8 @@
 "clinician": "Clinician Ash",
 "last": "2026-08-17",
 "next": null,
-"status": "Inactive"
+"status": "Inactive",
+"payer": "Prairie Benefits"
 },
 {
 "client": "Test Client A016",
@@ -141,7 +156,8 @@
 "clinician": "Clinician Ash",
 "last": "2026-12-11",
 "next": null,
-"status": "Active"
+"status": "Active",
+"payer": null
 },
 {
 "client": "Test Client A017",
@@ -150,7 +166,8 @@
 "clinician": "Clinician Ash",
 "last": "2026-09-29",
 "next": null,
-"status": "Inactive"
+"status": "Inactive",
+"payer": "Summit Mutual"
 },
 {
 "client": "Test Client A018",
@@ -159,7 +176,8 @@
 "clinician": "Clinician Ash",
 "last": "2026-06-23",
 "next": null,
-"status": "Inactive"
+"status": "Inactive",
+"payer": "Lakeshore Care Plan"
 },
 {
 "client": "Test Client A019",
@@ -168,7 +186,8 @@
 "clinician": "Clinician Ash",
 "last": "2026-06-30",
 "next": null,
-"status": "Inactive"
+"status": "Inactive",
+"payer": null
 },
 {
 "client": "Test Client A020",
@@ -177,7 +196,8 @@
 "clinician": "Clinician Ash",
 "last": "2026-06-22",
 "next": null,
-"status": "Inactive"
+"status": "Inactive",
+"payer": "Northwind Health"
 },
 {
 "client": "Test Client A021",
@@ -186,7 +206,8 @@
 "clinician": "Clinician Ash",
 "last": "2026-11-09",
 "next": null,
-"status": "Active"
+"status": "Active",
+"payer": null
 },
 {
 "client": "Test Client A022",
@@ -195,7 +216,8 @@
 "clinician": "Clinician Ash",
 "last": "2026-10-20",
 "next": null,
-"status": "Active"
+"status": "Active",
+"payer": null
 },
 {
 "client": "Test Client A023",
@@ -204,7 +226,8 @@
 "clinician": "Clinician Ash",
 "last": "2026-10-14",
 "next": null,
-"status": "Active"
+"status": "Active",
+"payer": null
 },
 {
 "client": "Test Client A024",
@@ -213,7 +236,8 @@
 "clinician": "Clinician Ash",
 "last": "2026-12-10",
 "next": null,
-"status": "Active"
+"status": "Active",
+"payer": null
 },
 {
 "client": "Test Client A025",
@@ -222,7 +246,8 @@
 "clinician": "Clinician Ash",
 "last": "2026-08-27",
 "next": null,
-"status": "Inactive"
+"status": "Inactive",
+"payer": null
 },
 {
 "client": "Test Client A026",
@@ -231,7 +256,8 @@
 "clinician": "Clinician Ash",
 "last": "2026-12-04",
 "next": null,
-"status": "Active"
+"status": "Active",
+"payer": "Lakeshore Care Plan"
 },
 {
 "client": "Test Client A027",
@@ -240,7 +266,8 @@
 "clinician": "Clinician Ash",
 "last": "2026-12-04",
 "next": null,
-"status": "Active"
+"status": "Active",
+"payer": "Prairie Benefits"
 },
 {
 "client": "Test Client A028",
@@ -249,7 +276,8 @@
 "clinician": "Clinician Ash",
 "last": "2026-12-08",
 "next": null,
-"status": "Active"
+"status": "Active",
+"payer": "Northwind Health"
 },
 {
 "client": "Test Client A029",
@@ -258,7 +286,8 @@
 "clinician": "Clinician Ash",
 "last": "2026-12-07",
 "next": null,
-"status": "Active"
+"status": "Active",
+"payer": "Summit Mutual"
 },
 {
 "client": "Test Client A030",
@@ -267,7 +296,8 @@
 "clinician": "Clinician Ash",
 "last": "2026-10-06",
 "next": null,
-"status": "Inactive"
+"status": "Inactive",
+"payer": null
 },
 {
 "client": "Test Client A031",
@@ -276,7 +306,8 @@
 "clinician": "Clinician Ash",
 "last": "2026-09-23",
 "next": null,
-"status": "Inactive"
+"status": "Inactive",
+"payer": null
 },
 {
 "client": "Test Client A032",
@@ -285,7 +316,8 @@
 "clinician": "Clinician Ash",
 "last": "2026-11-19",
 "next": null,
-"status": "Active"
+"status": "Active",
+"payer": "Northwind Health"
 },
 {
 "client": "Test Client A033",
@@ -294,7 +326,8 @@
 "clinician": "Clinician Ash",
 "last": "2026-10-15",
 "next": null,
-"status": "Active"
+"status": "Active",
+"payer": null
 },
 {
 "client": "Test Client A034",
@@ -303,7 +336,8 @@
 "clinician": "Clinician Ash",
 "last": "2026-10-14",
 "next": null,
-"status": "Active"
+"status": "Active",
+"payer": "Lakeshore Care Plan"
 },
 {
 "client": "Test Client A035",
@@ -312,7 +346,8 @@
 "clinician": "Clinician Ash",
 "last": "2026-12-01",
 "next": null,
-"status": "Active"
+"status": "Active",
+"payer": null
 },
 {
 "client": "Test Client A036",
@@ -321,7 +356,8 @@
 "clinician": "Clinician Ash",
 "last": "2026-12-02",
 "next": null,
-"status": "Active"
+"status": "Active",
+"payer": "Northwind Health"
 },
 {
 "client": "Test Client A037",
@@ -330,7 +366,8 @@
 "clinician": "Clinician Ash",
 "last": "2026-11-17",
 "next": null,
-"status": "Active"
+"status": "Active",
+"payer": "Summit Mutual"
 },
 {
 "client": "Test Client A038",
@@ -339,7 +376,8 @@
 "clinician": "Clinician Ash",
 "last": "2026-12-01",
 "next": null,
-"status": "Active"
+"status": "Active",
+"payer": "Lakeshore Care Plan"
 },
 {
 "client": "Test Client A039",
@@ -348,7 +386,8 @@
 "clinician": "Clinician Ash",
 "last": "2026-12-11",
 "next": null,
-"status": "Active"
+"status": "Active",
+"payer": "Prairie Benefits"
 },
 {
 "client": "Test Client A040",
@@ -357,7 +396,8 @@
 "clinician": "Clinician Ash",
 "last": "2026-12-10",
 "next": null,
-"status": "Active"
+"status": "Active",
+"payer": "Northwind Health"
 },
 {
 "client": "Test Client A041",
@@ -366,7 +406,8 @@
 "clinician": "Clinician Ash",
 "last": null,
 "next": null,
-"status": "Prospective"
+"status": "Prospective",
+"payer": null
 },
 {
 "client": "Test Client A042",
@@ -375,7 +416,8 @@
 "clinician": "Clinician Ash",
 "last": null,
 "next": null,
-"status": "Prospective"
+"status": "Prospective",
+"payer": null
 },
 {
 "client": "Test Client A043",
@@ -384,7 +426,8 @@
 "clinician": "Clinician Ash",
 "last": "2026-12-10",
 "next": null,
-"status": "Active"
+"status": "Active",
+"payer": "Prairie Benefits"
 },
 {
 "client": "Test Client B044",
@@ -393,7 +436,8 @@
 "clinician": "Clinician Birch",
 "last": "2026-09-24",
 "next": null,
-"status": "Inactive"
+"status": "Inactive",
+"payer": null
 },
 {
 "client": "Test Client B045",
@@ -402,7 +446,8 @@
 "clinician": "Clinician Birch",
 "last": "2026-11-30",
 "next": null,
-"status": "Active"
+"status": "Active",
+"payer": null
 },
 {
 "client": "Test Client B046",
@@ -411,7 +456,8 @@
 "clinician": "Clinician Birch",
 "last": "2026-09-11",
 "next": null,
-"status": "Inactive"
+"status": "Inactive",
+"payer": "Lakeshore Care Plan"
 },
 {
 "client": "Test Client B047",
@@ -420,7 +466,8 @@
 "clinician": "Clinician Birch",
 "last": "2026-12-10",
 "next": null,
-"status": "Active"
+"status": "Active",
+"payer": "Prairie Benefits"
 },
 {
 "client": "Test Client B048",
@@ -429,7 +476,8 @@
 "clinician": "Clinician Birch",
 "last": "2026-11-19",
 "next": null,
-"status": "Active"
+"status": "Active",
+"payer": null
 },
 {
 "client": "Test Client B049",
@@ -438,7 +486,8 @@
 "clinician": "Clinician Birch",
 "last": "2026-12-08",
 "next": null,
-"status": "Active"
+"status": "Active",
+"payer": null
 },
 {
 "client": "Test Client B050",
@@ -447,7 +496,8 @@
 "clinician": "Clinician Birch",
 "last": "2026-12-08",
 "next": null,
-"status": "Active"
+"status": "Active",
+"payer": null
 },
 {
 "client": "Test Client B051",
@@ -456,7 +506,8 @@
 "clinician": "Clinician Birch",
 "last": "2026-08-06",
 "next": null,
-"status": "Inactive"
+"status": "Inactive",
+"payer": "Prairie Benefits"
 },
 {
 "client": "Test Client B052",
@@ -465,7 +516,8 @@
 "clinician": "Clinician Birch",
 "last": "2026-09-02",
 "next": null,
-"status": "Inactive"
+"status": "Inactive",
+"payer": "Northwind Health"
 },
 {
 "client": "Test Client B053",
@@ -474,7 +526,8 @@
 "clinician": "Clinician Birch",
 "last": "2026-06-30",
 "next": null,
-"status": "Inactive"
+"status": "Inactive",
+"payer": "Summit Mutual"
 },
 {
 "client": "Test Client B054",
@@ -483,7 +536,8 @@
 "clinician": "Clinician Birch",
 "last": "2026-12-02",
 "next": null,
-"status": "Active"
+"status": "Active",
+"payer": null
 },
 {
 "client": "Test Client B055",
@@ -492,7 +546,8 @@
 "clinician": "Clinician Birch",
 "last": "2026-12-11",
 "next": null,
-"status": "Active"
+"status": "Active",
+"payer": null
 },
 {
 "client": "Test Client B056",
@@ -501,7 +556,8 @@
 "clinician": "Clinician Birch",
 "last": "2026-12-11",
 "next": null,
-"status": "Active"
+"status": "Active",
+"payer": null
 },
 {
 "client": "Test Client B057",
@@ -510,7 +566,8 @@
 "clinician": "Clinician Birch",
 "last": "2026-09-29",
 "next": null,
-"status": "Inactive"
+"status": "Inactive",
+"payer": null
 },
 {
 "client": "Test Client B058",
@@ -519,7 +576,8 @@
 "clinician": "Clinician Birch",
 "last": "2026-12-11",
 "next": null,
-"status": "Active"
+"status": "Active",
+"payer": "Lakeshore Care Plan"
 },
 {
 "client": "Test Client B059",
@@ -528,7 +586,8 @@
 "clinician": "Clinician Birch",
 "last": "2026-12-10",
 "next": null,
-"status": "Active"
+"status": "Active",
+"payer": null
 },
 {
 "client": "Test Client B060",
@@ -537,7 +596,8 @@
 "clinician": "Clinician Birch",
 "last": "2026-11-23",
 "next": null,
-"status": "Active"
+"status": "Active",
+"payer": "Northwind Health"
 },
 {
 "client": "Test Client B061",
@@ -546,7 +606,8 @@
 "clinician": "Clinician Birch",
 "last": "2026-08-20",
 "next": null,
-"status": "Inactive"
+"status": "Inactive",
+"payer": null
 },
 {
 "client": "Test Client B062",
@@ -555,7 +616,8 @@
 "clinician": "Clinician Birch",
 "last": "2026-08-25",
 "next": null,
-"status": "Inactive"
+"status": "Inactive",
+"payer": null
 },
 {
 "client": "Test Client B063",
@@ -564,7 +626,8 @@
 "clinician": "Clinician Birch",
 "last": "2026-08-31",
 "next": null,
-"status": "Inactive"
+"status": "Inactive",
+"payer": null
 },
 {
 "client": "Test Client B064",
@@ -573,7 +636,8 @@
 "clinician": "Clinician Birch",
 "last": "2026-12-10",
 "next": null,
-"status": "Active"
+"status": "Active",
+"payer": null
 },
 {
 "client": "Test Client B065",
@@ -582,7 +646,8 @@
 "clinician": "Clinician Birch",
 "last": "2026-11-19",
 "next": null,
-"status": "Active"
+"status": "Active",
+"payer": null
 },
 {
 "client": "Test Client B066",
@@ -591,7 +656,8 @@
 "clinician": "Clinician Birch",
 "last": "2026-10-12",
 "next": null,
-"status": "Active"
+"status": "Active",
+"payer": null
 },
 {
 "client": "Test Client B067",
@@ -600,7 +666,8 @@
 "clinician": "Clinician Birch",
 "last": "2026-12-11",
 "next": null,
-"status": "Active"
+"status": "Active",
+"payer": null
 },
 {
 "client": "Test Client B068",
@@ -609,7 +676,8 @@
 "clinician": "Clinician Birch",
 "last": "2026-12-08",
 "next": null,
-"status": "Active"
+"status": "Active",
+"payer": null
 },
 {
 "client": "Test Client B069",
@@ -618,7 +686,8 @@
 "clinician": "Clinician Birch",
 "last": "2026-10-29",
 "next": null,
-"status": "Active"
+"status": "Active",
+"payer": null
 },
 {
 "client": "Test Client B070",
@@ -627,7 +696,8 @@
 "clinician": "Clinician Birch",
 "last": "2026-11-02",
 "next": null,
-"status": "Active"
+"status": "Active",
+"payer": "Lakeshore Care Plan"
 },
 {
 "client": "Test Client B071",
@@ -636,7 +706,8 @@
 "clinician": "Clinician Birch",
 "last": "2026-12-02",
 "next": null,
-"status": "Active"
+"status": "Active",
+"payer": null
 },
 {
 "client": "Test Client B072",
@@ -645,7 +716,8 @@
 "clinician": "Clinician Birch",
 "last": "2026-12-08",
 "next": null,
-"status": "Active"
+"status": "Active",
+"payer": "Northwind Health"
 },
 {
 "client": "Test Client B073",
@@ -654,7 +726,8 @@
 "clinician": "Clinician Birch",
 "last": "2026-12-08",
 "next": null,
-"status": "Active"
+"status": "Active",
+"payer": null
 },
 {
 "client": "Test Client B074",
@@ -663,7 +736,8 @@
 "clinician": "Clinician Birch",
 "last": "2026-12-11",
 "next": null,
-"status": "Active"
+"status": "Active",
+"payer": null
 },
 {
 "client": "Test Client B075",
@@ -672,6 +746,7 @@
 "clinician": "Clinician Birch",
 "last": null,
 "next": null,
-"status": "Inactive"
+"status": "Inactive",
+"payer": "Prairie Benefits"
 }
 ]

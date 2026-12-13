@@ -5,6 +5,29 @@ import { loadScenario, answerKey, close, metrics } from './helpers.mjs';
 
 const SETTINGS = { fee: 150, target: 25, lateFee: 75 };
 
+function checkStopped(got, exp, label) {
+  for (const f of ['count', 'avgSessions', 'median', 'avgWeeks', 'early', 'earlyShare']) close(got[f], exp[f], `${label} ${f}`);
+  if (got.buckets.map(b => b.count).join(',') !== exp.buckets.join(',')) throw new Error(`${label}: buckets differ`);
+}
+
+function checkPeople(got, exp, label) {
+  close(got.served, exp.served, `${label} served`);
+  close(got.newClients, exp.newClients, `${label} new clients`);
+  const q = Object.fromEntries(got.byQuarter.map(x => [x.quarter, x.clients]));
+  if (JSON.stringify(q) !== JSON.stringify(exp.byQuarter)) throw new Error(`${label}: quarters differ`);
+  for (const f of ['age', 'gender', 'race', 'language', 'city']) {
+    if (!(f in exp)) { if (got.demographics) throw new Error(`${label}: unexpected demographics`); continue; }
+    const rows = got.demographics[f].rows;
+    const g = Object.fromEntries(rows.map(r => [r.label, { count: r.count, pdfHidden: r.pdfHidden }]));
+    if (Object.keys(g).sort().join('|') !== Object.keys(exp[f]).sort().join('|')) throw new Error(`${label} ${f}: groups differ: ${Object.keys(g)} vs ${Object.keys(exp[f])}`);
+    for (const [name, e] of Object.entries(exp[f])) {
+      close(g[name].count, e.count, `${label} ${f} ${name}`);
+      if (g[name].pdfHidden !== e.pdfHidden) throw new Error(`${label} ${f} ${name}: PDF hiding differs`);
+      if (rows.find(r => r.label === name).small !== (e.count < 5)) throw new Error(`${label} ${f} ${name}: small flag wrong`);
+    }
+  }
+}
+
 function check(m, k, label) {
   const a = m.attendance;
   for (const s of ['show', 'noshow', 'late', 'canceled', 'clinician', 'total']) close(a.counts[s], k.counts[s], `${label} count ${s}`);
@@ -29,6 +52,13 @@ function check(m, k, label) {
   for (const f of ['newClients', 'dropEligible', 'dropped', 'dropoffRate', 'retEligible', 'retained', 'retentionRate', 'activeClients']) close(c[f], k.caseload[f], `${label} caseload ${f}`);
   close(c.quiet.count, k.caseload.quietCount, `${label} quiet count`);
   close(c.quiet.monthlyValue, k.caseload.quietMonthlyValue, `${label} quiet value`);
+  checkStopped(c.stopped, k.caseload.stopped, `${label} stopped`);
+  checkPeople(m.people, k.people, `${label} people`);
+  if (k.payers) {
+    const got = Object.fromEntries(m.money.payers.list.map(p => [p.payer, p]));
+    if (Object.keys(got).sort().join('|') !== Object.keys(k.payers).sort().join('|')) throw new Error(`${label}: payers differ`);
+    for (const [name, e] of Object.entries(k.payers)) for (const f of ['paidSessions', 'paid', 'unpaid', 'avgPaid']) close(got[name][f], e[f], `${label} payer ${name} ${f}`);
+  } else if (m.money.payers) throw new Error(`${label}: unexpected payers`);
   if (m.has.income) for (const f of ['gross', 'client', 'insurance', 'cardFees', 'net', 'monthCount', 'trend', 'projection3', 'partialMonth', 'grossPerSession']) {
     if (f in k.income) close(m.money.income[f], k.income[f], `${label} income ${f}`);
   }
@@ -38,7 +68,8 @@ function check(m, k, label) {
   if (k.byClinician && !m.clinician) {
     for (const row of m.byClinician) {
       const e = k.byClinician[row.name];
-      for (const f of ['shows', 'missedRate', 'lost', 'activeClients']) close(row[f], e[f], `${label} ${row.name} ${f}`);
+      for (const f of ['shows', 'missedRate', 'lost', 'activeClients', 'retEligible', 'retained', 'retentionRate']) close(row[f], e[f], `${label} ${row.name} ${f}`);
+      checkStopped(row.stopped, e.stopped, `${label} ${row.name} stopped`);
     }
   }
 }

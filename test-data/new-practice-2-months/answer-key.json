@@ -50,23 +50,145 @@
     "retentionRate": null,
     "activeClients": 13,
     "quietCount": 0,
+    "stopped": {
+     "count": 0,
+     "avgSessions": null,
+     "median": null,
+     "avgWeeks": null,
+     "early": 0,
+     "earlyShare": null,
+     "buckets": [
+      0,
+      0,
+      0,
+      0,
+      0
+     ]
+    },
     "quietMonthlyValue": 0.0
    },
+   "people": {
+    "served": 13,
+    "newClients": 6,
+    "byQuarter": {
+     "2026 Q4": 13
+    },
+    "age": {
+     "35 to 44": {
+      "count": 5,
+      "pdfHidden": false
+     },
+     "18 to 25": {
+      "count": 1,
+      "pdfHidden": true
+     },
+     "26 to 34": {
+      "count": 2,
+      "pdfHidden": true
+     },
+     "45 to 54": {
+      "count": 5,
+      "pdfHidden": false
+     }
+    },
+    "gender": {
+     "Man": {
+      "count": 3,
+      "pdfHidden": true
+     },
+     "Woman": {
+      "count": 9,
+      "pdfHidden": false
+     },
+     "Not recorded": {
+      "count": 1,
+      "pdfHidden": true
+     }
+    },
+    "race": {
+     "Black or African American": {
+      "count": 3,
+      "pdfHidden": true
+     },
+     "White": {
+      "count": 9,
+      "pdfHidden": false
+     },
+     "Asian": {
+      "count": 1,
+      "pdfHidden": true
+     }
+    },
+    "language": {
+     "English": {
+      "count": 11,
+      "pdfHidden": true
+     },
+     "Spanish": {
+      "count": 2,
+      "pdfHidden": true
+     }
+    },
+    "city": {
+     "Sampletown": {
+      "count": 8,
+      "pdfHidden": false
+     },
+     "Riverside Falls": {
+      "count": 2,
+      "pdfHidden": true
+     },
+     "Millbrook": {
+      "count": 1,
+      "pdfHidden": true
+     },
+     "Oak Hollow": {
+      "count": 2,
+      "pdfHidden": true
+     }
+    }
+   },
    "income": {
-    "gross": 4225.0,
+    "gross": 4214.0,
     "client": 3805.0,
-    "insurance": 420.0,
+    "insurance": 409.0,
     "cardFees": 119.86,
-    "net": 4105.139999999999,
+    "net": 4094.14,
     "monthCount": 2,
     "partialMonth": "2026-12",
     "trend": null,
     "projection3": null,
-    "grossPerSession": 96.02272727272727
+    "grossPerSession": 95.77272727272727
    },
    "fees": {
     "count": 37,
     "avgFee": 151.48648648648648
+   },
+   "payers": {
+    "Prairie Benefits": {
+     "paidSessions": 0,
+     "paid": 0.0,
+     "unpaid": 635.0,
+     "avgPaid": null
+    },
+    "Lakeshore Care Plan": {
+     "paidSessions": 0,
+     "paid": 0.0,
+     "unpaid": 221.0,
+     "avgPaid": null
+    },
+    "Summit Mutual": {
+     "paidSessions": 0,
+     "paid": 0.0,
+     "unpaid": 463.0,
+     "avgPaid": null
+    },
+    "Northwind Health": {
+     "paidSessions": 0,
+     "paid": 0.0,
+     "unpaid": 376.0,
+     "avgPaid": null
+    }
    },
    "collections": {
     "clientOwed": 955,
@@ -129,23 +251,145 @@
     "retentionRate": null,
     "activeClients": 13,
     "quietCount": 0,
+    "stopped": {
+     "count": 0,
+     "avgSessions": null,
+     "median": null,
+     "avgWeeks": null,
+     "early": 0,
+     "earlyShare": null,
+     "buckets": [
+      0,
+      0,
+      0,
+      0,
+      0
+     ]
+    },
     "quietMonthlyValue": 0.0
    },
+   "people": {
+    "served": 14,
+    "newClients": 6,
+    "byQuarter": {
+     "2026 Q4": 14
+    },
+    "age": {
+     "35 to 44": {
+      "count": 6,
+      "pdfHidden": false
+     },
+     "18 to 25": {
+      "count": 1,
+      "pdfHidden": true
+     },
+     "26 to 34": {
+      "count": 2,
+      "pdfHidden": true
+     },
+     "45 to 54": {
+      "count": 5,
+      "pdfHidden": false
+     }
+    },
+    "gender": {
+     "Man": {
+      "count": 3,
+      "pdfHidden": true
+     },
+     "Woman": {
+      "count": 10,
+      "pdfHidden": false
+     },
+     "Not recorded": {
+      "count": 1,
+      "pdfHidden": true
+     }
+    },
+    "race": {
+     "Black or African American": {
+      "count": 3,
+      "pdfHidden": true
+     },
+     "White": {
+      "count": 10,
+      "pdfHidden": false
+     },
+     "Asian": {
+      "count": 1,
+      "pdfHidden": true
+     }
+    },
+    "language": {
+     "English": {
+      "count": 12,
+      "pdfHidden": true
+     },
+     "Spanish": {
+      "count": 2,
+      "pdfHidden": true
+     }
+    },
+    "city": {
+     "Sampletown": {
+      "count": 8,
+      "pdfHidden": false
+     },
+     "Riverside Falls": {
+      "count": 3,
+      "pdfHidden": true
+     },
+     "Millbrook": {
+      "count": 1,
+      "pdfHidden": true
+     },
+     "Oak Hollow": {
+      "count": 2,
+      "pdfHidden": true
+     }
+    }
+   },
    "income": {
-    "gross": 4680.0,
+    "gross": 4669.0,
     "client": 4260.0,
-    "insurance": 420.0,
+    "insurance": 409.0,
     "cardFees": 134.19,
-    "net": 4545.8099999999995,
+    "net": 4534.8099999999995,
     "monthCount": 3,
     "partialMonth": "2026-12",
     "trend": null,
     "projection3": null,
-    "grossPerSession": 95.51020408163265
+    "grossPerSession": 95.28571428571429
    },
    "fees": {
     "count": 49,
     "avgFee": 154.69387755102042
+   },
+   "payers": {
+    "Summit Mutual": {
+     "paidSessions": 1,
+     "paid": 118.0,
+     "unpaid": 463.0,
+     "avgPaid": 118.0
+    },
+    "Northwind Health": {
+     "paidSessions": 1,
+     "paid": 140.0,
+     "unpaid": 376.0,
+     "avgPaid": 140.0
+    },
+    "Prairie Benefits": {
+     "paidSessions": 1,
+     "paid": 151.0,
+     "unpaid": 635.0,
+     "avgPaid": 151.0
+    },
+    "Lakeshore Care Plan": {
+     "paidSessions": 0,
+     "paid": 0.0,
+     "unpaid": 221.0,
+     "avgPaid": null
+    }
    },
    "collections": {
     "clientOwed": 955,
@@ -208,23 +452,145 @@
     "retentionRate": null,
     "activeClients": 13,
     "quietCount": 0,
+    "stopped": {
+     "count": 0,
+     "avgSessions": null,
+     "median": null,
+     "avgWeeks": null,
+     "early": 0,
+     "earlyShare": null,
+     "buckets": [
+      0,
+      0,
+      0,
+      0,
+      0
+     ]
+    },
     "quietMonthlyValue": 0.0
    },
+   "people": {
+    "served": 14,
+    "newClients": 6,
+    "byQuarter": {
+     "2026 Q4": 14
+    },
+    "age": {
+     "35 to 44": {
+      "count": 6,
+      "pdfHidden": false
+     },
+     "18 to 25": {
+      "count": 1,
+      "pdfHidden": true
+     },
+     "26 to 34": {
+      "count": 2,
+      "pdfHidden": true
+     },
+     "45 to 54": {
+      "count": 5,
+      "pdfHidden": false
+     }
+    },
+    "gender": {
+     "Man": {
+      "count": 3,
+      "pdfHidden": true
+     },
+     "Woman": {
+      "count": 10,
+      "pdfHidden": false
+     },
+     "Not recorded": {
+      "count": 1,
+      "pdfHidden": true
+     }
+    },
+    "race": {
+     "Black or African American": {
+      "count": 3,
+      "pdfHidden": true
+     },
+     "White": {
+      "count": 10,
+      "pdfHidden": false
+     },
+     "Asian": {
+      "count": 1,
+      "pdfHidden": true
+     }
+    },
+    "language": {
+     "English": {
+      "count": 12,
+      "pdfHidden": true
+     },
+     "Spanish": {
+      "count": 2,
+      "pdfHidden": true
+     }
+    },
+    "city": {
+     "Sampletown": {
+      "count": 8,
+      "pdfHidden": false
+     },
+     "Riverside Falls": {
+      "count": 3,
+      "pdfHidden": true
+     },
+     "Millbrook": {
+      "count": 1,
+      "pdfHidden": true
+     },
+     "Oak Hollow": {
+      "count": 2,
+      "pdfHidden": true
+     }
+    }
+   },
    "income": {
-    "gross": 4680.0,
+    "gross": 4669.0,
     "client": 4260.0,
-    "insurance": 420.0,
+    "insurance": 409.0,
     "cardFees": 134.19,
-    "net": 4545.8099999999995,
+    "net": 4534.8099999999995,
     "monthCount": 3,
     "partialMonth": "2026-12",
     "trend": null,
     "projection3": null,
-    "grossPerSession": 95.51020408163265
+    "grossPerSession": 95.28571428571429
    },
    "fees": {
     "count": 49,
     "avgFee": 154.69387755102042
+   },
+   "payers": {
+    "Summit Mutual": {
+     "paidSessions": 1,
+     "paid": 118.0,
+     "unpaid": 463.0,
+     "avgPaid": 118.0
+    },
+    "Northwind Health": {
+     "paidSessions": 1,
+     "paid": 140.0,
+     "unpaid": 376.0,
+     "avgPaid": 140.0
+    },
+    "Prairie Benefits": {
+     "paidSessions": 1,
+     "paid": 151.0,
+     "unpaid": 635.0,
+     "avgPaid": 151.0
+    },
+    "Lakeshore Care Plan": {
+     "paidSessions": 0,
+     "paid": 0.0,
+     "unpaid": 221.0,
+     "avgPaid": null
+    }
    },
    "collections": {
     "clientOwed": 955,
@@ -287,23 +653,145 @@
     "retentionRate": null,
     "activeClients": 13,
     "quietCount": 0,
+    "stopped": {
+     "count": 0,
+     "avgSessions": null,
+     "median": null,
+     "avgWeeks": null,
+     "early": 0,
+     "earlyShare": null,
+     "buckets": [
+      0,
+      0,
+      0,
+      0,
+      0
+     ]
+    },
     "quietMonthlyValue": 0.0
    },
+   "people": {
+    "served": 14,
+    "newClients": 6,
+    "byQuarter": {
+     "2026 Q4": 14
+    },
+    "age": {
+     "35 to 44": {
+      "count": 6,
+      "pdfHidden": false
+     },
+     "18 to 25": {
+      "count": 1,
+      "pdfHidden": true
+     },
+     "26 to 34": {
+      "count": 2,
+      "pdfHidden": true
+     },
+     "45 to 54": {
+      "count": 5,
+      "pdfHidden": false
+     }
+    },
+    "gender": {
+     "Man": {
+      "count": 3,
+      "pdfHidden": true
+     },
+     "Woman": {
+      "count": 10,
+      "pdfHidden": false
+     },
+     "Not recorded": {
+      "count": 1,
+      "pdfHidden": true
+     }
+    },
+    "race": {
+     "Black or African American": {
+      "count": 3,
+      "pdfHidden": true
+     },
+     "White": {
+      "count": 10,
+      "pdfHidden": false
+     },
+     "Asian": {
+      "count": 1,
+      "pdfHidden": true
+     }
+    },
+    "language": {
+     "English": {
+      "count": 12,
+      "pdfHidden": true
+     },
+     "Spanish": {
+      "count": 2,
+      "pdfHidden": true
+     }
+    },
+    "city": {
+     "Sampletown": {
+      "count": 8,
+      "pdfHidden": false
+     },
+     "Riverside Falls": {
+      "count": 3,
+      "pdfHidden": true
+     },
+     "Millbrook": {
+      "count": 1,
+      "pdfHidden": true
+     },
+     "Oak Hollow": {
+      "count": 2,
+      "pdfHidden": true
+     }
+    }
+   },
    "income": {
-    "gross": 4680.0,
+    "gross": 4669.0,
     "client": 4260.0,
-    "insurance": 420.0,
+    "insurance": 409.0,
     "cardFees": 134.19,
-    "net": 4545.8099999999995,
+    "net": 4534.8099999999995,
     "monthCount": 3,
     "partialMonth": "2026-12",
     "trend": null,
     "projection3": null,
-    "grossPerSession": 95.51020408163265
+    "grossPerSession": 95.28571428571429
    },
    "fees": {
     "count": 49,
     "avgFee": 154.69387755102042
+   },
+   "payers": {
+    "Summit Mutual": {
+     "paidSessions": 1,
+     "paid": 118.0,
+     "unpaid": 463.0,
+     "avgPaid": 118.0
+    },
+    "Northwind Health": {
+     "paidSessions": 1,
+     "paid": 140.0,
+     "unpaid": 376.0,
+     "avgPaid": 140.0
+    },
+    "Prairie Benefits": {
+     "paidSessions": 1,
+     "paid": 151.0,
+     "unpaid": 635.0,
+     "avgPaid": 151.0
+    },
+    "Lakeshore Care Plan": {
+     "paidSessions": 0,
+     "paid": 0.0,
+     "unpaid": 221.0,
+     "avgPaid": null
+    }
    },
    "collections": {
     "clientOwed": 955,

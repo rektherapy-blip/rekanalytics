@@ -24,6 +24,18 @@ SERVICES = {  # code: (fee, insurance allowed amount)
     '90847': (160, 120),  # family / couples session
 }
 
+# Made-up insurance companies. What each pays is a share of the allowed amount above.
+PAYERS = [('Northwind Health', 1.0), ('Summit Mutual', 0.84), ('Lakeshore Care Plan', 0.93), ('Prairie Benefits', 1.08)]
+
+def payer_of(client, insured):
+    if not insured:
+        return None
+    return PAYERS[int(''.join(ch for ch in client if ch.isdigit()) or 0) % len(PAYERS)][0]
+
+def ins_amount(code, client):
+    mult = dict(PAYERS)[payer_of(client, True)]
+    return round(SERVICES[code][1] * mult)
+
 def money(x):
     return '${:,.2f}'.format(x)
 
@@ -123,7 +135,7 @@ def simulate(seed, start, end, clinicians, weekly_new, fee_scale=1.0, insurance_
             clients[name] = {'client': name, 'clinician': cname, 'insured': insured, 'added': added.isoformat(),
                              'last_show': last_show.isoformat() if last_show else None,
                              'next': future.isoformat() if future and future <= end + dt.timedelta(days=21) else None,
-                             'couples': couples}
+                             'couples': couples, 'specialty': specialty}
     appts.sort(key=lambda a: (a['date'], a['clinician'], a['client']))
     return appts, clients, rng
 
@@ -141,8 +153,10 @@ def build_reports(appts, clients, rng, end, group, card_rate=0.0315, collect_lag
         if a['status'] == 'Show':
             if a['insured']:
                 copay = 30
-                ins = SERVICES[a['code']][1]
+                ins = ins_amount(a['code'], a['client'])
                 pay_client_day, pay_ins_day = d, d + dt.timedelta(days=collect_lag_days + rng.randint(0, 25))
+                a['ins_paid'] = ins if pay_ins_day <= end else 0
+                a['ins_due'] = ins
             else:
                 copay, ins = a['fee'], 0
                 pay_client_day, pay_ins_day = d, None
@@ -211,9 +225,11 @@ def build_reports(appts, clients, rng, end, group, card_rate=0.0315, collect_lag
             status = rng.choice(['Inactive', 'Prospective'])
         details.append({'client': c, 'clientType': 'Couple' if info['couples'] else 'Adult', 'added': info['added'],
                         'clinician': info['clinician'] if group else None, 'last': last,
-                        'next': info['next'] if status == 'Active' else None, 'status': status})
+                        'next': info['next'] if status == 'Active' else None, 'status': status,
+                        'payer': payer_of(c, info['insured'])})
     fees = [{'date': a['date'], 'client': a['client'], 'clinician': a['clinician'] if group else None,
-             'code': a['code'], 'fee': a['fee'], 'insured': a['insured']} for a in appts if a['status'] == 'Show']
+             'code': a['code'], 'fee': a['fee'], 'insured': a['insured'],
+             'insPaid': a.get('ins_paid', 0), 'insUnpaid': a.get('ins_due', 0) - a.get('ins_paid', 0)} for a in appts if a['status'] == 'Show']
     return {'income': inc_rows, 'balances': bal_rows, 'aging': aging_rows, 'details': details, 'fees': fees}
 
 # ------------------------------------------------------------------ writers
@@ -262,18 +278,54 @@ def details_table(details, group):
     for i, d in enumerate(details):
         f = lambda x: us_date(dt.date.fromisoformat(x)) if x else ''
         rows.append([d['client'], d['clientType'], f(d['added'])] + ([d['clinician']] if group else []) +
-                    [f(d['last']), f(d['next']), '123 Example St', 'Sampletown', 'NE', '00000', '555-0100', f'test.client{i}@example.com', '', '', d['status']])
+                    [f(d['last']), f(d['next']), '123 Example St', 'Sampletown', 'NE', '00000', '555-0100', f'test.client{i}@example.com', d.get('payer') or '', 'TEST-0000' if d.get('payer') else '', d['status']])
     return head, rows
 
 def fees_table(fees, group):
     head = ['Date of service', 'Client', 'Clinician', 'Service code', 'Rate per unit', 'Units', 'Total fee', 'Status', 'Charge', 'Uninvoiced', 'Paid', 'Unpaid', 'Status', 'Charge', 'Paid', 'Write Off', 'Unpaid']
     rows = []
     for f in fees:
-        ins_amt = SERVICES[f['code']][1] if f['insured'] else 0
+        ins_amt = f['insPaid'] + f['insUnpaid'] if f['insured'] else 0
         client_amt = 30 if f['insured'] else f['fee']
+        ins_status = '--' if not f['insured'] else ('Paid' if f['insUnpaid'] == 0 else 'Unpaid')
         rows.append([us_date(dt.date.fromisoformat(f['date'])), f['client'], f['clinician'] or 'Clinician Ash', f['code'], money(f['fee']), '1', money(f['fee']),
                      'Paid', money(client_amt), money(0), money(client_amt), money(0),
-                     'Paid' if f['insured'] else '--', money(ins_amt), money(ins_amt), money(0), money(0)])
+                     ins_status, money(ins_amt), money(f['insPaid']), money(0), money(f['insUnpaid'])])
+    return head, rows
+
+def demographics(clients, end):
+    """Made-up demographics for every client, as the Client demographics report would list them.
+    Uses its own random generator so the other reports don't change."""
+    rng = random.Random(len(clients) * 7919)
+    out = []
+    pick = lambda opts: rng.choices([o for o, _ in opts], [w for _, w in opts])[0]
+    for c, info in sorted(clients.items()):
+        if info.get('specialty') == 'child':
+            age = rng.randint(6, 17)
+        elif info.get('couples'):
+            age = rng.randint(26, 62)
+        else:
+            age = int(min(max(rng.gauss(36, 12), 18), 82))
+        born = end - dt.timedelta(days=age * 365 + rng.randint(0, 364))
+        age_now = end.year - born.year - ((end.month, end.day) < (born.month, born.day))
+        sex = pick([('Female', 62), ('Male', 36), ('', 2)])
+        gender = pick([('Woman', 58), ('Man', 34), ('Non-binary', 4), ('Prefer not to say', 2), ('', 2)])
+        if gender == 'Woman' and sex == 'Male': gender = 'Man'
+        if gender == 'Man' and sex == 'Female': gender = 'Woman'
+        race = pick([('White', 58), ('Black or African American', 13), ('Asian', 7), ('Hispanic or Latino', 12), ('Two or more races', 4),
+                     ('American Indian or Alaska Native', 1), ('Prefer not to say', 2), ('', 3)])
+        lang = pick([('English', 88), ('Spanish', 8), ('Vietnamese', 1), ('', 3)])
+        city = pick([('Sampletown', 46), ('Riverside Falls', 22), ('Oak Hollow', 14), ('Millbrook', 9), ('Cedar Point', 4), ('Lakeview', 3), ('', 2)])
+        missing_age = rng.random() < 0.04
+        out.append({'client': c, 'age': None if missing_age else age_now, 'dob': None if missing_age else born.isoformat(),
+                    'sex': sex, 'gender': gender, 'race': race, 'language': lang, 'city': city,
+                    'relationship': rng.choice(['Single', 'Married', 'Partnered', '']), 'employment': rng.choice(['Employed', 'Student', 'Retired', ''])})
+    return out
+
+def demographics_table(demo):
+    head = ['Client', 'Contact', 'Age', 'Date of Birth', 'Sex', 'Gender Identity', 'Race', 'Relationship Status', 'Employment Status', 'Preferred Language', 'City', 'ZIP']
+    rows = [[d['client'], '', '' if d['age'] is None else str(d['age']), us_date(dt.date.fromisoformat(d['dob'])) if d['dob'] else '', d['sex'], d['gender'], d['race'],
+             d['relationship'], d['employment'], d['language'], d['city'], '00000'] for d in demo]
     return head, rows
 
 def write_csv(path, head, rows, pre=None, post=None):
@@ -308,6 +360,7 @@ def write_truth(folder, appts, rep, settings_note=None):
     if rep:
         dump('income', rep['income']); dump('balances', rep['balances']); dump('aging', rep['aging'])
         dump('details', rep['details']); dump('fees', rep['fees'])
+        if 'demographics' in rep: dump('demographics', rep['demographics'])
 
 def write_scenario(name, appts, clients, rng, end, group, with_times=False, formats=('csv', 'xlsx'), reports=True):
     folder = os.path.join(OUT, name); os.makedirs(folder, exist_ok=True)
@@ -317,6 +370,8 @@ def write_scenario(name, appts, clients, rng, end, group, with_times=False, form
         tables.update({'outstanding-balances': bal_table(rep['balances'], group), 'client-invoice-aging': aging_table(rep['aging'], group),
                        'income': income_table(rep['income']), 'client-details': details_table(rep['details'], group),
                        'appointment-status': fees_table(rep['fees'], group)})
+        rep['demographics'] = demographics(clients, end)
+        tables['client-demographics'] = demographics_table(rep['demographics'])
     for t, (head, rows) in tables.items():
         if 'csv' in formats: write_csv(os.path.join(folder, t + '.csv'), head, rows)
         if 'xlsx' in formats: write_xlsx(os.path.join(folder, t + '.xlsx'), head, rows)

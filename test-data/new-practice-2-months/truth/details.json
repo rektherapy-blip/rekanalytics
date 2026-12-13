@@ -6,7 +6,8 @@
 "clinician": null,
 "last": "2026-12-11",
 "next": null,
-"status": "Active"
+"status": "Active",
+"payer": "Summit Mutual"
 },
 {
 "client": "Test Client A002",
@@ -15,7 +16,8 @@
 "clinician": null,
 "last": "2026-12-07",
 "next": null,
-"status": "Active"
+"status": "Active",
+"payer": null
 },
 {
 "client": "Test Client A003",
@@ -24,7 +26,8 @@
 "clinician": null,
 "last": "2026-12-03",
 "next": null,
-"status": "Active"
+"status": "Active",
+"payer": null
 },
 {
 "client": "Test Client A004",
@@ -33,7 +36,8 @@
 "clinician": null,
 "last": "2026-11-03",
 "next": null,
-"status": "Active"
+"status": "Active",
+"payer": "Northwind Health"
 },
 {
 "client": "Test Client A005",
@@ -42,7 +46,8 @@
 "clinician": null,
 "last": "2026-12-11",
 "next": null,
-"status": "Active"
+"status": "Active",
+"payer": null
 },
 {
 "client": "Test Client A006",
@@ -51,7 +56,8 @@
 "clinician": null,
 "last": "2026-11-30",
 "next": null,
-"status": "Active"
+"status": "Active",
+"payer": null
 },
 {
 "client": "Test Client A007",
@@ -60,7 +66,8 @@
 "clinician": null,
 "last": "2026-12-11",
 "next": null,
-"status": "Active"
+"status": "Active",
+"payer": "Prairie Benefits"
 },
 {
 "client": "Test Client A008",
@@ -69,7 +76,8 @@
 "clinician": null,
 "last": "2026-12-04",
 "next": null,
-"status": "Active"
+"status": "Active",
+"payer": null
 },
 {
 "client": "Test Client A009",
@@ -78,7 +86,8 @@
 "clinician": null,
 "last": "2026-12-08",
 "next": null,
-"status": "Active"
+"status": "Active",
+"payer": "Summit Mutual"
 },
 {
 "client": "Test Client A010",
@@ -87,7 +96,8 @@
 "clinician": null,
 "last": "2026-12-04",
 "next": null,
-"status": "Active"
+"status": "Active",
+"payer": "Lakeshore Care Plan"
 },
 {
 "client": "Test Client A011",
@@ -96,7 +106,8 @@
 "clinician": null,
 "last": "2026-12-07",
 "next": null,
-"status": "Active"
+"status": "Active",
+"payer": null
 },
 {
 "client": "Test Client A012",
@@ -105,7 +116,8 @@
 "clinician": null,
 "last": "2026-12-08",
 "next": null,
-"status": "Active"
+"status": "Active",
+"payer": "Northwind Health"
 },
 {
 "client": "Test Client A013",
@@ -114,7 +126,8 @@
 "clinician": null,
 "last": "2026-12-04",
 "next": null,
-"status": "Active"
+"status": "Active",
+"payer": null
 },
 {
 "client": "Test Client A014",
@@ -123,7 +136,8 @@
 "clinician": null,
 "last": "2026-12-11",
 "next": null,
-"status": "Active"
+"status": "Active",
+"payer": null
 },
 {
 "client": "Test Client A015",
@@ -132,6 +146,7 @@
 "clinician": null,
 "last": null,
 "next": null,
-"status": "Prospective"
+"status": "Prospective",
+"payer": null
 }
 ]

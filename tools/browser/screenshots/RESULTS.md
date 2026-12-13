@@ -1,8 +1,8 @@
 # Browser test results
 
-Run 2026-12-13T03:07:01.933Z with Chromium (headless) against a local server that applies vercel.json.
+Run 2026-12-13T03:51:20.930Z with Chromium (headless) against a local server that applies vercel.json.
 
-**49 of 49 passed.**
+**51 of 51 passed.**
 
 ## Security headers (local copy of vercel.json)
 
@@ -54,7 +54,12 @@ Run 2026-12-13T03:07:01.933Z with Chromium (headless) against a local server tha
 ## PDF summary
 
 - ✅ one page, practice-level numbers only, no client names even with names shown
-  - 1 page, 202 KB
+  - 1 page, 226 KB
+
+## Who you serve
+
+- ✅ counts only, small groups marked on screen, PDF shows "fewer than 5" (solo and group demo)
+  - solo: 83 clients served, 11 small groups marked on screen and shown as "fewer than 5" in a 1-page PDF; group: 306 clients served, 1 small group marked on screen and shown as "fewer than 5" in a 1-page PDF
 
 ## Keyboard
 
@@ -80,6 +85,8 @@ Run 2026-12-13T03:07:01.933Z with Chromium (headless) against a local server tha
   - no issues found
 - ✅ demo Caseload tab: no serious or critical issues (axe, WCAG 2.1 AA)
   - no issues found
+- ✅ demo Who you serve tab: no serious or critical issues (axe, WCAG 2.1 AA)
+  - no issues found
 - ✅ demo Clinicians tab: no serious or critical issues (axe, WCAG 2.1 AA)
   - no issues found
 - ✅ demo dashboards (axe on every tab)
@@ -92,23 +99,23 @@ Run 2026-12-13T03:07:01.933Z with Chromium (headless) against a local server tha
 ## Test files in the browser
 
 - ✅ solo-12-months (.csv) builds a dashboard that matches the answer key
-  - 6 numbers match; read in 0.16 s
+  - 6 numbers match; read in 0.15 s
 - ✅ solo-12-months (.xlsx) builds a dashboard that matches the answer key
-  - 6 numbers match; read in 0.17 s
+  - 6 numbers match; read in 0.15 s
 - ✅ group-6-clinicians (.csv) builds a dashboard that matches the answer key
-  - 6 numbers match; read in 0.40 s
+  - 6 numbers match; read in 0.35 s
 - ✅ group-6-clinicians (.xlsx) builds a dashboard that matches the answer key
-  - 6 numbers match; read in 0.46 s
+  - 6 numbers match; read in 0.39 s
 - ✅ new-practice-2-months (.csv) builds a dashboard that matches the answer key
-  - 6 numbers match; read in 0.10 s
+  - 6 numbers match; read in 0.08 s
 - ✅ new-practice-2-months (.xlsx) builds a dashboard that matches the answer key
   - 6 numbers match; read in 0.09 s
 - ✅ messy-export (.csv) builds a dashboard that matches the answer key
-  - 5 numbers match; read in 0.13 s
+  - 5 numbers match; read in 0.09 s
 - ✅ demo-solo (.csv) builds a dashboard that matches the answer key
-  - 6 numbers match; read in 0.17 s
+  - 6 numbers match; read in 0.13 s
 - ✅ demo-group (.csv) builds a dashboard that matches the answer key
-  - 6 numbers match; read in 0.38 s
+  - 6 numbers match; read in 0.29 s
 
 ## Messy files
 
@@ -128,7 +135,7 @@ Run 2026-12-13T03:07:01.933Z with Chromium (headless) against a local server tha
 ## Speed
 
 - ✅ 50,000 appointment rows: read, calculated and drawn in under 3 seconds
-  - 50,001 rows: 0.80 s from choosing the file to the dashboard (0.54 s reading); changing the date range took 238 ms
+  - 50,001 rows: 0.73 s from choosing the file to the dashboard (0.45 s reading); changing the date range took 256 ms
 
 ## Privacy
 
@@ -138,5 +145,5 @@ Run 2026-12-13T03:07:01.933Z with Chromium (headless) against a local server tha
 ## Data
 
 - ✅ only synthetic data in the repo: every client name in the test files is a "Test Client" code
-  - 79,253 client cells checked
+  - 80,182 client cells checked
 

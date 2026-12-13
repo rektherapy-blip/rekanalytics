@@ -215,3 +215,25 @@ Hold off on forecasting (N4) as its own dashboard. It is often requested, but th
 - Confirm in a Starter/Essential trial which exports are available, and their exact columns (CSV vs XLSX).
 - Check whether exporting the Client details report (names, addresses, insurance IDs) worries users even when processing stays local. If it does, the product may need to suggest which columns to leave out.
 - Check whether "no BAA needed because nothing leaves the browser" holds up. Get a privacy or legal review before saying so in marketing **[inferred]**.
+
+---
+
+## 7. A second write-up we were given (Dec 13, 2026)
+
+We were given a second summary of clinician analytics needs, titled "SimplePractice: Clinician Data Analytics Needs & Product Opportunities". It was written by an AI assistant from Reddit discussions and cites no links, so we treat it as **unsourced, secondhand material**: useful as a cross-check, not as evidence. Its own research note says Reddit is qualitative and should be checked with real users, and we agree.
+
+**Where it agrees with our research**
+- Money visibility comes first: income versus what was actually collected, and what each session nets (our N1, N3).
+- No-shows and late cancels, and their trend (N2).
+- Retention and where clients drop off (N5).
+- How full each clinician's schedule is (N6, N7).
+- Outstanding balances and insurance waiting to pay (N3).
+- It makes the same caution we do: **retention is not treatment success**. A client who ends after a few sessions may have got what they came for.
+
+**Needs it adds or puts more weight on**
+- **Average sessions before a client stops coming.** We built this ("How many sessions clients have before they stop", on the Caseload tab).
+- **Retention by clinician**, which group practice managers ask for. We built this on the Clinicians tab, with the same caution, and framed it as something to talk through rather than a score.
+- **Revenue by insurance company.** We built "What each insurance company pays" from the Appointment status and Client details exports.
+- **Demographic reporting** for grant and annual reports, and for solos curious about who they attract. We built a "Who you serve" tab with practice-level counts only.
+- **Claim denials, payment turnaround, referral conversion and inquiry-to-first-appointment.** We did not build these, because the exports we read don't carry the columns (see NEXT-STEPS.md).
+- **Diagnoses and outcome measures.** We did not build these: they aren't in these exports and they are the most sensitive data in a practice.

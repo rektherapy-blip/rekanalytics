@@ -70,10 +70,10 @@ function hbars(c) {
   c.data.forEach((d, i) => {
     const y = i * rowH + 4, w = Math.max(1, (d.value / max) * (W - labelW - 60));
     svg.appendChild(el('text', { x: 0, y: y + 16 }, d.label.length > 22 ? d.label.slice(0, 21) + '…' : d.label));
-    const r = el('rect', { x: labelW, y, width: w, height: 20, rx: 3, class: 'bar' + (d.highlight ? ' hi' : '') });
-    r.appendChild(el('title', {}, `${d.label}: ${fmtLong(d.value, c.format)}`));
+    const r = el('rect', { x: labelW, y, width: w, height: 20, rx: 3, class: 'bar' + (d.highlight ? ' hi' : '') + (d.small ? ' mute' : '') });
+    r.appendChild(el('title', {}, `${d.label}: ${fmtLong(d.value, c.format)}${d.note ? ' (' + d.note + ')' : ''}`));
     svg.appendChild(r);
-    svg.appendChild(el('text', { x: labelW + w + 6, y: y + 15, class: 'val' }, fmt(d.value, c.format)));
+    svg.appendChild(el('text', { x: labelW + w + 6, y: y + 15, class: 'val' }, fmt(d.value, c.format) + (d.small ? '  · too few to read a trend' : '')));
   });
   return svg;
 }

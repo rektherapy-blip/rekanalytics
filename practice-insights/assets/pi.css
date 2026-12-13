@@ -207,21 +207,25 @@ table.data td:not(:first-child), table.data th:not(:first-child) { text-align: r
 /* ---------- One-page PDF summary (browser print, Save as PDF) ---------- */
 #print-summary { display: none; }
 @media print {
-  @page { size: letter; margin: 0.55in; }
+  @page { size: letter; margin: 0.45in; }
   body.pi > *:not(#print-summary) { display: none !important; }
-  #print-summary { display: block; font-family: var(--text); color: #000; font-size: 9pt; line-height: 1.3; }
-  #print-summary h1 { font-family: var(--display); font-size: 17pt; letter-spacing: -0.02em; }
+  #print-summary { display: block; font-family: var(--text); color: #000; font-size: 8.5pt; line-height: 1.2; }
+  #print-summary h1 { font-family: var(--display); font-size: 14pt; letter-spacing: -0.02em; }
   #print-summary .ps-sub { color: #333; margin-top: 2pt; }
-  #print-summary h2 { font-family: var(--display); font-size: 10.5pt; margin-top: 8pt; max-width: none; letter-spacing: 0; border-bottom: 1px solid #999; padding-bottom: 2pt; }
-  #print-summary ol { margin: 6pt 0 0 14pt; list-style: decimal; }
-  #print-summary ol li { margin-top: 2pt; font-family: var(--display); font-size: 10pt; }
+  #print-summary h2 { font-family: var(--display); font-size: 10pt; margin-top: 5pt; max-width: none; letter-spacing: 0; border-bottom: 1px solid #999; padding-bottom: 1pt; }
+  #print-summary ol { margin: 4pt 0 0 14pt; list-style: decimal; }
+  #print-summary ol li { margin-top: 1pt; font-family: var(--display); font-size: 9.5pt; }
   #print-summary .ps-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 0 16pt; margin-top: 2pt; }
-  #print-summary .ps-item { display: flex; justify-content: space-between; gap: 8pt; border-bottom: 0.5px dotted #bbb; padding: 2pt 0; break-inside: avoid; }
+  #print-summary .ps-item { display: flex; justify-content: space-between; gap: 6pt; border-bottom: 0.5px dotted #bbb; padding: 1pt 0; break-inside: avoid; }
   #print-summary .ps-item b { font-family: var(--display); }
-  #print-summary .ps-v { text-align: right; }
-  #print-summary .ps-v small { display: block; font-size: 7.5pt; color: #444; }
+  #print-summary .ps-v { text-align: right; flex: 0 1 50%; }
+  #print-summary .ps-v small { display: block; font-size: 7pt; color: #444; }
+  #print-summary .ps-note { font-size: 7.5pt; color: #444; margin: 0 0 2pt; }
+  #print-summary .ps-grid.ps-people { grid-template-columns: 1fr; }
+  #print-summary .ps-people .ps-item { display: grid; grid-template-columns: 9em 1fr; gap: 8pt; }
+  #print-summary .ps-people .ps-v { text-align: left; }
   body.pi { background: #fff; }
-  #print-summary .ps-foot { margin-top: 10pt; font-size: 8.5pt; color: #444; }
+  #print-summary .ps-foot { margin-top: 6pt; font-size: 8.5pt; color: #444; }
 }
 
 /* Footer and file box overrides on tool pages */

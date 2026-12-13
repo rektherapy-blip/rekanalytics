@@ -51,3 +51,14 @@ Full research: `research/what-clinicians-want.md`.
 - Have a lawyer review the privacy page and add terms of service.
 - Decide whether to keep the "Practice Insights" name, since SimplePractice has an Insights tab.
 - Keep every claim careful: no "HIPAA compliant", no guaranteed results, no suggested partnership with SimplePractice.
+
+## Asked for, but not built yet
+
+These came up in our research and in a second write-up we were given. The exports we read can't support them yet, or they carry privacy risk.
+
+- **Claim denials and denial reasons.** Not in the Starter or Essential exports we read. SimplePractice's insurance reports may carry some of this; we'd need to confirm the columns on a real export first.
+- **How long insurance takes to pay.** Needs a claim submitted date and a paid date per claim. The appointment-level exports don't have both.
+- **Referral source conversion and inquiry-to-first-appointment.** The exports have no referral source or inquiry columns. A practice that tracks inquiries elsewhere (a form tool or a spreadsheet) could add a small file later.
+- **Diagnoses and outcome measures.** Not in these exports, and the most sensitive data in a practice. We'd only consider this with a privacy and legal review, and never in a shared summary.
+- **Retention at 30, 60, 90 and 180 days.** Possible from the files we already read. A good next card once pilots confirm the current retention card is clear.
+

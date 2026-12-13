@@ -17,6 +17,7 @@ export const CONCEPTS = {
   fee: { label: 'session fee', aliases: ['total fee', 'fee', 'rate', 'rate per unit', 'appointment fee', 'session fee'] },
   clientPaidAppt: { label: 'client paid', aliases: ['paid', 'client paid'] },
   insurancePaidAppt: { label: 'insurance paid', aliases: ['paid 2', 'insurance paid', 'ins paid'] },
+  insuranceUnpaidAppt: { label: 'insurance unpaid', aliases: ['unpaid 2', 'insurance unpaid', 'ins unpaid', 'ins balance'] },
   insuranceCharge: { label: 'insurance charge', aliases: ['charge 2', 'insurance charge'] },
   servicesProvided: { label: 'services provided', aliases: ['services provided'] },
   uninvoiced: { label: 'uninvoiced amount', aliases: ['uninvoiced', 'un invoiced', 'not invoiced', 'uninvoiced amount'] },
@@ -39,7 +40,15 @@ export const CONCEPTS = {
   dateAdded: { label: 'date the client was added', aliases: ['date added', 'created', 'created date', 'date created', 'client since'] },
   nextAppt: { label: 'next appointment', aliases: ['next appointment', 'next appt', 'next appointment date'] },
   lastAppt: { label: 'last appointment', aliases: ['last appointment', 'last appt', 'last appointment date'] },
-  clientType: { label: 'client type', aliases: ['client type'] }
+  clientType: { label: 'client type', aliases: ['client type'] },
+  age: { label: 'age', aliases: ['age', 'client age'] },
+  dateOfBirth: { label: 'date of birth', aliases: ['date of birth', 'dob', 'birth date', 'birthdate', 'birthday'] },
+  sex: { label: 'sex', aliases: ['sex', 'sex assigned at birth', 'legal sex'] },
+  genderIdentity: { label: 'gender identity', aliases: ['gender identity', 'gender'] },
+  race: { label: 'race', aliases: ['race', 'race ethnicity', 'race and ethnicity'] },
+  language: { label: 'preferred language', aliases: ['preferred language', 'language', 'primary language'] },
+  city: { label: 'city', aliases: ['city', 'town'] },
+  primaryInsurance: { label: 'primary insurance', aliases: ['primary insurance', 'insurance', 'primary insurance payer', 'insurance payer', 'primary payer', 'payer', 'insurance company'] }
 };
 
 // The reports we read. "signature" columns tell reports apart.
@@ -51,7 +60,7 @@ export const REPORTS = {
   },
   appointmentStatus: {
     name: 'Appointment status', where: 'Analytics > Reports > Clients & appointments > Appointment status',
-    required: ['client', 'date', 'fee'], optional: ['clinician', 'serviceCode', 'clientPaidAppt', 'insurancePaidAppt', 'insuranceCharge'], signature: ['fee', 'serviceCode'],
+    required: ['client', 'date', 'fee'], optional: ['clinician', 'serviceCode', 'clientPaidAppt', 'insurancePaidAppt', 'insuranceUnpaidAppt', 'insuranceCharge'], signature: ['fee', 'serviceCode'],
     tip: 'Optional. Turn on "Include insurance" for the most accurate fees.'
   },
   outstandingBalances: {
@@ -71,8 +80,13 @@ export const REPORTS = {
   },
   clientDetails: {
     name: 'Client details', where: 'Analytics > Reports > Clients & appointments > Client details',
-    required: ['client', 'clientStatus'], optional: ['clinician', 'dateAdded', 'nextAppt', 'lastAppt', 'clientType'], signature: ['dateAdded', 'nextAppt', 'clientType'],
+    required: ['client', 'clientStatus'], optional: ['clinician', 'dateAdded', 'nextAppt', 'lastAppt', 'clientType', 'primaryInsurance'], signature: ['dateAdded', 'nextAppt', 'clientType'],
     tip: 'Select every client status before exporting.'
+  },
+  clientDemographics: {
+    name: 'Client demographics', where: 'Analytics > Reports > Clients & appointments > Client demographics',
+    required: ['client'], optional: ['age', 'dateOfBirth', 'sex', 'genderIdentity', 'race', 'language', 'city'], signature: ['dateOfBirth', 'genderIdentity', 'race', 'age'],
+    tip: 'Optional, on Essential and Plus. Adds the age and other mix of the clients you served, as counts only.'
   }
 };
 
@@ -218,7 +232,9 @@ export function extractRecords(rows, det) {
       records.push({
         client, clinician, date: dt.date, fee,
         serviceCode: cleanText(get(row, 'serviceCode')) || null,
-        insurance: (insCharge !== null && insCharge > 0) || (insPaid !== null && insPaid > 0)
+        insurance: (insCharge !== null && insCharge > 0) || (insPaid !== null && insPaid > 0),
+        insurancePaid: insPaid !== null && insPaid > 0 ? insPaid : 0,
+        insuranceUnpaid: Math.max(parseMoney(get(row, 'insuranceUnpaidAppt')) || 0, 0)
       });
     } else if (type === 'outstandingBalances') {
       if (!client) { skip('rows with no client'); continue; }
@@ -245,6 +261,15 @@ export function extractRecords(rows, det) {
       const cardFees = Math.abs(parseMoney(get(row, 'cardFees')) || 0);
       const net = parseMoney(get(row, 'net')) ?? (gross - cardFees);
       records.push({ month, clientPayments: cp, insurancePayments: ip, gross, cardFees, net });
+    } else if (type === 'clientDemographics') {
+      // Only the fields used for practice-level counts are kept. Contact, relationship, employment
+      // and ZIP are never read.
+      if (!client) { skip('rows with no client'); continue; }
+      const dob = parseDateTime(get(row, 'dateOfBirth'));
+      const ageRaw = get(row, 'age');
+      const ageNum = typeof ageRaw === 'number' ? ageRaw : (/^\s*\d{1,3}\s*$/.test(String(ageRaw ?? '')) ? Number(String(ageRaw).trim()) : null);
+      const txt = id => { const v = cleanText(get(row, id)); return v && v !== '--' ? v : null; };
+      records.push({ client, dob: dob ? dob.date : null, age: ageNum, sex: txt('sex'), gender: txt('genderIdentity'), race: txt('race'), language: txt('language'), city: txt('city') });
     } else if (type === 'clientDetails') {
       if (!client) { skip('rows with no client'); continue; }
       const status = parseClientStatus(get(row, 'clientStatus'));
@@ -252,7 +277,7 @@ export function extractRecords(rows, det) {
       const added = parseDateTime(get(row, 'dateAdded'));
       const next = parseDateTime(get(row, 'nextAppt'));
       const last = parseDateTime(get(row, 'lastAppt'));
-      records.push({ client, clinician, status, dateAdded: added ? added.date : null, nextAppt: next ? next.date : null, lastAppt: last ? last.date : null, hasNextColumn: map.nextAppt !== undefined });
+      records.push({ client, clinician, status, dateAdded: added ? added.date : null, nextAppt: next ? next.date : null, lastAppt: last ? last.date : null, hasNextColumn: map.nextAppt !== undefined, payer: cleanText(get(row, 'primaryInsurance')) || null });
     }
   }
   return { records, skipped, rowsRead };
