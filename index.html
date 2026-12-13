@@ -236,12 +236,11 @@
 }
 </script>
 
+<link rel="preload" as="image" href="/hero-photo-1280.webp" imagesrcset="/hero-photo-1280.webp 1280w, /hero-photo.webp 2400w" imagesizes="100vw">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400..800&family=Source+Serif+4:ital,opsz,wght@0,8..60,400..600;1,8..60,400&display=swap" rel="stylesheet">
-<script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js" defer></script>
 
-<noscript><style>.stage canvas{display:none}.stage .fallback{display:block}</style></noscript>
 
 <style>
   :root {
@@ -270,14 +269,6 @@
     line-height: 1.65;
     -webkit-font-smoothing: antialiased;
     text-rendering: optimizeLegibility;
-  }
-  /* Still-water background: fixed behind the whole page (a pseudo-element, so it also stays put on iOS) */
-  body::before {
-    content: ""; position: fixed; inset: 0; z-index: -1; pointer-events: none;
-    background: var(--paper) url("/water-bg-1280.webp") center / cover no-repeat;
-  }
-  @media (min-width: 1281px), (min-resolution: 2dppx) {
-    body::before { background-image: url("/water-bg.webp"); }
   }
   img, svg, canvas { display: block; max-width: 100%; }
   a { color: inherit; }
@@ -346,7 +337,23 @@
   }
 
   /* ---------- Hero ---------- */
-  .hero { padding: clamp(2rem, 5vw, 4.5rem) 0 clamp(3rem, 6vw, 5.5rem); }
+  .hero {
+    position: relative; isolation: isolate;
+    display: flex; align-items: center;
+    min-height: min(78vh, 760px);
+    padding: clamp(3rem, 7vw, 6rem) 0;
+    background:
+      linear-gradient(90deg, rgba(245,246,243,.97) 0%, rgba(245,246,243,.90) 34%, rgba(245,246,243,.25) 66%, rgba(245,246,243,0) 100%),
+      url("/hero-photo-1280.webp") center 45% / cover no-repeat;
+  }
+  @media (min-width: 1281px), (min-resolution: 2dppx) {
+    .hero { background-image:
+      linear-gradient(90deg, rgba(245,246,243,.97) 0%, rgba(245,246,243,.90) 34%, rgba(245,246,243,.25) 66%, rgba(245,246,243,0) 100%),
+      url("/hero-photo.webp"); }
+  }
+  .hero::after { content: ""; position: absolute; left: 0; right: 0; bottom: 0; height: 90px; z-index: -1;
+    background: linear-gradient(rgba(255,255,255,0), var(--white)); pointer-events: none; }
+  .hero > .wrap { width: 100%; }
   .hero-grid {
     display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.2fr);
     gap: clamp(1rem, 3vw, 3rem); align-items: center;
@@ -362,32 +369,11 @@
   .hero-actions { display: flex; flex-wrap: wrap; gap: .8rem; margin-top: 2rem; }
   .hero-note { margin-top: 1.6rem; font-size: .98rem; color: var(--muted); }
 
-  .stage { position: relative; height: clamp(380px, 50vw, 640px); }
-  .stage canvas { position: absolute; inset: 0 0 2.5rem 0; width: 100%; height: calc(100% - 2.5rem); }
-  .stage .fallback { display: none; position: absolute; inset: 0 0 2.5rem 0; }
-  .stage.no-webgl canvas { display: none; }
-  .stage.no-webgl .fallback { display: block; }
-  .stage .fallback svg { width: 100%; height: 100%; }
-  .stage-bar {
-    position: absolute; left: 0; right: 0; bottom: 0;
-    display: flex; justify-content: space-between; align-items: flex-end; flex-wrap: wrap; gap: .5rem 1.5rem;
-    font-family: var(--display); font-size: .92rem; color: var(--muted);
-  }
-  .states { display: flex; gap: 1.2rem; }
-  .states span { opacity: .45; padding-bottom: 3px; border-bottom: 2px solid transparent; transition: opacity .4s, border-color .4s; }
-  .states span.on { opacity: 1; color: var(--ink); border-color: var(--saffron); }
-  .note {
-    position: absolute; left: 0; top: 0; z-index: 2;
-    font-family: var(--display); font-weight: 600; font-size: .85rem; white-space: nowrap;
-    background: var(--ink); color: var(--paper);
-    padding: .4rem .7rem; border-radius: 8px;
-    opacity: 0; transition: opacity .6s; pointer-events: none;
-  }
-  .note.show { opacity: 1; }
+
 
   /* ---------- Sections ---------- */
   .section { padding: clamp(4rem, 9vw, 7.5rem) 0; }
-  .section.white { background: rgba(255, 255, 255, 0.72); }
+  .section.white { background: var(--white); }
   .section.line-top { border-top: 1px solid var(--line); }
 
 
@@ -486,7 +472,7 @@
   .why-foot { margin-top: 3rem; max-width: 70ch; color: var(--muted); border-top: 1px solid var(--line); padding-top: 1.5rem; }
 
   /* Contact */
-  .contact { background: rgba(221, 231, 227, 0.82); }
+  .contact { background: var(--mist); }
   .contact-grid { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.15fr); gap: clamp(2rem, 6vw, 6rem); align-items: start; }
   .contact .lede { color: var(--ink); }
   .contact-info { margin-top: 2.2rem; }
@@ -522,7 +508,14 @@
   /* ---------- Responsive ---------- */
   @media (max-width: 980px) {
     .hero-grid { grid-template-columns: 1fr; }
-    .stage { height: clamp(340px, 78vw, 520px); }
+    .hero {
+      display: block; min-height: 0;
+      padding-bottom: clamp(15rem, 62vw, 24rem);
+      background:
+        linear-gradient(180deg, var(--paper) 0%, var(--paper) 40%, rgba(245,246,243,.6) 58%, rgba(245,246,243,.15) 80%, rgba(245,246,243,0) 100%),
+        url("/hero-photo-1280.webp") 70% 100% / auto 64% no-repeat,
+        var(--paper);
+    }
     .area, .who-grid, .band-top, .contact-grid { grid-template-columns: 1fr; }
     .area-head { position: static; }
     .steps { grid-template-columns: 1fr 1fr; }
@@ -583,23 +576,6 @@
         <a href="#services" class="btn quiet">See what we build</a>
       </div>
       <p class="hero-note">Based in Omaha, Nebraska. Working with clients nationwide.</p>
-    </div>
-
-    <div class="stage" id="stage">
-      <canvas id="scene" role="img" aria-label="A 3D illustration: scattered data points settle into an ordered bar landscape with one standout bar."></canvas>
-      <div class="fallback" aria-hidden="true">
-        <svg viewBox="0 0 600 440" preserveAspectRatio="xMidYMid meet">
-          <g fill="#95C9BC"><rect x="40" y="300" width="46" height="100"/><rect x="100" y="250" width="46" height="150"/><rect x="160" y="320" width="46" height="80"/></g>
-          <g fill="#0B6E64"><rect x="220" y="210" width="46" height="190"/><rect x="280" y="170" width="46" height="230"/></g>
-          <rect x="340" y="70" width="46" height="330" fill="#E3A71B"/>
-          <g fill="#0F1E2E"><rect x="400" y="190" width="46" height="210"/><rect x="460" y="260" width="46" height="140"/><rect x="520" y="330" width="46" height="70"/></g>
-        </svg>
-      </div>
-      <div class="note" id="note">The pattern worth acting on</div>
-      <div class="stage-bar">
-        <div class="states" id="states" aria-hidden="true"><span class="on">Raw export</span><span>Sorted</span><span>Readable</span></div>
-        <div>Sample data, for illustration</div>
-      </div>
     </div>
   </div>
 </section>
@@ -898,172 +874,6 @@
     }
   });
 
-  // Hero scene: scattered data settles into a readable landscape
-  window.addEventListener('load', function () {
-    var stage = document.getElementById('stage');
-    var canvas = document.getElementById('scene');
-    var noteEl = document.getElementById('note');
-    var stateEls = document.querySelectorAll('#states span');
-    var reduce = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
-
-    function fallback() { stage.classList.add('no-webgl'); noteEl.style.display = 'none'; }
-    if (!window.THREE) { fallback(); return; }
-
-    var renderer;
-    try {
-      renderer = new THREE.WebGLRenderer({ canvas: canvas, antialias: true, alpha: true });
-    } catch (err) { fallback(); return; }
-    renderer.setPixelRatio(Math.min(window.devicePixelRatio || 1, 2));
-    renderer.setClearColor(0x000000, 0);
-
-    var PAPER = 0xF5F6F3;
-    var scene = new THREE.Scene();
-    scene.fog = new THREE.Fog(PAPER, 30, 60);
-    var camera = new THREE.PerspectiveCamera(30, 1, 0.1, 120);
-
-    scene.add(new THREE.HemisphereLight(0xffffff, 0xb9ccc7, 0.78));
-    var key = new THREE.DirectionalLight(0xffffff, 0.55); key.position.set(6, 14, 9); scene.add(key);
-    var rim = new THREE.DirectionalLight(0xbfe6dd, 0.25); rim.position.set(-9, 5, -7); scene.add(rim);
-
-    // Deterministic randomness so the scene is the same on every visit
-    var seed = 11;
-    function rand() { seed |= 0; seed = seed + 0x6D2B79F5 | 0; var t = Math.imul(seed ^ seed >>> 15, 1 | seed); t = t + Math.imul(t ^ t >>> 7, 61 | t) ^ t; return ((t ^ t >>> 14) >>> 0) / 4294967296; }
-
-    var COLS = 15, ROWS = 10, GAP = 1.12, BW = 0.82, N = COLS * ROWS;
-    function g(x, z, cx, cz, a, s) { var dx = x - cx, dz = z - cz; return a * Math.exp(-(dx * dx + dz * dz) / (2 * s * s)); }
-    function heightAt(x, z) {
-      var base = 0.4 + 0.5 * (Math.sin(x * 0.52 + 0.8) * 0.5 + 0.5) * (Math.cos(z * 0.7 - 0.3) * 0.5 + 0.5);
-      return base + g(x, z, -2.6, 0.5, 2.2, 1.8) + g(x, z, 4.2, -1.3, 1.6, 1.5) + g(x, z, 0.9, 2.4, 1.0, 1.4) + g(x, z, -5.4, -2.0, 0.9, 1.3);
-    }
-
-    var geo = new THREE.BoxGeometry(1, 1, 1);
-    geo.translate(0, 0.5, 0);
-    var mat = new THREE.MeshLambertMaterial({ color: 0xffffff });
-    var mesh = new THREE.InstancedMesh(geo, mat, N);
-    mesh.setColorAt(0, new THREE.Color(0xffffff));
-    var group = new THREE.Group();
-    group.add(mesh);
-    scene.add(group);
-
-    var tx = [], tz = [], th = [], delay = [], cxp = [], cyp = [], czp = [], rx = [], ry = [], rz = [], phase = [], target = [], hiIndex = 0, hiBest = -1;
-    var cLow = new THREE.Color(0x9CC9BE), cMid = new THREE.Color(0x0B6E64), cHigh = new THREE.Color(0x0F1E2E), cHi = new THREE.Color(0xE3A71B), cStart = new THREE.Color(0xAEB8BE);
-    var maxH = 0, i = 0, c, r;
-    for (r = 0; r < ROWS; r++) {
-      for (c = 0; c < COLS; c++, i++) {
-        var x = (c - (COLS - 1) / 2) * GAP, z = (r - (ROWS - 1) / 2) * GAP;
-        var h = heightAt(x, z) + rand() * 0.12;
-        tx[i] = x; tz[i] = z; th[i] = h; if (h > maxH) maxH = h;
-        if (h > hiBest) { hiBest = h; hiIndex = i; }
-        var d = Math.sqrt(x * x + z * z) / 9.5;
-        delay[i] = Math.min(0.42, d * 0.3) + rand() * 0.12;
-        cxp[i] = (rand() - 0.5) * 22; cyp[i] = 0.5 + rand() * 9; czp[i] = (rand() - 0.5) * 16;
-        rx[i] = rand() * 6.28; ry[i] = rand() * 6.28; rz[i] = rand() * 6.28;
-        phase[i] = rand() * 6.28;
-      }
-    }
-    th[hiIndex] += 0.9; maxH = th[hiIndex];
-    for (i = 0; i < N; i++) {
-      var k = th[i] / maxH, col = new THREE.Color();
-      if (k < 0.45) col.copy(cLow).lerp(cMid, k / 0.45); else col.copy(cMid).lerp(cHigh, (k - 0.45) / 0.55 * 0.8);
-      if (i === hiIndex) col.copy(cHi);
-      target[i] = col;
-    }
-
-    var dummy = new THREE.Object3D();
-    var tmpColor = new THREE.Color();
-    var DUR = 4.4, START = 0.35, t0 = performance.now();
-    var current = -1;
-    function clamp(v, a, b) { return v < a ? a : (v > b ? b : v); }
-    function easeOut(t) { return 1 - Math.pow(1 - t, 3); }
-
-    function update(now) {
-      var el = (now - t0) / 1000 - START;
-      var p = reduce ? 1 : clamp(el / DUR, 0, 1);
-      var settled = p >= 1;
-      for (var j = 0; j < N; j++) {
-        var local = clamp((p - delay[j]) / 0.55, 0, 1), e = easeOut(local), inv = 1 - e;
-        var wob = inv * Math.sin(now * 0.0012 + phase[j]) * 0.35;
-        dummy.position.set(cxp[j] * inv + tx[j] * e, cyp[j] * inv + wob, czp[j] * inv + tz[j] * e);
-        dummy.rotation.set(rx[j] * inv, ry[j] * inv, rz[j] * inv);
-        var breathe = (settled && !reduce && j !== hiIndex) ? 1 + 0.03 * Math.sin(now * 0.0009 + phase[j]) : 1;
-        var s = 0.3 + (BW - 0.3) * e, sy = 0.3 + (th[j] * breathe - 0.3) * e;
-        dummy.scale.set(s, sy, s);
-        dummy.updateMatrix();
-        mesh.setMatrixAt(j, dummy.matrix);
-        tmpColor.copy(cStart).lerp(target[j], e);
-        mesh.setColorAt(j, tmpColor);
-      }
-      mesh.instanceMatrix.needsUpdate = true;
-      if (mesh.instanceColor) mesh.instanceColor.needsUpdate = true;
-
-      var st = p < 0.34 ? 0 : (p < 0.8 ? 1 : 2);
-      if (st !== current) {
-        current = st;
-        for (var q = 0; q < stateEls.length; q++) stateEls[q].classList.toggle('on', q === st);
-      }
-      return p;
-    }
-
-    // Pointer parallax
-    var mx = 0, my = 0, cmx = 0, cmy = 0;
-    window.addEventListener('pointermove', function (ev) {
-      mx = (ev.clientX / window.innerWidth - 0.5) * 2;
-      my = (ev.clientY / window.innerHeight - 0.5) * 2;
-    }, { passive: true });
-
-    var v = new THREE.Vector3(), W = 1, H = 1, noteW = 0;
-    function place(p) {
-      if (p < 0.92) { noteEl.classList.remove('show'); return; }
-      v.set(tx[hiIndex], th[hiIndex] + 0.35, tz[hiIndex]);
-      group.updateMatrixWorld();
-      v.applyMatrix4(group.matrixWorld).project(camera);
-      var px = (v.x * 0.5 + 0.5) * W, py = (-v.y * 0.5 + 0.5) * H;
-      if (!noteW) noteW = noteEl.offsetWidth;
-      var half = noteW / 2 + 6;
-      px = clamp(px, half, W - half);
-      noteEl.style.transform = 'translate(' + (px - noteW / 2) + 'px,' + (py - noteEl.offsetHeight - 8) + 'px)';
-      noteEl.classList.add('show');
-    }
-
-    function frame(now) {
-      cmx += (mx - cmx) * 0.05; cmy += (my - cmy) * 0.05;
-      var p = update(now);
-      group.rotation.y = -0.72 + Math.sin(now * 0.00018) * 0.06 + cmx * 0.16;
-      group.rotation.x = cmy * 0.04;
-      renderer.render(scene, camera);
-      place(p);
-    }
-
-    function fit() {
-      W = canvas.clientWidth; H = canvas.clientHeight;
-      if (!W || !H) return;
-      renderer.setSize(W, H, false);
-      camera.aspect = W / H;
-      var d = Math.max(37, 40 / Math.min(camera.aspect, 1.3));
-      camera.position.set(0.55, 0.78, 1.0).normalize().multiplyScalar(d);
-      camera.lookAt(0, 1.0, 0);
-      camera.updateProjectionMatrix();
-      noteW = 0;
-      if (reduce) { group.rotation.y = -0.72; var p = update(performance.now()); renderer.render(scene, camera); place(p); }
-    }
-    if (window.ResizeObserver) new ResizeObserver(fit).observe(stage); else window.addEventListener('resize', fit);
-    fit();
-
-    if (reduce) return;
-
-    var visible = true, running = false;
-    function loop(now) {
-      if (!visible || document.hidden) { running = false; return; }
-      frame(now);
-      requestAnimationFrame(loop);
-    }
-    function start() { if (!running && visible && !document.hidden) { running = true; requestAnimationFrame(loop); } }
-    if ('IntersectionObserver' in window) {
-      new IntersectionObserver(function (entries) { visible = entries[0].isIntersecting; start(); }).observe(stage);
-    }
-    document.addEventListener('visibilitychange', start);
-    start();
-  });
 </script>
 </body>
 </html>

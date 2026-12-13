@@ -1,0 +1,24 @@
+/* REK Analytics data grid styles (see /assets/data-grid.js). Uses the site color variables. */
+.stage { position: relative; height: clamp(380px, 50vw, 640px); }
+.stage canvas { position: absolute; inset: 0 0 2.5rem 0; width: 100%; height: calc(100% - 2.5rem); }
+.stage .fallback { display: none; position: absolute; inset: 0 0 2.5rem 0; }
+.stage.no-webgl canvas { display: none; }
+.stage.no-webgl .fallback { display: block; }
+.stage .fallback svg { width: 100%; height: 100%; }
+.stage-bar {
+  position: absolute; left: 0; right: 0; bottom: 0;
+  display: flex; justify-content: space-between; align-items: flex-end; flex-wrap: wrap; gap: .5rem 1.5rem;
+  font-family: var(--display); font-size: .92rem; color: var(--muted);
+}
+.states { display: flex; gap: 1.2rem; }
+.states span { opacity: .45; padding-bottom: 3px; border-bottom: 2px solid transparent; transition: opacity .4s, border-color .4s; }
+.states span.on { opacity: 1; color: var(--ink); border-color: var(--saffron); }
+.note {
+  position: absolute; left: 0; top: 0; z-index: 2;
+  font-family: var(--display); font-weight: 600; font-size: .85rem; white-space: nowrap;
+  background: var(--ink); color: var(--paper);
+  padding: .4rem .7rem; border-radius: 8px;
+  opacity: 0; transition: opacity .6s; pointer-events: none;
+}
+.note.show { opacity: 1; }
+@media (max-width: 980px) { .stage { height: clamp(340px, 78vw, 520px); } }
